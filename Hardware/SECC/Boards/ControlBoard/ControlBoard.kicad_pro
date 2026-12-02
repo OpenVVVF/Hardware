@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.35,
+          "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -506,6 +509,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -553,8 +557,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -745,7 +749,7 @@
         "uuid": "66e49eb5-2741-49e2-b48a-baf482488ca8"
       }
     ],
-    "used_designators": "F1,PS1,PS3,TP7,TP13,R13,R29-30,R32-36,R39-46,R55-63,R90-91,IC4,C1,C6-8,C13,C16,C21-24,C33,C42-57,C208,Z5-7,J1-2,J4-5,J7-9,CN14,L1,D1-2,D7-10,U1-2,U4-9,U15-17,X4,T1-2",
+    "used_designators": "J4",
     "variants": []
   },
   "sheets": [
@@ -804,6 +808,10 @@
     [
       "8ee9cd29-64ac-4c64-994f-c08728c31c22",
       "CCS Greenphy Modem"
+    ],
+    [
+      "04e52f17-5fba-4525-ba0f-14300afabd4b",
+      "ESP32 CoProcessor"
     ],
     [
       "aecccc3c-ad40-4948-84a1-8bab0904bc92",
