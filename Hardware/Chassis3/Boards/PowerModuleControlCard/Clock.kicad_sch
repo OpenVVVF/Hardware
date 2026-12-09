@@ -1143,7 +1143,7 @@
 		)
 		(uuid "631bb26e-907f-4c21-bd7d-413146f48268")
 	)
-	(text "POINT-TO-POINT CLOCK ROUTING - every fanout output carries its own\nsource-series resistor (R401..R406) placed at U40:\n\nC_HSE_25M     -> control MCU OSC_IN (PH0). HSE bypass mode\n                 (RCC_HSE_BYPASS): no crystal, OSC_OUT/PH1 left\n                 unconnected. Internal HSI/CSI fallback retained.\nS_HSE_25M     -> safety MCU OSC_IN (PH0). HSE bypass mode,\n                 identical pinmux to the control MCU (shared IOC).\nFPGA_REF_25M  -> LFE5U-25F global clock input. The FPGA generates\n                 and buffers the sigma-delta modulator clock; the 12\n                 modulators must never be driven from one unbuffered\n                 FPGA I/O.\nSD_REF_25M    -> FPGA PR47D/LRC_GPLL0C_IN: optional second\n                 25 MHz reference input to the FPGA clock network\n                 (a reference input, NOT a sigma-delta modulator\n                 output; SD_MCLK remains the FPGA-generated\n                 modulator clock).\nCLK_SPARE1    -> uncommitted 25 MHz spare (expansion mezzanine,\n                 PHY, additional acquisition clock).\nCLK_SPARE2    -> uncommitted 25 MHz spare (expansion mezzanine,\n                 PHY, additional acquisition clock)."
+	(text "POINT-TO-POINT CLOCK ROUTING - every fanout output carries its own\nsource-series resistor (R401..R406) placed at U40:\n\nMCU1_HSE_25M     -> MCU1 OSC_IN (PH0). HSE bypass mode\n                 (RCC_HSE_BYPASS): no crystal, OSC_OUT/PH1 left\n                 unconnected. Internal HSI/CSI fallback retained.\nMCU2_HSE_25M     -> MCU2 OSC_IN (PH0). HSE bypass mode,\n                 identical pinmux to the MCU1 (shared IOC).\nFPGA_REF_25M  -> LFE5U-25F global clock input. The FPGA generates\n                 and buffers the sigma-delta modulator clock; the 12\n                 modulators must never be driven from one unbuffered\n                 FPGA I/O.\nSD_REF_25M    -> FPGA PR47D/LRC_GPLL0C_IN: optional second\n                 25 MHz reference input to the FPGA clock network\n                 (a reference input, NOT a sigma-delta modulator\n                 output; SD_MCLK remains the FPGA-generated\n                 modulator clock).\nCLK_SPARE1    -> uncommitted 25 MHz spare (expansion mezzanine,\n                 PHY, additional acquisition clock).\nCLK_SPARE2    -> uncommitted 25 MHz spare (expansion mezzanine,\n                 PHY, additional acquisition clock)."
 		(exclude_from_sim no)
 		(at 20.32 46.99 0)
 		(effects
@@ -1601,7 +1601,7 @@
 		)
 		(uuid "21f609e5-ccf2-4e38-a5c8-12336ded9196")
 	)
-	(hierarchical_label "C_HSE_25M"
+	(hierarchical_label "MCU1_HSE_25M"
 		(shape output)
 		(at 234.95 96.52 0)
 		(effects
@@ -1612,7 +1612,7 @@
 		)
 		(uuid "78a1e470-2e41-492e-a7d3-0150a9bce8c0")
 	)
-	(hierarchical_label "S_HSE_25M"
+	(hierarchical_label "MCU2_HSE_25M"
 		(shape output)
 		(at 248.92 99.06 0)
 		(effects
