@@ -1,0 +1,7507 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0b672300-105f-5a51-a74a-a1186b746e9d")
+	(paper "USLetter")
+	(title_block
+		(title "OpenVVVF - Power Module Control Card - Expansion Protection (ESD / USB)")
+		(date "2026-12-02")
+		(rev "A")
+		(company "Corzine Lab, University of California, Santa Cruz")
+		(comment 1 "Child of Expansion.kicad_sch. D101-D115 PESD5V0L5UY field/IO protection (common anode to GND, spare channels NC); D106/D107 USBLC6-2SC6 USB port protection.")
+	)
+	(lib_symbols
+		(symbol "InverterCom:PESD5V0L5UY"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "PESD5V0L5UY"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "InverterCom:SOT65P210X110-6N"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Description" "Low capacitance unidirectional fivefold ESD protection diode array, 5.0V, common anode, leaded SOT-363"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Manufacturer_Name" "Nexperia"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Manufacturer_Part_Number" "PESD5V0L5UY,115"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "ki_keywords" "ESD TVS diode protection array five channel leaded SOT-363"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "ki_fp_filters" "SOT65P210X110-6N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(symbol "PESD5V0L5UY_0_1"
+				(polyline
+					(pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy -0.508 -1.016))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -1.016 0) (xy 1.016 0))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 1.016 1.016) (xy -1.016 0) (xy 1.016 -1.016) (xy 1.016 1.016))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "PESD5V0L5UY_1_1"
+				(pin passive line (at -2.54 0 0) (length 2.54)
+					(name "K1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line (at 2.54 0 180) (length 2.54)
+					(name "A" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(symbol "PESD5V0L5UY_2_1"
+				(pin passive line (at -2.54 0 0) (length 2.54)
+					(name "K2" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(symbol "PESD5V0L5UY_3_1"
+				(pin passive line (at -2.54 0 0) (length 2.54)
+					(name "K3" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(symbol "PESD5V0L5UY_4_1"
+				(pin passive line (at -2.54 0 0) (length 2.54)
+					(name "K4" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(symbol "PESD5V0L5UY_5_1"
+				(pin passive line (at -2.54 0 0) (length 2.54)
+					(name "K5" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "InverterCom:USBLC6-2SC6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "USBLC6-2SC6"
+				(at 6.35 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "USBLC6-2SC6_SOT-23-6"
+				(at 0 -87.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+				(at 0 -187.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Very low capacitance ESD protection TVS array (0.6 pF typ per I/O) dedicated to two USB 2.0 data lines plus a VBUS rail clamp; SOT-23-6; IEC 61000-4-2 +/-15 kV contact / +/-20 kV air; pins 1/6 = I/O1, 3/4 = I/O2, 2 = GND, 5 = VBUS."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1.18"
+				(at 0 -387.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "STMicroelectronics"
+				(at 0 -687.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "USBLC6-2SC6"
+				(at 0 -787.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "USBLC6-2SC6_1_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+						(power)
+						(pin_numbers
+							(hide yes)
+						)
+						(pin_names
+							(offset 0)
+							(hide yes)
+						)
+						(exclude_from_sim no)
+						(in_bom yes)
+						(on_board yes)
+						(property "Reference" "#PWR"
+							(at 0 -6.35 0)
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+								(hide yes)
+							)
+						)
+						(property "Value" "GND"
+							(at 0 -3.81 0)
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(property "Footprint" ""
+							(at 0 0 0)
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+								(hide yes)
+							)
+						)
+						(property "Datasheet" ""
+							(at 0 0 0)
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+								(hide yes)
+							)
+						)
+						(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+							(at 0 0 0)
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+								(hide yes)
+							)
+						)
+						(property "ki_keywords" "global power"
+							(at 0 0 0)
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+								(hide yes)
+							)
+						)
+						(symbol "GND_0_1"
+							(polyline
+								(pts
+									(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+								)
+								(stroke
+									(width 0)
+									(type default)
+								)
+								(fill
+									(type none)
+								)
+							)
+						)
+						(symbol "GND_1_1"
+							(pin power_in line
+								(at 0 0 270)
+								(length 0)
+								(name "GND"
+									(effects
+										(font
+											(size 1.27 1.27)
+										)
+									)
+								)
+								(number "1"
+									(effects
+										(font
+											(size 1.27 1.27)
+										)
+									)
+								)
+							)
+						)
+						(embedded_fonts no)
+					)
+	)
+	(no_connect (at 95 107) (uuid "b7672d4f-1dad-5d48-a60a-28c360cf7a1b"))
+	(no_connect (at 95 114) (uuid "caad76de-3472-51e2-9855-539895c05503"))
+	(no_connect (at 150 44) (uuid "06a087bd-a0b5-5eb5-ac7f-31114c1aa389"))
+	(no_connect (at 150 79) (uuid "8044d495-0ee4-592d-8e70-fe0e14c383f8"))
+	(no_connect (at 150 114) (uuid "b7c130dc-63c6-5412-aa86-4141bd61fa04"))
+	(no_connect (at 205 44) (uuid "242210fd-af60-55ae-b0f2-5d92eb790dde"))
+	(no_connect (at 205 79) (uuid "ee876253-1b77-5dfa-8e7f-7b4e2ba4cec8"))
+	(no_connect (at 205 114) (uuid "e4011a7d-b162-521a-a8f8-9b043b1615c0"))
+	(no_connect (at 205 149) (uuid "4056dfc3-8157-506e-ab40-25d8ac24dcf0"))
+	(wire
+		(pts
+			(xy 40 16) (xy 34.92 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7653375-263e-546b-a0fc-f2438526fc9f")
+	)
+	(wire
+		(pts
+			(xy 45.08 16) (xy 50.16 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "221561f9-6043-52e4-aab0-5ab3ef93826e")
+	)
+	(wire
+		(pts
+			(xy 40 23) (xy 34.92 23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db71bc9-d42f-5ca6-9c73-3940510de27e")
+	)
+	(wire
+		(pts
+			(xy 40 30) (xy 34.92 30)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1d4ba39-023d-5f1b-8272-ed3a3f768583")
+	)
+	(wire
+		(pts
+			(xy 40 37) (xy 34.92 37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a6f9f17-62d8-5405-9f66-b0d976d2f935")
+	)
+	(wire
+		(pts
+			(xy 40 44) (xy 34.92 44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38682abc-6f2e-5b43-a7a9-70cb579df2d4")
+	)
+	(wire
+		(pts
+			(xy 40 51) (xy 34.92 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8f97a7c-238c-5da5-aebc-c98225e800ce")
+	)
+	(wire
+		(pts
+			(xy 45.08 51) (xy 50.16 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e51c6bd7-8d97-53cb-b464-b702fa4fbbc4")
+	)
+	(wire
+		(pts
+			(xy 40 58) (xy 34.92 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "258a81ba-70ba-5f93-913f-e6ee1f47bdb1")
+	)
+	(wire
+		(pts
+			(xy 40 65) (xy 34.92 65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "316470c2-4d04-574a-8118-7e912a786812")
+	)
+	(wire
+		(pts
+			(xy 40 72) (xy 34.92 72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "672b944a-a361-5b91-a0a4-c0a0edf38795")
+	)
+	(wire
+		(pts
+			(xy 40 79) (xy 34.92 79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25566850-7e42-5e8b-8d10-37279ba2b1e2")
+	)
+	(wire
+		(pts
+			(xy 40 86) (xy 34.92 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5d1c792-12f9-578c-a897-0b93e28e404f")
+	)
+	(wire
+		(pts
+			(xy 45.08 86) (xy 50.16 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3343b04a-59c0-5282-aa41-52c1a0178ec9")
+	)
+	(wire
+		(pts
+			(xy 40 93) (xy 34.92 93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a842e1a-26dc-5221-8a57-c725e30810bf")
+	)
+	(wire
+		(pts
+			(xy 40 100) (xy 34.92 100)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b924ae98-4342-512b-a8fe-9b350be00efd")
+	)
+	(wire
+		(pts
+			(xy 40 107) (xy 34.92 107)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e163cfad-7ccd-5565-a03e-50a55cc000c5")
+	)
+	(wire
+		(pts
+			(xy 40 114) (xy 34.92 114)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede66b59-3ee6-5eed-bf19-bc0974582d87")
+	)
+	(wire
+		(pts
+			(xy 95 16) (xy 89.92 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc53b4cc-0676-5842-98c4-5ebb3f92d613")
+	)
+	(wire
+		(pts
+			(xy 100.08 16) (xy 105.16 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b06e8c57-379e-53d2-8512-2d0b680490cd")
+	)
+	(wire
+		(pts
+			(xy 95 23) (xy 89.92 23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bda5980d-dca2-5874-ba84-a97e3113f0fe")
+	)
+	(wire
+		(pts
+			(xy 95 30) (xy 89.92 30)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90153031-22f4-5c08-b4c9-d1765ff48608")
+	)
+	(wire
+		(pts
+			(xy 95 37) (xy 89.92 37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3daa87-381d-5f72-bb0b-403f74f82e4f")
+	)
+	(wire
+		(pts
+			(xy 95 44) (xy 89.92 44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "591f8b71-43e9-50b0-b6b7-98784e7e26cf")
+	)
+	(wire
+		(pts
+			(xy 95 51) (xy 89.92 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "786ffd42-1233-5572-98b8-64d97cb816bb")
+	)
+	(wire
+		(pts
+			(xy 100.08 51) (xy 105.16 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2348e4fa-6228-5943-93f5-e3fcb4dbdb93")
+	)
+	(wire
+		(pts
+			(xy 95 58) (xy 89.92 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f35dfa32-2048-5b26-ac61-157f5b949e97")
+	)
+	(wire
+		(pts
+			(xy 95 65) (xy 89.92 65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec22c26d-d01d-5655-abc6-e4b203afa539")
+	)
+	(wire
+		(pts
+			(xy 95 72) (xy 89.92 72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eeb0f6a-c5ad-595a-b5f5-c517ca54cf9b")
+	)
+	(wire
+		(pts
+			(xy 95 79) (xy 89.92 79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76fb3e21-1f95-5984-8f6e-89911dd74a98")
+	)
+	(wire
+		(pts
+			(xy 95 86) (xy 89.92 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce5615d-b7a5-5d99-9bce-3ebc41e07f08")
+	)
+	(wire
+		(pts
+			(xy 100.08 86) (xy 105.16 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e73f098b-b72e-588a-a45c-f1c2a2e160b1")
+	)
+	(wire
+		(pts
+			(xy 95 93) (xy 89.92 93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f836529a-d211-5b3f-89f0-5deafb15b2c0")
+	)
+	(wire
+		(pts
+			(xy 95 100) (xy 89.92 100)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19146c50-96d6-55c9-8751-ca422a21b431")
+	)
+	(wire
+		(pts
+			(xy 150 16) (xy 144.92 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2db9c79e-01a0-5b1e-9dea-1a01aabae591")
+	)
+	(wire
+		(pts
+			(xy 155.08 16) (xy 160.16 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b157452d-6019-5fc5-90b2-4ae350080404")
+	)
+	(wire
+		(pts
+			(xy 150 23) (xy 144.92 23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0852c7b0-852f-5366-9f6f-1a49aff8351f")
+	)
+	(wire
+		(pts
+			(xy 150 30) (xy 144.92 30)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e46e5b5a-37de-507b-80e2-86de0601d5c0")
+	)
+	(wire
+		(pts
+			(xy 150 37) (xy 144.92 37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0484e39b-8237-5ea8-9a14-16ec9cb4e8b9")
+	)
+	(wire
+		(pts
+			(xy 150 51) (xy 144.92 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c20d64f-d735-5ccd-b2ac-6f0558a9bd35")
+	)
+	(wire
+		(pts
+			(xy 155.08 51) (xy 160.16 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f957b6e8-a748-51d2-b697-57311baba490")
+	)
+	(wire
+		(pts
+			(xy 150 58) (xy 144.92 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64cd977a-fdeb-58d4-8b3e-b1c9d53e738c")
+	)
+	(wire
+		(pts
+			(xy 150 65) (xy 144.92 65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12a8a17a-b01a-5bcf-9e84-8eb62ac59725")
+	)
+	(wire
+		(pts
+			(xy 150 72) (xy 144.92 72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4887e849-4e92-5d52-8ea2-dcb9767b13de")
+	)
+	(wire
+		(pts
+			(xy 150 86) (xy 144.92 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6f1c862-3b32-56d8-b7cd-6721bbf48730")
+	)
+	(wire
+		(pts
+			(xy 155.08 86) (xy 160.16 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ee7407-0661-5248-b1c4-1139d1f7bb90")
+	)
+	(wire
+		(pts
+			(xy 150 93) (xy 144.92 93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab14a8dd-d51a-517e-aa9e-dcddbee78bae")
+	)
+	(wire
+		(pts
+			(xy 150 100) (xy 144.92 100)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5099b0ad-72e9-5a8a-9107-c0407cf1b284")
+	)
+	(wire
+		(pts
+			(xy 150 107) (xy 144.92 107)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72e62e52-c45c-5a71-9567-eb39227920aa")
+	)
+	(wire
+		(pts
+			(xy 205 16) (xy 199.92 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d863b1fa-0374-59c1-8bf6-bbb51b01d6a9")
+	)
+	(wire
+		(pts
+			(xy 210.08 16) (xy 215.16 16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96051671-4d21-5743-91d7-b9dfe0ab78fe")
+	)
+	(wire
+		(pts
+			(xy 205 23) (xy 199.92 23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45c91fbc-edd3-5d7f-a26e-cdf2a66afa5c")
+	)
+	(wire
+		(pts
+			(xy 205 30) (xy 199.92 30)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bea2f9-16c8-5ea3-98a6-7b2373b2ce5f")
+	)
+	(wire
+		(pts
+			(xy 205 37) (xy 199.92 37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2263106-d2bb-5cad-bec4-aa5b9783f87f")
+	)
+	(wire
+		(pts
+			(xy 205 51) (xy 199.92 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11123c95-a542-58ce-8860-4fd53e004927")
+	)
+	(wire
+		(pts
+			(xy 210.08 51) (xy 215.16 51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b2edf2d-d1cb-5dc2-a76f-09037507b212")
+	)
+	(wire
+		(pts
+			(xy 205 58) (xy 199.92 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8f235c-2832-517e-b037-9af177e0574d")
+	)
+	(wire
+		(pts
+			(xy 205 65) (xy 199.92 65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc8959aa-33a2-5138-b096-95c87dcdfb4c")
+	)
+	(wire
+		(pts
+			(xy 205 72) (xy 199.92 72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "547976a6-121c-5c39-955f-60722e08d64f")
+	)
+	(wire
+		(pts
+			(xy 205 86) (xy 199.92 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ca57e4b-f073-583e-a41b-a015927d8754")
+	)
+	(wire
+		(pts
+			(xy 210.08 86) (xy 215.16 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e0784f4-e3fb-55e7-9f65-0117d7df2a56")
+	)
+	(wire
+		(pts
+			(xy 205 93) (xy 199.92 93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dcf8781-8675-5cb3-a121-6340e831688e")
+	)
+	(wire
+		(pts
+			(xy 205 100) (xy 199.92 100)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "234648ea-c1cb-57fd-9793-fecef8c1ed14")
+	)
+	(wire
+		(pts
+			(xy 205 107) (xy 199.92 107)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a32958-62b8-58bc-93d0-994142c4311f")
+	)
+	(wire
+		(pts
+			(xy 205 121) (xy 199.92 121)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e72d226c-25dc-5127-89f2-f4ce35a32e27")
+	)
+	(wire
+		(pts
+			(xy 210.08 121) (xy 215.16 121)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5e101bc-1ba6-523a-9460-c675b2ef1dd6")
+	)
+	(wire
+		(pts
+			(xy 205 128) (xy 199.92 128)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86f72bef-33c2-5404-93ef-a506f1c3c53d")
+	)
+	(wire
+		(pts
+			(xy 205 135) (xy 199.92 135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87460051-a817-54a6-b3ad-1d1f34f80873")
+	)
+	(wire
+		(pts
+			(xy 205 142) (xy 199.92 142)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a96a03d-1c6d-5197-89f4-0a59c425b393")
+	)
+	(wire
+		(pts
+			(xy 57.38 166.46) (xy 52.3 166.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "051503d5-6dba-5902-afb0-bab11662eec3")
+	)
+	(wire
+		(pts
+			(xy 57.38 169) (xy 52.3 169)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70788975-bd0d-585e-ac17-1dbc31aedc5f")
+	)
+	(wire
+		(pts
+			(xy 57.38 171.54) (xy 52.3 171.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c813019-22d1-5b53-bf13-212aaecda0b9")
+	)
+	(wire
+		(pts
+			(xy 72.62 171.54) (xy 77.7 171.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5219ac38-a851-5adc-ba33-c994b61cad1d")
+	)
+	(wire
+		(pts
+			(xy 72.62 169) (xy 77.7 169)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "782d5e78-9250-571a-9579-4144482ccb9e")
+	)
+	(wire
+		(pts
+			(xy 72.62 166.46) (xy 77.7 166.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38d6bf9f-5652-5555-8a73-77b4694a9464")
+	)
+	(wire
+		(pts
+			(xy 157.38 166.46) (xy 152.3 166.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816fc4ae-42ac-592d-8c59-1d5662399b25")
+	)
+	(wire
+		(pts
+			(xy 157.38 169) (xy 152.3 169)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd9fcd7b-5621-53f4-a089-942e9487b9e6")
+	)
+	(wire
+		(pts
+			(xy 157.38 171.54) (xy 152.3 171.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d92fe20-51e8-5f42-8baa-ac13716d3da9")
+	)
+	(wire
+		(pts
+			(xy 172.62 171.54) (xy 177.7 171.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4c40afe-4d10-5672-84db-8b4c8820df73")
+	)
+	(wire
+		(pts
+			(xy 172.62 169) (xy 177.7 169)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8f33684-98aa-500e-8ffd-7ea6e75ffed9")
+	)
+	(wire
+		(pts
+			(xy 172.62 166.46) (xy 177.7 166.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ce7ce21-f16e-547a-8c85-40004e8107a4")
+	)
+	(hierarchical_label "C_DIN0"
+		(shape passive)
+		(at 34.92 16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7dfed701-72c0-525e-a64d-bd1f7fc9eb95")
+	)
+	(hierarchical_label "C_DIN1"
+		(shape passive)
+		(at 34.92 23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75075041-9bdd-5a9a-94af-718a4d3c61aa")
+	)
+	(hierarchical_label "C_DIN2"
+		(shape passive)
+		(at 34.92 30 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae02c371-70b1-535f-bc1b-c44a06f2b39d")
+	)
+	(hierarchical_label "C_DIN3"
+		(shape passive)
+		(at 34.92 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "552bf7b1-5342-5a0d-a17f-d570091f233f")
+	)
+	(hierarchical_label "C_DIN4"
+		(shape passive)
+		(at 34.92 44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29f60a4d-a0c6-50ea-8692-76cb47c4f746")
+	)
+	(hierarchical_label "C_DOUT0"
+		(shape passive)
+		(at 34.92 51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "796d34a4-b99d-5ba4-92fc-e3093b7ad0b8")
+	)
+	(hierarchical_label "C_DOUT1"
+		(shape passive)
+		(at 34.92 58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4acc2535-8faf-5943-9f7b-88af00a1aa8a")
+	)
+	(hierarchical_label "C_DOUT2"
+		(shape passive)
+		(at 34.92 65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "710e6ef5-a6b2-5101-a5da-fc19eced57ec")
+	)
+	(hierarchical_label "C_DOUT3"
+		(shape passive)
+		(at 34.92 72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "53bb6fa1-5352-53ab-8127-aa8ef7f12cfa")
+	)
+	(hierarchical_label "C_DOUT4"
+		(shape passive)
+		(at 34.92 79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f12c7d66-6c1c-54fe-91ce-bd12555c58df")
+	)
+	(hierarchical_label "S_DIN0"
+		(shape passive)
+		(at 34.92 86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "299fad3d-b343-57a7-a535-4a6b66b42218")
+	)
+	(hierarchical_label "S_DIN1"
+		(shape passive)
+		(at 34.92 93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e3aebf00-eeea-5635-8fbe-8109573dc39b")
+	)
+	(hierarchical_label "S_DIN2"
+		(shape passive)
+		(at 34.92 100 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2b19d78-fd94-5d1a-a310-dafce1402017")
+	)
+	(hierarchical_label "S_DIN3"
+		(shape passive)
+		(at 34.92 107 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5d1833a2-b185-54b5-aabd-18fbdc246320")
+	)
+	(hierarchical_label "S_DIN4"
+		(shape passive)
+		(at 34.92 114 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "38c0ba1a-4733-5c7f-abce-49008f805e69")
+	)
+	(hierarchical_label "S_DOUT0"
+		(shape passive)
+		(at 89.92 16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cbbed330-91b9-58a6-9ef4-d82a0eb36216")
+	)
+	(hierarchical_label "S_DOUT1"
+		(shape passive)
+		(at 89.92 23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7be2974d-1876-5f3c-8a19-6ec8c4a2af95")
+	)
+	(hierarchical_label "S_DOUT2"
+		(shape passive)
+		(at 89.92 30 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5dcc006a-a123-5d42-bb9b-153dba76c662")
+	)
+	(hierarchical_label "S_DOUT3"
+		(shape passive)
+		(at 89.92 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6066a889-5c0a-503f-8e67-2cb588a1392a")
+	)
+	(hierarchical_label "S_DOUT4"
+		(shape passive)
+		(at 89.92 44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "962ae995-fff3-5eeb-8caf-df175f10f3a9")
+	)
+	(hierarchical_label "C_FAN_PWM0"
+		(shape passive)
+		(at 89.92 51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cdccd8c0-3fe9-5b14-a2f1-9564ba6fd57c")
+	)
+	(hierarchical_label "C_FAN_PWM1"
+		(shape passive)
+		(at 89.92 58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "27cfa5c7-40bb-5033-9107-22a3f4668405")
+	)
+	(hierarchical_label "C_FAN_TACH0"
+		(shape passive)
+		(at 89.92 65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e4142f7f-13ca-5db1-a223-a7ee47226c9f")
+	)
+	(hierarchical_label "C_FAN_TACH1"
+		(shape passive)
+		(at 89.92 72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f0c9549f-60a9-5b23-b6ce-e2fb3cf78793")
+	)
+	(hierarchical_label "S_FAN_TACH0"
+		(shape passive)
+		(at 89.92 79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a82d07e0-7ad5-5427-9dcc-20ea82a3323a")
+	)
+	(hierarchical_label "S_FAN_PWM0"
+		(shape passive)
+		(at 89.92 86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1d0b45eb-218c-5cfa-b228-bc276e3effc2")
+	)
+	(hierarchical_label "S_FAN_PWM1"
+		(shape passive)
+		(at 89.92 93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1b662619-47a0-54d8-a291-209b2902c532")
+	)
+	(hierarchical_label "S_FAN_TACH1"
+		(shape passive)
+		(at 89.92 100 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "865858c5-2ab7-5e2d-a5db-4e6f15683402")
+	)
+	(hierarchical_label "C_DIN5"
+		(shape passive)
+		(at 144.92 16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "566aaf34-d2c6-5aca-add8-5cdd1436dd9b")
+	)
+	(hierarchical_label "C_DIN6"
+		(shape passive)
+		(at 144.92 23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e5d6e3f-65ce-53c4-90f1-2d37e7aa6b93")
+	)
+	(hierarchical_label "C_DIN7"
+		(shape passive)
+		(at 144.92 30 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bffc6955-5bf4-506e-984d-816bfbd4a472")
+	)
+	(hierarchical_label "C_DOUT5"
+		(shape passive)
+		(at 144.92 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "584ae70d-5ba6-5a4e-9c5d-69212384f4ce")
+	)
+	(hierarchical_label "C_DOUT6"
+		(shape passive)
+		(at 144.92 51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ee96a1a-1f84-5b91-921d-90baafa4adb7")
+	)
+	(hierarchical_label "C_DOUT7"
+		(shape passive)
+		(at 144.92 58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ba3a9a7b-2ac6-53d4-a630-0dda1ff26ba7")
+	)
+	(hierarchical_label "S_DIN5"
+		(shape passive)
+		(at 144.92 65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e4220d4b-cbf7-501d-8f0d-7d48e8d29852")
+	)
+	(hierarchical_label "S_DIN6"
+		(shape passive)
+		(at 144.92 72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a1ee2b45-c339-5255-b385-ba000674ee4d")
+	)
+	(hierarchical_label "S_DIN7"
+		(shape passive)
+		(at 144.92 86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d3653d57-75f0-57b0-aa56-1ba0222773f1")
+	)
+	(hierarchical_label "S_DOUT5"
+		(shape passive)
+		(at 144.92 93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b39acad3-e4b4-5569-91a5-a4709dd59f67")
+	)
+	(hierarchical_label "S_DOUT6"
+		(shape passive)
+		(at 144.92 100 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8663bd8e-dfbf-5cb5-8982-71ab8dfbe986")
+	)
+	(hierarchical_label "S_DOUT7"
+		(shape passive)
+		(at 144.92 107 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5014d5c-9196-53f7-8a4d-a226633e6159")
+	)
+	(hierarchical_label "C_EXP_GPIO0"
+		(shape bidirectional)
+		(at 199.92 16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4e0e338b-4ba0-5446-8ed3-c319490dc5c2")
+	)
+	(hierarchical_label "C_EXP_GPIO1"
+		(shape bidirectional)
+		(at 199.92 23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "66a2abe7-7040-512b-b4aa-7dd720b3c8d3")
+	)
+	(hierarchical_label "C_EXP_GPIO2"
+		(shape bidirectional)
+		(at 199.92 30 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b436eb2-cfe6-57ad-9bcc-43d23a5a0aee")
+	)
+	(hierarchical_label "C_EXP_GPIO3"
+		(shape bidirectional)
+		(at 199.92 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "986b633d-4cfb-5261-8690-596b2d47a50a")
+	)
+	(hierarchical_label "C_EXP_GPIO4"
+		(shape bidirectional)
+		(at 199.92 51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f8ecdc6-746e-5815-878c-58789e49902a")
+	)
+	(hierarchical_label "C_EXP_GPIO5"
+		(shape bidirectional)
+		(at 199.92 58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "325709a7-2fdd-54cf-be8c-1afcde657bd1")
+	)
+	(hierarchical_label "C_EXP_GPIO6"
+		(shape bidirectional)
+		(at 199.92 65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bec8be43-8e37-5a36-9235-ead4305ec2a4")
+	)
+	(hierarchical_label "C_EXP_GPIO7"
+		(shape bidirectional)
+		(at 199.92 72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0798d368-e79c-5351-b5b1-5d1b638de808")
+	)
+	(hierarchical_label "S_EXP_GPIO0"
+		(shape bidirectional)
+		(at 199.92 86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f4aa41d7-7553-57e3-9b08-a8f82bde40bb")
+	)
+	(hierarchical_label "S_EXP_GPIO1"
+		(shape bidirectional)
+		(at 199.92 93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bae6b541-2c62-54e1-b10b-e443fcc231c1")
+	)
+	(hierarchical_label "S_EXP_GPIO2"
+		(shape bidirectional)
+		(at 199.92 100 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d7065115-e5e9-546b-b852-f2494149184e")
+	)
+	(hierarchical_label "S_EXP_GPIO3"
+		(shape bidirectional)
+		(at 199.92 107 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "64104635-c269-5d69-801c-e3a0b71d95e5")
+	)
+	(hierarchical_label "S_EXP_GPIO4"
+		(shape bidirectional)
+		(at 199.92 121 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c1887c8a-3f2d-5e77-ab20-ae0eb6658415")
+	)
+	(hierarchical_label "S_EXP_GPIO5"
+		(shape bidirectional)
+		(at 199.92 128 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3ceec480-0cbf-5d1a-8e1c-ffd230eeb28c")
+	)
+	(hierarchical_label "S_EXP_GPIO6"
+		(shape bidirectional)
+		(at 199.92 135 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "937bd720-50b9-58d2-a375-c9dd69facca7")
+	)
+	(hierarchical_label "S_EXP_GPIO7"
+		(shape bidirectional)
+		(at 199.92 142 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a9babf6c-dce9-5e01-9bf7-de098058bdb1")
+	)
+	(hierarchical_label "C_USB_OTG_FS_DP"
+		(shape passive)
+		(at 52.3 166.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e20692b1-fc3a-5e06-8bc1-f684e957172b")
+	)
+	(hierarchical_label "C_USB_OTG_FS_DM"
+		(shape passive)
+		(at 52.3 171.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26720949-8d85-5d08-84ac-146ac5161fe5")
+	)
+	(hierarchical_label "C_USB_OTG_FS_DM"
+		(shape passive)
+		(at 77.7 171.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1aca141c-f5f1-5b70-ac19-d30acf225c19")
+	)
+	(hierarchical_label "C_USB_OTG_FS_VBUS"
+		(shape passive)
+		(at 77.7 169 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d360a25-cbda-56a8-89d0-43dca2b726c5")
+	)
+	(hierarchical_label "C_USB_OTG_FS_DP"
+		(shape passive)
+		(at 77.7 166.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "46f15c08-07c2-504b-9d72-44e5ea9cb320")
+	)
+	(hierarchical_label "S_USB_OTG_FS_DP"
+		(shape passive)
+		(at 152.3 166.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0385a5b9-8412-58e3-a3fa-8440ccf437e1")
+	)
+	(hierarchical_label "S_USB_OTG_FS_DM"
+		(shape passive)
+		(at 152.3 171.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "91c53b18-a63e-5da4-929c-14b5a627b43d")
+	)
+	(hierarchical_label "S_USB_OTG_FS_DM"
+		(shape passive)
+		(at 177.7 171.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0cb11648-3d02-50b2-aa8c-5f6c45927d84")
+	)
+	(hierarchical_label "S_USB_OTG_FS_VBUS"
+		(shape passive)
+		(at 177.7 169 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "29969d93-5b67-5327-8b77-a7e2fea0295d")
+	)
+	(hierarchical_label "S_USB_OTG_FS_DP"
+		(shape passive)
+		(at 177.7 166.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "add883ff-6832-50d7-9d86-cdd74b654aca")
+	)
+	(text "PROTECTION PLACEHOLDERS - FIELD GPIO / FAN / USB"
+		(exclude_from_sim no)
+		(at 12 116 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36c847b4-ca6d-582a-b377-8a5fd6754c64")
+	)
+	(text "- PROTECTION (D101-D115, placed by their field/USB wiring): D101-D105 + D108-D115 are PESD5V0L5UY"
+		(exclude_from_sim no)
+		(at 12 122 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5fae103-64af-5435-be6d-d13899c133dd")
+	)
+	(text "  placeholders (common anode to GND, spare channels NC): D101 C_DIN0-4, D102 C_DOUT0-4, D103 S_DIN0-4,"
+		(exclude_from_sim no)
+		(at 12 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2077b121-1337-594b-9dc0-da37d3aade18")
+	)
+	(text "  D104 S_DOUT0-4, D105 fan (C_FAN_PWM0/1, C_FAN_TACH0/1, S_FAN_TACH0), D108 (S_FAN_PWM0/1, S_FAN_TACH1;"
+		(exclude_from_sim no)
+		(at 12 132 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b96234f-6087-536e-9ccd-a78121ccc203")
+	)
+	(text "  ch4/5 NC), D109-D111 DIN/DOUT channels 5-7 remainder (4 lines + 1 NC each), D112-D115 C_/S_EXP_GPIO0-7"
+		(exclude_from_sim no)
+		(at 12 137 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "546f9823-7845-56aa-af15-3dea83d4c7ce")
+	)
+	(text "  (4 lines + 1 NC each). D106/D107 are USBLC6-2SC6 for the C_/S USB ports: I/O1 = pins 1/6 = DP,"
+		(exclude_from_sim no)
+		(at 12 142 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93040e4d-f06b-5961-aa03-8084b78d2be6")
+	)
+	(text "  I/O2 = pins 3/4 = DM, GND = pin 2, VBUS = pin 5. All DIN/DOUT, fan, EXP_GPIO and USB lines are covered."
+		(exclude_from_sim no)
+		(at 12 147 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99c0461c-c4f6-5cd7-9b57-0941be825254")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.16 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4d5b4be-f2c4-5c4b-96b1-474ae43a2a82")
+		(property "Reference" "#PWR0620"
+			(at 50.16 18.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 50.16 21.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1d1fc17-8d28-53c6-a945-1887b4743473")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0620")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.16 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db3f61fa-c5e5-5cfc-b6c3-f09a5dce8d56")
+		(property "Reference" "#PWR0621"
+			(at 50.16 53.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 50.16 56.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6880408e-ec7e-5cf8-9d7b-b4e9c9840c2a")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0621")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.16 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af498121-8362-56d7-80c7-c2a27a735548")
+		(property "Reference" "#PWR0622"
+			(at 50.16 88.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 50.16 91.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04d8a760-30b9-5643-b3a1-82b5a55da123")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0622")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.16 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa079d5c-8807-5626-8a3b-3a26babfb333")
+		(property "Reference" "#PWR0623"
+			(at 105.16 18.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 105.16 21.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc2ed2b7-923c-5f28-894b-8323154207b2")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0623")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.16 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02f13258-6360-5d19-a3fa-c64acad79f53")
+		(property "Reference" "#PWR0624"
+			(at 105.16 53.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 105.16 56.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63ad3c98-2b43-54fb-bc04-cc12eef77b1f")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0624")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.16 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cffff571-e02b-5e36-9ff3-d994243e5cac")
+		(property "Reference" "#PWR0625"
+			(at 105.16 88.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 105.16 91.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91317955-84b0-50a9-b3d0-91149a41235f")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0625")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.16 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66c7258f-2cb8-52bf-a274-4578f42a7388")
+		(property "Reference" "#PWR0626"
+			(at 160.16 18.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 160.16 21.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3e25255-2475-5037-b684-799efee18a53")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0626")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.16 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8559a593-177a-51c9-b201-765e5208deaf")
+		(property "Reference" "#PWR0627"
+			(at 160.16 53.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 160.16 56.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0853290-e934-5495-a48f-b904e15b31ff")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0627")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.16 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa91a3e2-9c5f-5fc0-9f0b-c480d763b84e")
+		(property "Reference" "#PWR0628"
+			(at 160.16 88.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 160.16 91.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf103bb0-60b8-596a-a16d-f8cccef81b2d")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0628")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.16 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ee01d70-9cf0-5630-bcf4-2237c753e660")
+		(property "Reference" "#PWR0629"
+			(at 215.16 18.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 215.16 21.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.16 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdfc3676-65d8-5a92-9336-9d310186346c")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0629")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.16 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1002293-9dbb-5123-be2a-06649edc97cc")
+		(property "Reference" "#PWR0630"
+			(at 215.16 53.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 215.16 56.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.16 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec9d0260-0647-5a57-ac5c-baaef5110225")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0630")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.16 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6ee326d-8f6a-5f65-b4e6-91ba4b8fd880")
+		(property "Reference" "#PWR0631"
+			(at 215.16 88.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 215.16 91.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.16 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7a016e8-457e-5b3e-9733-d6c69add68b3")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0631")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.16 121 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25f335ef-1f93-52a0-8284-ab64dac33ea2")
+		(property "Reference" "#PWR0632"
+			(at 215.16 123.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 215.16 126.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.16 121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.16 121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de24ed74-ddd2-53eb-87a6-b19b83dc5488")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0632")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.3 169 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "122b65ff-3bef-5b53-9238-3f22ec2e2a83")
+		(property "Reference" "#PWR0633"
+			(at 52.3 171.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 52.3 174.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.3 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.3 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2aee2ac3-0efb-5e3f-84ac-bc9781fce40a")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0633")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.3 169 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e987d046-2af1-583d-aa7e-5cc669028bd5")
+		(property "Reference" "#PWR0634"
+			(at 152.3 171.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property "Value" "GND"
+			(at 152.3 174.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.3 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.3 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c9584d4-b84e-5005-aa5a-05ccec710742")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "#PWR0634")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42c9d75b-cd31-538c-8232-de51ce3fa9a5")
+		(property "Reference" "D101"
+			(at 42.54 12.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 14.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa581285-71b2-50cf-a587-5f1478539684")
+		)
+		(pin "2"
+			(uuid "7c258628-00c2-54a1-9d10-eeb49342d3cd")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 23 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eba6b6be-e1e4-5c44-8752-63ba60fd7ee8")
+		(property "Reference" "D101"
+			(at 42.54 19.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 21.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "ca967d54-4d58-5107-87ca-199ed2200c41")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D101")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 30 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d06cee74-0c59-5d9f-9773-7d74b9ad7bae")
+		(property "Reference" "D101"
+			(at 42.54 26.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 28.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "ecb05572-ef57-5b2a-9baa-5515c65f3b3b")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D101")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 37 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb46fa9d-3deb-5a73-9316-19b2c095e2f1")
+		(property "Reference" "D101"
+			(at 42.54 33.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 35.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "b86c5ddf-0fd6-5ff1-b3d5-bcfbe87483bc")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D101")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8abd720a-8eae-5298-9725-5aea333a0d55")
+		(property "Reference" "D101"
+			(at 42.54 40.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 42.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "487463cf-49d5-5a50-9489-09356e061807")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D101")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc8de354-93eb-5dc5-a915-b14e23529c20")
+		(property "Reference" "D102"
+			(at 42.54 47.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 49.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29eb144d-8b33-523f-a40c-0caf8e484a46")
+		)
+		(pin "2"
+			(uuid "eb57f3a3-59a7-50fb-bdfd-b2814603f98e")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 58 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f57108e-d153-5738-9e02-b45185898804")
+		(property "Reference" "D102"
+			(at 42.54 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "3082d138-a044-5980-9d71-c2131ea02683")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D102")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 65 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15e83042-8d2f-506e-9e2e-4cdfe969c8f1")
+		(property "Reference" "D102"
+			(at 42.54 61.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 63.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "b068a977-7d5c-5659-a236-13184287eeca")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D102")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6341144-3d07-590d-b051-b9bc48e3d276")
+		(property "Reference" "D102"
+			(at 42.54 68.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 70.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "6c58bafa-305c-5a8e-8df5-9662da41dd85")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D102")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 79 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6438c963-15f1-5978-870b-747d56b90079")
+		(property "Reference" "D102"
+			(at 42.54 75.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 77.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "805030f7-2655-53e3-97e2-0f2f1f133c86")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D102")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f78ab839-b5be-5168-8876-48d07a1879bf")
+		(property "Reference" "D103"
+			(at 42.54 82.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 84.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b917d0c-6c7b-58cf-ba0b-3ed29fd28e06")
+		)
+		(pin "2"
+			(uuid "e0d798fe-5dd2-5898-99b8-d92a00f30a29")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 93 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9d5a63f-8120-5fea-b043-29ee5221e0cd")
+		(property "Reference" "D103"
+			(at 42.54 89.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 91.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "44fb9e99-6bcb-5063-bacc-ca09aaf7f129")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D103")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 100 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4bf98fb-de62-5612-a6a6-c592ac7f99b9")
+		(property "Reference" "D103"
+			(at 42.54 96.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 98.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "9f57f3d8-d45c-55cc-9c74-72d232725143")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D103")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 107 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f51416db-b5dc-5b41-838d-6ade7891b888")
+		(property "Reference" "D103"
+			(at 42.54 103.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 105.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "d691126f-4752-5d3a-949a-00b95fcbda0b")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D103")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 42.54 114 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "459477ed-353f-5cbc-8fd0-dc6c4f0a0c1e")
+		(property "Reference" "D103"
+			(at 42.54 110.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 42.54 112.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 42.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 42.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "2c39c174-f0da-5b79-861c-6d807bebef7d")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D103")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c19aec88-8d2b-53e4-ad8c-4d35d1556bfe")
+		(property "Reference" "D104"
+			(at 97.54 12.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 14.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79ef056a-f18c-50cf-a7ef-1c3fad732ae5")
+		)
+		(pin "2"
+			(uuid "fb31b786-1b22-53a1-abca-0ac8c28ea156")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 23 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "abbf39c7-1fdf-560c-a0ce-1ee7d6a621b2")
+		(property "Reference" "D104"
+			(at 97.54 19.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 21.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "f9b95100-0d30-557f-8b49-4126f9c9e1c2")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D104")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 30 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35811556-a0e1-5edc-9fa8-df82374933c7")
+		(property "Reference" "D104"
+			(at 97.54 26.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 28.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "3fdc221a-a703-5626-9536-3e5ea308d30d")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D104")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 37 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c396b03-171f-53e2-85a2-7a5b904d81da")
+		(property "Reference" "D104"
+			(at 97.54 33.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 35.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "7e0c5d3b-9ea3-55fd-85b4-6e1ecad08738")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D104")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "444b55cc-3998-5dcc-813b-f5dd1b29098c")
+		(property "Reference" "D104"
+			(at 97.54 40.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 42.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "c82f13e2-c9b3-5dc1-b555-40268d3fae17")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D104")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "55bacfcf-64ab-5525-b1b6-3e231addbe65")
+		(property "Reference" "D105"
+			(at 97.54 47.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 49.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ce2d94c-34d3-5ef0-8bb7-3285680a3984")
+		)
+		(pin "2"
+			(uuid "cc3cc401-03b7-57dd-b215-e49b0e733649")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 58 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbc1cc0f-9e51-5644-a68f-e4c231a29627")
+		(property "Reference" "D105"
+			(at 97.54 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "3a5aeee1-7aef-58da-9a89-8469ba50637f")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D105")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 65 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28a00602-2382-5a72-a491-537b5d40ed80")
+		(property "Reference" "D105"
+			(at 97.54 61.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 63.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "252ee073-7a9c-5999-816b-2ded06f91efd")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D105")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc3b5fce-192f-545e-b864-498122a9312c")
+		(property "Reference" "D105"
+			(at 97.54 68.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 70.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "e161d6fc-54c7-5a28-82e8-cd70104966a7")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D105")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 79 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59b4b856-358e-5c1b-8844-74164595e852")
+		(property "Reference" "D105"
+			(at 97.54 75.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 77.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "72fbb7e7-f6e8-57ec-a81f-ea94e792fd3c")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D105")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "470aaa7c-90b3-5a2f-923c-49a14d4212fb")
+		(property "Reference" "D108"
+			(at 97.54 82.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 84.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "766ba37d-97f7-5861-8c05-b849d039232d")
+		)
+		(pin "2"
+			(uuid "f50926d8-0ae6-57a4-912b-2d6d3939ad81")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 93 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89d82721-76b9-56c4-b99c-2e793f4df1ee")
+		(property "Reference" "D108"
+			(at 97.54 89.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 91.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "74da3652-139a-5935-aa44-a5a47a751900")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D108")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 100 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39ab77ad-5615-5fdf-b2fa-6803191cc552")
+		(property "Reference" "D108"
+			(at 97.54 96.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 98.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "b80b031a-4cb1-5761-b3a2-203c6a4c886f")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D108")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 107 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94f5577e-e7c3-5b54-9f29-6096629b5c99")
+		(property "Reference" "D108"
+			(at 97.54 103.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 105.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "2fb6251c-27d6-55d8-a5e1-0186e61baf8d")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D108")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 97.54 114 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cd9c929-b9ea-5842-9193-41c8f2eb36b9")
+		(property "Reference" "D108"
+			(at 97.54 110.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 97.54 112.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 97.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 97.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "b85680b0-b554-5a65-9887-2b4697abbc63")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D108")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17a51a9f-e903-5f80-adf3-ee9299e10a52")
+		(property "Reference" "D109"
+			(at 152.54 12.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 14.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e3e8a24-8c77-53a5-9404-b4b215a20b62")
+		)
+		(pin "2"
+			(uuid "13be3544-5f91-5e17-97d6-b0373795b461")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 23 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca5e23e6-70e4-5108-9789-b7f687459e8c")
+		(property "Reference" "D109"
+			(at 152.54 19.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 21.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a6b861e9-ae30-5f77-9453-5838fdcf243b")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D109")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 30 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "686194bd-b02b-500b-9ab8-d68d7629bc6d")
+		(property "Reference" "D109"
+			(at 152.54 26.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 28.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "fadc0d16-b632-50ac-a68a-febe445d61fe")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D109")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 37 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "756311bb-999c-5225-8594-2a28cefb72fe")
+		(property "Reference" "D109"
+			(at 152.54 33.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 35.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "357c8e46-7e7e-5dc4-9769-59cb663d3be0")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D109")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10bf335e-8726-5c8d-b5cc-b9ae1455eead")
+		(property "Reference" "D109"
+			(at 152.54 40.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 42.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "cbf5cf57-8c2a-52c0-95a9-7885e2054c08")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D109")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "821fd6ec-ec1c-538f-9dfc-3db99cbf96ec")
+		(property "Reference" "D110"
+			(at 152.54 47.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 49.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a483251a-4a8e-51e3-af4b-5cb7d957db74")
+		)
+		(pin "2"
+			(uuid "ac43afc0-ac10-5719-a3e5-579fdd595e00")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 58 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24df7d39-c696-52ad-840c-11158a21125e")
+		(property "Reference" "D110"
+			(at 152.54 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e67b3973-21a7-5c96-9307-bdb573066c84")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D110")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 65 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bcf791c5-5818-590d-af52-9a19acdfd036")
+		(property "Reference" "D110"
+			(at 152.54 61.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 63.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "9caeede4-40f8-5460-b3da-31fb59fb1af3")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D110")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2f53cc8-5fd8-54d1-9c6b-49d2c827ab92")
+		(property "Reference" "D110"
+			(at 152.54 68.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 70.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "4a1bcb90-c4dd-5fec-8b48-e0552c4d69f8")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D110")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 79 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca16fefc-12b8-54e6-918f-272f3bddb359")
+		(property "Reference" "D110"
+			(at 152.54 75.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 77.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "81db9359-4942-5414-8ebe-9acd74282411")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D110")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f34b5082-807e-58ec-b12f-67f14c310cf4")
+		(property "Reference" "D111"
+			(at 152.54 82.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 84.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67a81cca-d32d-5ed0-8a76-de005a170f66")
+		)
+		(pin "2"
+			(uuid "5a8f3421-c4aa-5aab-9855-1d806c923bf2")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 93 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b7869a0-f541-5a39-97f5-473fcbd2af71")
+		(property "Reference" "D111"
+			(at 152.54 89.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 91.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "234f5ded-2c7b-5bc8-95c6-2b529411b4d9")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D111")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 100 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4a4674e-e68e-5aa9-8b13-18a509df9ce9")
+		(property "Reference" "D111"
+			(at 152.54 96.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 98.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "dd95b952-d2df-53c4-8cc0-5f91e80a4495")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D111")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 107 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bf906e0-4d6d-59a1-a655-fee3d8405ecb")
+		(property "Reference" "D111"
+			(at 152.54 103.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 105.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "d5f9bb3b-3e7f-5852-b5b8-e4a92440fdc5")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D111")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 152.54 114 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89c13010-c987-5e2e-b93a-ce7b62898a57")
+		(property "Reference" "D111"
+			(at 152.54 110.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 152.54 112.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 152.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 152.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "a764199e-ed64-5473-8837-3b28a0fdb597")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D111")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4af460e7-ea3e-5a3d-a146-0b8bc6d98fc6")
+		(property "Reference" "D112"
+			(at 207.54 12.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 14.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45199d19-50c3-5833-ba60-2f61b3162676")
+		)
+		(pin "2"
+			(uuid "b9079b24-7869-5c14-982c-5fcafc75ed8a")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 23 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "250ff6f3-10c1-5d3b-afc8-06fab562ff02")
+		(property "Reference" "D112"
+			(at 207.54 19.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 21.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "068b8c52-d29f-5397-b38b-a2c78af08081")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D112")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 30 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b2302ab-9ee1-5680-b2e7-15a117937af0")
+		(property "Reference" "D112"
+			(at 207.54 26.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 28.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "a8d77304-2b7e-5aa5-bb3b-7e8ca0a474c1")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D112")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 37 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64d5ff86-6fae-5f57-ab3c-fdc80c1a94e0")
+		(property "Reference" "D112"
+			(at 207.54 33.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 35.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "8413df6b-6915-558c-95e3-088048c3a745")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D112")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d51a4c00-bb97-505f-8440-e455449f2213")
+		(property "Reference" "D112"
+			(at 207.54 40.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 42.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "0b60f5a6-5312-5bf6-acce-d245daf7a91c")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D112")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "430ea962-c04a-56ba-be88-9d16fcde2fa3")
+		(property "Reference" "D113"
+			(at 207.54 47.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 49.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43dadc14-d094-5344-a34e-8959a8bab30a")
+		)
+		(pin "2"
+			(uuid "580f4e1e-9b48-543d-8175-7ec079a173f7")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 58 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8173969-9557-5eb8-9346-eef8f088bea6")
+		(property "Reference" "D113"
+			(at 207.54 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e7d5f80e-c15b-53bf-b6ed-9ceeb7238543")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D113")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 65 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bc93f56-0685-5cc2-9980-2a59c66f3214")
+		(property "Reference" "D113"
+			(at 207.54 61.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 63.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "4945b5d1-26e3-5413-8165-c8762c9feafe")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D113")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b4b04f1-a79b-57d9-9881-357ef2b58091")
+		(property "Reference" "D113"
+			(at 207.54 68.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 70.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "6fc976a1-1b09-51b8-9087-d4558532a14d")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D113")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 79 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26d1dbb3-04c2-5b71-921a-571e4e29dd63")
+		(property "Reference" "D113"
+			(at 207.54 75.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 77.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "8768597b-3c39-53ed-abc7-8590d4ad2aca")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D113")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56089abf-e752-5cb8-8d36-43252aa84929")
+		(property "Reference" "D114"
+			(at 207.54 82.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 84.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "339a5b17-795c-5104-af42-86a972b45f63")
+		)
+		(pin "2"
+			(uuid "7820a3c5-9980-5c29-91bf-c254c39b8661")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 93 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90edd345-910b-5fa2-a2de-d3511af9cd5a")
+		(property "Reference" "D114"
+			(at 207.54 89.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 91.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a7278707-842d-5d11-bd54-ddd9864db855")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D114")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 100 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "831291df-94d8-54bd-8a9e-8508374fc155")
+		(property "Reference" "D114"
+			(at 207.54 96.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 98.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 100 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "6aa99bd0-1fb5-588a-baf1-80cdd5883e42")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D114")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 107 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16d3a125-48f7-57ff-8aff-c29bd55dc087")
+		(property "Reference" "D114"
+			(at 207.54 103.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 105.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 107 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "bb81b944-4dc5-5837-afe0-1240c07409c1")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D114")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 114 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41b5598a-0bc9-56ae-8229-41c52d997126")
+		(property "Reference" "D114"
+			(at 207.54 110.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 112.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "99b0c8c3-a6e0-5242-bed7-593bb6855075")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D114")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 121 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85f25053-ac00-5523-ae3f-042fc228bbe5")
+		(property "Reference" "D115"
+			(at 207.54 117.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 119.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 121 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eabb4241-c395-5911-a4db-8cd5a575680c")
+		)
+		(pin "2"
+			(uuid "3c18958f-29e0-5a38-93d2-e882cfcaf7f7")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 128 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c07b8d9-d586-5499-bb41-9bace82f8058")
+		(property "Reference" "D115"
+			(at 207.54 124.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 126.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "f8c86fa6-897a-5c18-83b9-b9dcd88c20e3")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D115")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 135 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fea68c2-780c-5adb-abd1-30bdda485d3f")
+		(property "Reference" "D115"
+			(at 207.54 131.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 133.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "04a92d34-94fa-5b56-b7f7-7d71eb58dfff")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D115")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 142 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5182e883-c826-53ad-915c-59c7e624588d")
+		(property "Reference" "D115"
+			(at 207.54 138.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 140.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 142 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 142 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "b7d2bba4-9340-5525-a68c-2965f1d9e9ac")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D115")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:PESD5V0L5UY")
+		(at 207.54 149 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66f9a5be-79f6-5015-9bdd-33d5ca8d0754")
+		(property "Reference" "D115"
+			(at 207.54 145.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0L5UY"
+			(at 207.54 147.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:SOT65P210X110-6N"
+			(at 207.54 149 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 207.54 149 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "73da12c8-c0ce-5da1-a527-b4d1b3937d9d")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D115")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:USBLC6-2SC6")
+		(at 65 169 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b039ddf-732b-5c34-a253-5741e5481d5d")
+		(property "Reference" "D106"
+			(at 65 162.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USBLC6-2SC6"
+			(at 65 165.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:USBLC6-2SC6_SOT-23-6"
+			(at 65 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+			(at 65 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e30176d-7681-53ea-9403-320c5c48f800")
+		)
+		(pin "2"
+			(uuid "d0f8ee04-3eba-578b-9261-df8859a6f522")
+		)
+		(pin "3"
+			(uuid "5d7368ca-c371-55ac-95b4-f3db6ecf4542")
+		)
+		(pin "4"
+			(uuid "c36f7ce1-572b-52d8-9259-80afbae4b55c")
+		)
+		(pin "5"
+			(uuid "9326fb1b-b48f-5911-904d-2e3a7c226bb0")
+		)
+		(pin "6"
+			(uuid "52e52446-6932-5bba-be5c-0e8726aae263")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:USBLC6-2SC6")
+		(at 165 169 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f12043db-acd2-5b84-add5-e0777c5dd543")
+		(property "Reference" "D107"
+			(at 165 162.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USBLC6-2SC6"
+			(at 165 165.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:USBLC6-2SC6_SOT-23-6"
+			(at 165 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+			(at 165 169 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85aeb17a-39a1-5c69-adfc-4872e939f034")
+		)
+		(pin "2"
+			(uuid "7ccedad0-af6f-5b98-b8db-39e5b2881c6a")
+		)
+		(pin "3"
+			(uuid "daef5834-1b06-53b2-af21-3c11f7c4a5cb")
+		)
+		(pin "4"
+			(uuid "e7963e92-d34b-550e-b708-3f6f7104403f")
+		)
+		(pin "5"
+			(uuid "75527655-4b01-5305-95e1-ed4c1bacc44e")
+		)
+		(pin "6"
+			(uuid "f26c0e95-5061-5062-a2c5-67760a0611b2")
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a07/962d91c2-2b38-5263-a755-9b4dc04866db"
+					(reference "D107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "25")
+		)
+	)
+	(embedded_fonts no)
+)
