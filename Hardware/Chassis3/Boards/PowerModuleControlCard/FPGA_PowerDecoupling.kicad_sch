@@ -1,0 +1,9786 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4701666b-f648-5925-b442-e15d6791ce05")
+	(paper "USLetter")
+	(title_block
+		(title "OpenVVVF - Power Module Control Card")
+		(date "2026-12-02")
+		(rev "A")
+		(company "Corzine Lab, University of California, Santa Cruz")
+		(comment 1 "Sheet: FPGA_PowerDecoupling.kicad_sch - U10 unit 8: supplies, decoupling, power flags")
+		(comment 2 "DRAFT - pin mapping provisional - not for fabrication")
+	)
+	(lib_symbols
+		(symbol
+			"Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property
+				"Value"
+				"C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_fp_filters"
+				"C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"C_1_1"
+				(pin
+					passive
+					line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"InverterCom:LFE5U-25F-6TG144"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"U"
+				(at -20.32 33.02 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"LFE5U-25F-6TG144"
+				(at -20.32 30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				"InverterCom:LFE5U-25F-6TG144"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				"https://www.latticesemi.com/view_document?document_id=50461"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Lattice ECP5 FPGA, 24.3K LUTs, 98 user I/O, 1.1 V core, 144-pin TQFP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Height"
+				"1.6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Manufacturer_Name"
+				"Lattice Semiconductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Manufacturer_Part_Number"
+				"LFE5U-25F-6TG144"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"FPGA ECP5 Lattice LFE5U TQFP144"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_1_1"
+				(rectangle
+					(start -20.32 8.89)
+					(end 20.32 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 7"
+					(at 0 7.62 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 6.35 0)
+					(length 5.08)
+					(name
+						"PL5C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 6.35 180)
+					(length 5.08)
+					(name
+						"PL5D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 3.81 0)
+					(length 5.08)
+					(name
+						"PL5B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 3.81 180)
+					(length 5.08)
+					(name
+						"PL8A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 1.27 0)
+					(length 5.08)
+					(name
+						"PL8C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 1.27 180)
+					(length 5.08)
+					(name
+						"PL8B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -1.27 0)
+					(length 5.08)
+					(name
+						"PL8D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -1.27 180)
+					(length 5.08)
+					(name
+						"PL14A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -3.81 0)
+					(length 5.08)
+					(name
+						"PL14C/VREF1_7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -3.81 180)
+					(length 5.08)
+					(name
+						"PL14B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -6.35 0)
+					(length 5.08)
+					(name
+						"PL14D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -6.35 180)
+					(length 5.08)
+					(name
+						"PL23D/PCLKC7_0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_2_1"
+				(rectangle
+					(start -20.32 11.43)
+					(end 20.32 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 6"
+					(at 0 10.16 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 8.89 0)
+					(length 5.08)
+					(name
+						"PL32B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 8.89 180)
+					(length 5.08)
+					(name
+						"PL35B/VREF1_6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 6.35 0)
+					(length 5.08)
+					(name
+						"PL35C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"22"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 6.35 180)
+					(length 5.08)
+					(name
+						"PL35D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"23"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 3.81 0)
+					(length 5.08)
+					(name
+						"PL38A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"24"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 3.81 180)
+					(length 5.08)
+					(name
+						"PL38B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"25"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 1.27 0)
+					(length 5.08)
+					(name
+						"PL41C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"26"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 1.27 180)
+					(length 5.08)
+					(name
+						"PL41D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"27"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -1.27 0)
+					(length 5.08)
+					(name
+						"PL44A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"28"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -1.27 180)
+					(length 5.08)
+					(name
+						"PL44B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"30"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -3.81 0)
+					(length 5.08)
+					(name
+						"PL44C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"31"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -3.81 180)
+					(length 5.08)
+					(name
+						"PL44D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"33"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -6.35 0)
+					(length 5.08)
+					(name
+						"PL47A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"34"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -6.35 180)
+					(length 5.08)
+					(name
+						"PL47B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"35"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -8.89 0)
+					(length 5.08)
+					(name
+						"PL47C/LLC_GPLL0T_IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"37"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_3_1"
+				(rectangle
+					(start -20.32 17.78)
+					(end 20.32 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 8 / CONFIG / JTAG"
+					(at 0 16.51 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 15.24 0)
+					(length 5.08)
+					(name
+						"PB6A/D5/MISO2/IO5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"39"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 15.24 180)
+					(length 5.08)
+					(name
+						"PB4A/D7/IO7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"40"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 12.7 0)
+					(length 5.08)
+					(name
+						"PB6B/D4/MOSI2/IO4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"41"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 12.7 180)
+					(length 5.08)
+					(name
+						"PB4B/D6/IO6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"44"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 10.16 0)
+					(length 5.08)
+					(name
+						"PB9A/D3/IO3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"45"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 10.16 180)
+					(length 5.08)
+					(name
+						"PB11A/D1/MISO/IO1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"46"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 7.62 0)
+					(length 5.08)
+					(name
+						"PB11B/D0/MOSI/IO0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"47"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 7.62 180)
+					(length 5.08)
+					(name
+						"PB13A/SN/CSN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"48"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 5.08 0)
+					(length 5.08)
+					(name
+						"PB15A/HOLDN/DI/BUSY/CSSPIN/CEN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"49"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 5.08 180)
+					(length 5.08)
+					(name
+						"PB13B/CS1N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"50"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 2.54 0)
+					(length 5.08)
+					(name
+						"PB15B/DOUT/CSON"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"51"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 2.54 180)
+					(length 5.08)
+					(name
+						"PB18A/WRITEN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"52"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 0 0)
+					(length 5.08)
+					(name
+						"CCLK/MCLK/SCK"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"54"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name
+						"INITN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"55"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -2.54 0)
+					(length 5.08)
+					(name
+						"DONE"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"56"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name
+						"PROGRAMN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"57"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at -25.4 -5.08 0)
+					(length 5.08)
+					(name
+						"CFG_2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"58"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at 25.4 -5.08 180)
+					(length 5.08)
+					(name
+						"CFG_1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"59"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					output
+					line
+					(at -25.4 -7.62 0)
+					(length 5.08)
+					(name
+						"TDO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"60"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at 25.4 -7.62 180)
+					(length 5.08)
+					(name
+						"TDI"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"61"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at -25.4 -10.16 0)
+					(length 5.08)
+					(name
+						"CFG_0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"62"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at 25.4 -10.16 180)
+					(length 5.08)
+					(name
+						"TCK"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"63"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at -25.4 -12.7 0)
+					(length 5.08)
+					(name
+						"TMS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"64"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					no_connect
+					line
+					(at 25.4 -12.7 180)
+					(length 5.08)
+					(name
+						"NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"109"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					no_connect
+					line
+					(at -25.4 -15.24 0)
+					(length 5.08)
+					(name
+						"NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"144"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_4_1"
+				(rectangle
+					(start -20.32 11.43)
+					(end 20.32 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 3"
+					(at 0 10.16 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 8.89 0)
+					(length 5.08)
+					(name
+						"PR47B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"67"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 8.89 180)
+					(length 5.08)
+					(name
+						"PR47D/LRC_GPLL0C_IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"68"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 6.35 0)
+					(length 5.08)
+					(name
+						"PR47C/LRC_GPLL0T_IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"69"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 6.35 180)
+					(length 5.08)
+					(name
+						"PR47A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"71"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 3.81 0)
+					(length 5.08)
+					(name
+						"PR44C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"72"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 3.81 180)
+					(length 5.08)
+					(name
+						"PR41D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"73"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 1.27 0)
+					(length 5.08)
+					(name
+						"PR41C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"74"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 1.27 180)
+					(length 5.08)
+					(name
+						"PR41B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"76"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -1.27 0)
+					(length 5.08)
+					(name
+						"PR41A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"77"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -1.27 180)
+					(length 5.08)
+					(name
+						"PR35D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"78"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -3.81 0)
+					(length 5.08)
+					(name
+						"PR35B/VREF1_3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"79"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -3.81 180)
+					(length 5.08)
+					(name
+						"PR35C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"80"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -6.35 0)
+					(length 5.08)
+					(name
+						"PR35A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"81"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -6.35 180)
+					(length 5.08)
+					(name
+						"PR32D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"82"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -8.89 0)
+					(length 5.08)
+					(name
+						"PR32C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"84"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_5_1"
+				(rectangle
+					(start -20.32 12.7)
+					(end 20.32 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 2"
+					(at 0 11.43 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 10.16 0)
+					(length 5.08)
+					(name
+						"PR23D/PCLKC2_0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"88"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 10.16 180)
+					(length 5.08)
+					(name
+						"PR23B/PCLKC2_1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"89"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 7.62 0)
+					(length 5.08)
+					(name
+						"PR23C/PCLKT2_0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"90"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 7.62 180)
+					(length 5.08)
+					(name
+						"PR23A/PCLKT2_1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"91"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 5.08 0)
+					(length 5.08)
+					(name
+						"PR20D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"92"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 5.08 180)
+					(length 5.08)
+					(name
+						"PR20B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"93"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 2.54 0)
+					(length 5.08)
+					(name
+						"PR20C/GR_PCLK2_0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"94"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 2.54 180)
+					(length 5.08)
+					(name
+						"PR20A/GR_PCLK2_1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"95"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 0 0)
+					(length 5.08)
+					(name
+						"PR14B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"97"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name
+						"PR14C/VREF1_2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"98"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -2.54 0)
+					(length 5.08)
+					(name
+						"PR14A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"99"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name
+						"PR8D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"102"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -5.08 0)
+					(length 5.08)
+					(name
+						"PR8B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"103"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -5.08 180)
+					(length 5.08)
+					(name
+						"PR8C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"104"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -7.62 0)
+					(length 5.08)
+					(name
+						"PR8A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"105"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -7.62 180)
+					(length 5.08)
+					(name
+						"PR2D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"106"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -10.16 0)
+					(length 5.08)
+					(name
+						"PR2C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"107"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -10.16 180)
+					(length 5.08)
+					(name
+						"PR2B/S0_IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"108"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_6_1"
+				(rectangle
+					(start -20.32 11.43)
+					(end 20.32 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 1"
+					(at 0 10.16 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 8.89 0)
+					(length 5.08)
+					(name
+						"PT67A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"110"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 8.89 180)
+					(length 5.08)
+					(name
+						"PT62B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"111"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 6.35 0)
+					(length 5.08)
+					(name
+						"PT62A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"112"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 6.35 180)
+					(length 5.08)
+					(name
+						"PT60B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"113"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 3.81 0)
+					(length 5.08)
+					(name
+						"PT60A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"114"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 3.81 180)
+					(length 5.08)
+					(name
+						"PT58B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"115"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 1.27 0)
+					(length 5.08)
+					(name
+						"PT58A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"116"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 1.27 180)
+					(length 5.08)
+					(name
+						"PT56B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"117"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -1.27 0)
+					(length 5.08)
+					(name
+						"PT56A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"118"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -1.27 180)
+					(length 5.08)
+					(name
+						"PT53B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"119"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -3.81 0)
+					(length 5.08)
+					(name
+						"PT53A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"120"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -3.81 180)
+					(length 5.08)
+					(name
+						"PT51A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"121"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -6.35 0)
+					(length 5.08)
+					(name
+						"PT42B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"124"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -6.35 180)
+					(length 5.08)
+					(name
+						"PT42A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"125"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -8.89 0)
+					(length 5.08)
+					(name
+						"PT40B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"126"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -8.89 180)
+					(length 5.08)
+					(name
+						"PT40A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"127"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_7_1"
+				(rectangle
+					(start -20.32 7.62)
+					(end 20.32 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"BANK 0"
+					(at 0 6.35 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 5.08 0)
+					(length 5.08)
+					(name
+						"PT29A/PCLKT0_0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"128"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 5.08 180)
+					(length 5.08)
+					(name
+						"PT15B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"133"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 2.54 0)
+					(length 5.08)
+					(name
+						"PT15A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"134"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 2.54 180)
+					(length 5.08)
+					(name
+						"PT13B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"135"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 0 0)
+					(length 5.08)
+					(name
+						"PT13A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"136"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name
+						"PT9B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"139"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -2.54 0)
+					(length 5.08)
+					(name
+						"PT9A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"140"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name
+						"PT6B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"141"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at -25.4 -5.08 0)
+					(length 5.08)
+					(name
+						"PT4B"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"142"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					bidirectional
+					line
+					(at 25.4 -5.08 180)
+					(length 5.08)
+					(name
+						"PT6A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"143"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"LFE5U-25F-6TG144_8_1"
+				(rectangle
+					(start -20.32 22.86)
+					(end 20.32 -22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text
+					"POWER / GROUND"
+					(at 0 21.59 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(thickness 0.2)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 20.32 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 20.32 180)
+					(length 5.08)
+					(name
+						"VCCIO7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 17.78 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 17.78 180)
+					(length 5.08)
+					(name
+						"VCCIO6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 15.24 0)
+					(length 5.08)
+					(name
+						"VCCAUX"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 15.24 180)
+					(length 5.08)
+					(name
+						"VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 12.7 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 12.7 180)
+					(length 5.08)
+					(name
+						"VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"29"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 10.16 0)
+					(length 5.08)
+					(name
+						"VSSIO6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"32"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 10.16 180)
+					(length 5.08)
+					(name
+						"VCCIO6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"36"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 7.62 0)
+					(length 5.08)
+					(name
+						"VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"38"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 7.62 180)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"42"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 5.08 0)
+					(length 5.08)
+					(name
+						"VCCIO8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"43"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 5.08 180)
+					(length 5.08)
+					(name
+						"VCCAUX"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"53"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 2.54 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"65"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 2.54 180)
+					(length 5.08)
+					(name
+						"VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"66"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 0 0)
+					(length 5.08)
+					(name
+						"VCCIO3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"70"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"75"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -2.54 0)
+					(length 5.08)
+					(name
+						"VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"83"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"85"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -5.08 0)
+					(length 5.08)
+					(name
+						"VCCIO3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"86"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -5.08 180)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"87"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -7.62 0)
+					(length 5.08)
+					(name
+						"VCCAUX"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"96"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -7.62 180)
+					(length 5.08)
+					(name
+						"VCCIO2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"100"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -10.16 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"101"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -10.16 180)
+					(length 5.08)
+					(name
+						"VCCIO1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"122"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -12.7 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"123"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -12.7 180)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"129"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -15.24 0)
+					(length 5.08)
+					(name
+						"VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"130"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -15.24 180)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"131"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -17.78 0)
+					(length 5.08)
+					(name
+						"VCCAUX"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"132"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 25.4 -17.78 180)
+					(length 5.08)
+					(name
+						"VCCIO0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"137"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at -25.4 -20.32 0)
+					(length 5.08)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number
+						"138"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:+1V1"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#PWR"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"+1V1"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Power symbol +1V1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"+1V1_0_0"
+				(pin
+					power_in
+					line
+					(at 0 0 90)
+					(length 0)
+					(name
+						"+1V1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"+1V1_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+						(xy -1.27 2.54)
+						(xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:+2V5"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#PWR"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"+2V5"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Power symbol +2V5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"+2V5_0_0"
+				(pin
+					power_in
+					line
+					(at 0 0 90)
+					(length 0)
+					(name
+						"+2V5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"+2V5_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+						(xy -1.27 2.54)
+						(xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#PWR"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"+3V3"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Power symbol +3V3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"+3V3_0_0"
+				(pin
+					power_in
+					line
+					(at 0 0 90)
+					(length 0)
+					(name
+						"+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"+3V3_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+						(xy -1.27 2.54)
+						(xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#PWR"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"GND"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Power symbol GND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"GND_0_0"
+				(pin
+					power_in
+					line
+					(at 0 0 270)
+					(length 0)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol
+			"power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property
+				"Reference"
+				"#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Footprint"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Datasheet"
+				""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Description"
+				"Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"ki_keywords"
+				"flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"PWR_FLAG_0_0"
+				(pin
+					power_out
+					line
+					(at 0 0 90)
+					(length 0)
+					(name
+						""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol
+				"PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08afa436-d64f-5d03-9c7e-80c84f279ac3")
+		(property
+			"Reference"
+			"#PWR90432"
+			(at 12.3 18.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "54a02e95-7982-57a6-b68d-658295bfa576")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90432")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.34 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8c8c06a-6e48-5476-85f9-3569786977a7")
+		(property
+			"Reference"
+			"#PWR90431"
+			(at 78.34 18.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 78.34 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "d65582f6-adca-5013-bb0c-51e10d198bd8")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90431")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 21.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2053e571-5d25-57ca-8c9a-f8f1dbc34a57")
+		(property
+			"Reference"
+			"#PWR90430"
+			(at 12.3 21.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "12af1bbc-6cf7-5627-a0b3-a4d028f04159")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90430")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.34 21.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0702087-b9ef-56e5-8a10-f9940f0c80c2")
+		(property
+			"Reference"
+			"#PWR90429"
+			(at 78.34 21.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 78.34 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 21.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "88dd6722-1dcd-5ab2-b1ae-a528ed483df8")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90429")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 12.3 23.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5f1fd23-8bb1-50e5-a4d2-bc92866d0ea0")
+		(property
+			"Reference"
+			"#PWR90428"
+			(at 12.3 23.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+2V5"
+			(at 12.3 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "a3aba6c5-81b7-5dd4-97d8-283423d36292")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90428")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 78.34 23.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "294bd5bb-6d1f-54be-8418-dddfd0380042")
+		(property
+			"Reference"
+			"#PWR90427"
+			(at 78.34 23.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 78.34 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 23.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "f656ec9d-ba31-53a6-bb90-188c6f712ed8")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90427")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 26.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f3fa3e7-26f1-5dad-a2d6-4cb8067768fb")
+		(property
+			"Reference"
+			"#PWR90426"
+			(at 12.3 26.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "b2e8e7f6-b6e5-5a13-9373-31fd7c31094d")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90426")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 78.34 26.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ace94de-d02f-5043-bbaf-cb53a03fc606")
+		(property
+			"Reference"
+			"#PWR90425"
+			(at 78.34 26.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 78.34 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 26.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "f281fb08-1b33-5666-b966-71e8f19a4b82")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90425")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 28.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ff0b845-9693-535a-a9b5-3a84491d6298")
+		(property
+			"Reference"
+			"#PWR90424"
+			(at 12.3 28.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "122c238b-5e42-5090-b3ca-89b5c12a85f5")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90424")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.34 28.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2f62ca7-f744-5df6-8b49-8ec2c59334e1")
+		(property
+			"Reference"
+			"#PWR90423"
+			(at 78.34 28.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 78.34 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 28.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "57cb2027-5bd4-5713-8110-162c66318345")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90423")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 12.3 31.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe1c3ce9-37fd-534b-a583-aabc0528f5a1")
+		(property
+			"Reference"
+			"#PWR90422"
+			(at 12.3 31.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 12.3 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "f1920e64-0e52-5764-b32f-f3acd2afcfd7")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90422")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.34 31.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce3ee458-b226-5bbd-a0db-86ade56dda79")
+		(property
+			"Reference"
+			"#PWR90421"
+			(at 78.34 31.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 78.34 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 31.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "7440ffc6-5c60-55d9-9337-38cca9da46b8")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90421")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 12.3 33.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c6f2a16-b1cb-5561-982f-f7c6628dc453")
+		(property
+			"Reference"
+			"#PWR90420"
+			(at 12.3 33.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 12.3 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "619c3d10-3c00-5926-b5a0-c7bcd9e1d08f")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90420")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 78.34 33.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68be5ee9-e732-5559-9bc8-6397fcecfabc")
+		(property
+			"Reference"
+			"#PWR90419"
+			(at 78.34 33.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+2V5"
+			(at 78.34 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 33.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "117af46c-5cb3-5b71-9e45-dfecc52bcd39")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90419")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 36.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "383a2851-0f58-5bf8-9846-de1928d5c1e3")
+		(property
+			"Reference"
+			"#PWR90418"
+			(at 12.3 36.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "a3a48e43-fcd2-57a3-b41d-7f6fc99274ef")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90418")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 78.34 36.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cab5ed4a-75c4-5a67-9f72-172040478129")
+		(property
+			"Reference"
+			"#PWR90417"
+			(at 78.34 36.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 78.34 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 36.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "9fc4d031-f333-5f90-badc-6688349125d4")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90417")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 12.3 38.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "226f23c9-b1d1-5daa-af98-2ec21ad7148e")
+		(property
+			"Reference"
+			"#PWR90416"
+			(at 12.3 38.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 12.3 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "babedba2-58cb-500d-8cec-9f794e818654")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90416")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.34 38.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3e08a4de-0f6f-5750-b2b6-120b90a6d251")
+		(property
+			"Reference"
+			"#PWR90415"
+			(at 78.34 38.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 78.34 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "2ef8507a-26f0-5fa6-9550-bd66f23095c3")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90415")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 12.3 41.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87ac5b32-b03c-50b8-95a7-188113144478")
+		(property
+			"Reference"
+			"#PWR90414"
+			(at 12.3 41.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 12.3 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "5348135c-9cf2-5452-932f-a35ca85f3768")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90414")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.34 41.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "796db062-44dc-524a-a7e7-59438615115f")
+		(property
+			"Reference"
+			"#PWR90413"
+			(at 78.34 41.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 78.34 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 41.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "8dd54cf4-6a8f-5f13-99cb-d2424c043eb1")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90413")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 12.3 44.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46c86fb9-83a5-5397-af97-de5b110d35ed")
+		(property
+			"Reference"
+			"#PWR90412"
+			(at 12.3 44.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 12.3 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "c7f316e4-fffc-575e-a8c9-ed8af1562d16")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90412")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.34 44.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d561f836-968e-5878-bb84-649a8bde49fb")
+		(property
+			"Reference"
+			"#PWR90411"
+			(at 78.34 44.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 78.34 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 44.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "e95ac327-0383-51e8-94ce-7537e52eac9d")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90411")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 12.3 46.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b6d3859-24e7-5dc9-938f-7d97c7c56230")
+		(property
+			"Reference"
+			"#PWR90410"
+			(at 12.3 46.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+2V5"
+			(at 12.3 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "97d061c7-fbec-5403-a4b3-d03f340c98c5")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90410")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.34 46.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9ded7a7-473c-5240-a12d-00823f50354c")
+		(property
+			"Reference"
+			"#PWR90409"
+			(at 78.34 46.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 78.34 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 46.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "61db61c9-fb8a-599d-b6c4-e60c39a80d1e")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90409")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 49.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94d4732b-3309-5cf0-a791-407184ffd0e6")
+		(property
+			"Reference"
+			"#PWR90408"
+			(at 12.3 49.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "ea24bd70-b046-563d-87f6-cd3487e798f6")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90408")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.34 49.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ecdcda8-2c83-5846-80ee-be5c4ae62877")
+		(property
+			"Reference"
+			"#PWR90407"
+			(at 78.34 49.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 78.34 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 49.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "ba583e1b-54f6-51ab-b166-167080cf4916")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 51.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0e4c83c-15e7-5a4a-b912-072302a22f85")
+		(property
+			"Reference"
+			"#PWR90406"
+			(at 12.3 51.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "dc8b0626-e048-5655-b8d8-08851c47b344")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90406")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.34 51.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6e600c8-42af-5686-adca-9fb683645d53")
+		(property
+			"Reference"
+			"#PWR90405"
+			(at 78.34 51.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 78.34 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 51.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "fa60ee1f-e243-583d-9fe6-268c5b7982cc")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90405")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 12.3 54.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc4d7bc0-f193-5a30-a4ab-44168e6153d9")
+		(property
+			"Reference"
+			"#PWR90404"
+			(at 12.3 54.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 12.3 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "691a67f3-000c-53f1-8dc3-543b55003f06")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.34 54.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "50d37a81-a927-5e69-bad4-3f9032c93f6c")
+		(property
+			"Reference"
+			"#PWR90403"
+			(at 78.34 54.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 78.34 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 54.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "3bd6f950-8f9b-5ba2-a40c-faef61a80bdc")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 12.3 56.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d649ccf8-1ba9-54a6-bb4c-36907cd2a988")
+		(property
+			"Reference"
+			"#PWR90402"
+			(at 12.3 56.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+2V5"
+			(at 12.3 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "5c6014f1-350f-58d5-b423-88c244e48d54")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.34 56.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1979b2b6-bcca-5f8d-b894-b3f803fe8dbb")
+		(property
+			"Reference"
+			"#PWR90401"
+			(at 78.34 56.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 78.34 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 78.34 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 78.34 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 78.34 56.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "5ca6aeae-5227-55b6-b7ce-47562abeca34")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 12.3 59.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af8a13f3-ca44-5ea6-9ee8-9e84258aa865")
+		(property
+			"Reference"
+			"#PWR90400"
+			(at 12.3 59.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 12.3 59.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 12.3 59.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 12.3 59.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol"
+			(at 12.3 59.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "8c4cf8d2-7180-588d-a508-f2da4cc4a7ef")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR90400")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:LFE5U-25F-6TG144")
+		(at 45.32 38.94 0)
+		(unit 8)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06d545c3-d268-441c-b9ca-c0ada59af12b")
+		(property
+			"Reference"
+			"U10"
+			(at 45.32 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"LFE5U-25F-6TG144"
+			(at 45.32 13.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"InverterCom:LFE5U-25F-6TG144"
+			(at 45.32 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			"https://www.latticesemi.com/view_document?document_id=50461"
+			(at 45.32 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"ECP5 FPGA, 25K LUT, TQFP-144 (TG package)"
+			(at 45.32 38.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"8"
+			(uuid "b40a74b3-7b63-4e60-8045-42d73f8d1664")
+		)
+		(pin
+			"9"
+			(uuid "62c52ea5-82dd-459a-ad96-22925bd40437")
+		)
+		(pin
+			"15"
+			(uuid "277d872a-df5e-4341-bff8-fc358d260122")
+		)
+		(pin
+			"16"
+			(uuid "9e45e4c4-c94b-4083-9810-3344f23c20ef")
+		)
+		(pin
+			"17"
+			(uuid "16fb4f40-1cfe-4160-ac90-83f6572c0d37")
+		)
+		(pin
+			"20"
+			(uuid "eab801e2-c140-4340-bcbf-654a4d23f968")
+		)
+		(pin
+			"21"
+			(uuid "ba78f7ea-0772-4866-8d33-6f8fe4a9a701")
+		)
+		(pin
+			"29"
+			(uuid "e969305e-6417-4cf9-ae4c-bf42d49303fe")
+		)
+		(pin
+			"32"
+			(uuid "8ef6d7ce-fa28-40db-87bd-3a805c3e7637")
+		)
+		(pin
+			"36"
+			(uuid "35580d45-0c62-4f29-8d03-bea2c6c61ccb")
+		)
+		(pin
+			"38"
+			(uuid "0afa58b4-141f-4653-b00b-7984f0685445")
+		)
+		(pin
+			"42"
+			(uuid "392fbd77-5af3-4796-b5a2-58604f13538b")
+		)
+		(pin
+			"43"
+			(uuid "2aa5b511-6e47-4c8b-a067-a404ff14412a")
+		)
+		(pin
+			"53"
+			(uuid "f0846bc3-889e-4014-9262-a8b7200f4ac5")
+		)
+		(pin
+			"65"
+			(uuid "3f7e48cb-15a6-40b2-ad46-fa3953f7b870")
+		)
+		(pin
+			"66"
+			(uuid "6e3e750f-2582-43cd-9f00-b89dce59fdf2")
+		)
+		(pin
+			"70"
+			(uuid "37051d8c-60f8-45db-802f-4d97a4e4bbc1")
+		)
+		(pin
+			"75"
+			(uuid "da1ebf48-dc65-4c4a-8b46-3e209150f2be")
+		)
+		(pin
+			"83"
+			(uuid "1ef10fb8-66af-471d-8465-480f069fbb92")
+		)
+		(pin
+			"85"
+			(uuid "8aa8a3bc-2b6b-4b54-bca7-c2b62dcde2aa")
+		)
+		(pin
+			"86"
+			(uuid "cf3c2f67-c863-4554-913b-e8a4ae80a120")
+		)
+		(pin
+			"87"
+			(uuid "92a0e562-fca5-45a6-904d-1d8b63264a30")
+		)
+		(pin
+			"96"
+			(uuid "7540bab5-b5f4-44fa-85e8-5bc7d7bde8ca")
+		)
+		(pin
+			"100"
+			(uuid "6ef0e8ba-5572-41c3-8074-3a21ac3632e7")
+		)
+		(pin
+			"101"
+			(uuid "f13383f4-533d-428e-b23e-b9260b18d44c")
+		)
+		(pin
+			"122"
+			(uuid "75e74151-2167-4e0d-89a6-d78e1e7ec04e")
+		)
+		(pin
+			"123"
+			(uuid "5a2a74c3-a2ee-45ee-b142-f1580badd368")
+		)
+		(pin
+			"129"
+			(uuid "818b02cc-03e1-4160-af3c-a2ff84063e3a")
+		)
+		(pin
+			"130"
+			(uuid "eea022e9-8d5d-43f1-9e61-e24f6cb91fc9")
+		)
+		(pin
+			"131"
+			(uuid "71728cbb-3e13-4f95-95a0-107d92dad351")
+		)
+		(pin
+			"132"
+			(uuid "ca098ea8-c24f-4b56-8e78-30af0e10aa09")
+		)
+		(pin
+			"137"
+			(uuid "5690369f-16cd-433d-b66d-0637cb8790e6")
+		)
+		(pin
+			"138"
+			(uuid "85b619bf-8ae1-47d9-b990-0a9756c459de")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "U10")
+					(unit 8)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 19.92 18.62)
+			(xy 12.3 18.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e8dc59-4f01-46a4-8d80-0cd6f3f7fa22")
+	)
+	(wire
+		(pts
+			(xy 70.72 18.62)
+			(xy 78.34 18.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b78ebe8b-701b-4e9a-b1f3-0d40f4a96a4a")
+	)
+	(wire
+		(pts
+			(xy 19.92 21.16)
+			(xy 12.3 21.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fde437c0-0ed3-4cab-8a59-696ccd909815")
+	)
+	(wire
+		(pts
+			(xy 70.72 21.16)
+			(xy 78.34 21.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb2f83a7-29b6-4c42-a565-81ad21d391fb")
+	)
+	(wire
+		(pts
+			(xy 19.92 23.7)
+			(xy 12.3 23.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c355e640-e9b5-4edf-a213-2dd801a749e4")
+	)
+	(wire
+		(pts
+			(xy 70.72 23.7)
+			(xy 78.34 23.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95123e96-a389-4ae9-8524-b6f0010b7dd9")
+	)
+	(wire
+		(pts
+			(xy 19.92 26.24)
+			(xy 12.3 26.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7855b13-a95b-4fc4-a9fe-4b6e92df528b")
+	)
+	(wire
+		(pts
+			(xy 70.72 26.24)
+			(xy 78.34 26.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f770c2-b459-4c31-9f1e-26305f6d5fda")
+	)
+	(wire
+		(pts
+			(xy 19.92 28.78)
+			(xy 12.3 28.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f72b72a9-4011-4d36-bac1-63feb94dfa6f")
+	)
+	(wire
+		(pts
+			(xy 70.72 28.78)
+			(xy 78.34 28.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c65f0ce-f8e7-47c3-b220-9522779478b5")
+	)
+	(wire
+		(pts
+			(xy 19.92 31.32)
+			(xy 12.3 31.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddb796f0-8168-49bc-b594-bc4d43048322")
+	)
+	(wire
+		(pts
+			(xy 70.72 31.32)
+			(xy 78.34 31.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70ff923b-0e10-4b77-8444-66ba0c654230")
+	)
+	(wire
+		(pts
+			(xy 19.92 33.86)
+			(xy 12.3 33.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff94aac-3c1d-4014-9c3a-9528f4f6f039")
+	)
+	(wire
+		(pts
+			(xy 70.72 33.86)
+			(xy 78.34 33.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5200c28b-0fe1-4fa4-8c1e-4a070155fa80")
+	)
+	(wire
+		(pts
+			(xy 19.92 36.4)
+			(xy 12.3 36.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15690a4d-800a-46e4-9c82-f890566bdd3a")
+	)
+	(wire
+		(pts
+			(xy 70.72 36.4)
+			(xy 78.34 36.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb5d7e6-e4f2-4e4c-938f-8127e183fd22")
+	)
+	(wire
+		(pts
+			(xy 19.92 38.94)
+			(xy 12.3 38.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eeb0d26-66d0-4d7f-a804-0984ce5e6fc5")
+	)
+	(wire
+		(pts
+			(xy 70.72 38.94)
+			(xy 78.34 38.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c301faf-1d4e-4b6b-81e7-51d374716041")
+	)
+	(wire
+		(pts
+			(xy 19.92 41.48)
+			(xy 12.3 41.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f63c5f-de6f-42d9-b726-fa4a41aa0961")
+	)
+	(wire
+		(pts
+			(xy 70.72 41.48)
+			(xy 78.34 41.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a966a29e-7e5e-4e9c-9378-ab880bb63646")
+	)
+	(wire
+		(pts
+			(xy 19.92 44.02)
+			(xy 12.3 44.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe1022d-ed15-4150-956f-d39dd89e5757")
+	)
+	(wire
+		(pts
+			(xy 70.72 44.02)
+			(xy 78.34 44.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66cb8c04-bd6d-44c5-baf7-a2dd6194760f")
+	)
+	(wire
+		(pts
+			(xy 19.92 46.56)
+			(xy 12.3 46.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdd5a7a6-8a51-4440-91a4-70d9c6b8d177")
+	)
+	(wire
+		(pts
+			(xy 70.72 46.56)
+			(xy 78.34 46.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26c085e1-4aba-435a-9615-4e0a03aa6498")
+	)
+	(wire
+		(pts
+			(xy 19.92 49.1)
+			(xy 12.3 49.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46932428-f764-4004-9e06-53e8e1f5c1e3")
+	)
+	(wire
+		(pts
+			(xy 70.72 49.1)
+			(xy 78.34 49.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4020346-bf4b-4b1b-b614-845101877454")
+	)
+	(wire
+		(pts
+			(xy 19.92 51.64)
+			(xy 12.3 51.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74a037bb-330b-4735-987b-d9589b008c42")
+	)
+	(wire
+		(pts
+			(xy 70.72 51.64)
+			(xy 78.34 51.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "996dbcec-f0c7-4646-bf75-392eee3e4f84")
+	)
+	(wire
+		(pts
+			(xy 19.92 54.18)
+			(xy 12.3 54.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4999e06-4a52-44ae-b8b8-3952d8eff055")
+	)
+	(wire
+		(pts
+			(xy 70.72 54.18)
+			(xy 78.34 54.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f656c5a7-ef7b-4124-a6cd-e87471c145a4")
+	)
+	(wire
+		(pts
+			(xy 19.92 56.72)
+			(xy 12.3 56.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59bbad74-8676-463f-aeff-302214da436f")
+	)
+	(wire
+		(pts
+			(xy 70.72 56.72)
+			(xy 78.34 56.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0bd1fd6-f6c5-474a-b9d6-da4b4d8b2437")
+	)
+	(wire
+		(pts
+			(xy 19.92 59.26)
+			(xy 12.3 59.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51878db9-fbb4-4e36-bf23-4e01f8af47cf")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 101.195 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06fd3394-f98d-462a-9529-d741a9ddde36")
+		(property
+			"Reference"
+			"C300"
+			(at 106.275 16.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 106.275 19.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 101.195 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 101.195 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Unpolarized capacitor"
+			(at 101.195 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "847efbe9-23c1-4624-8926-a7bfa4b0dfb2")
+		)
+		(pin
+			"2"
+			(uuid "a7dc1cad-4aa8-49d9-a361-ec05c07fdeae")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "C300")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 101.195 14.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c94ef50e-1ba1-46e1-836f-0d9c82ea7c42")
+		(property
+			"Reference"
+			"#PWR0300"
+			(at 101.195 8.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 101.195 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 101.195 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 101.195 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol +1V1"
+			(at 101.195 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "21ed9de2-23a0-498a-9a64-f17b82c27859")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0300")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.195 22.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37a5fb65-bf40-4461-97a5-c09cddbff766")
+		(property
+			"Reference"
+			"#PWR0301"
+			(at 101.195 16.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 101.195 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 101.195 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 101.195 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 101.195 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "69e28190-9ceb-4a74-8493-f438f96bd2c8")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 143.385 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4686797e-a8ee-4335-90c5-4b21fc404113")
+		(property
+			"Reference"
+			"C301"
+			(at 148.465 16.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"10uF"
+			(at 148.465 19.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 143.385 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 143.385 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Unpolarized capacitor"
+			(at 143.385 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "868df175-05d1-4cde-b659-912fc6063a37")
+		)
+		(pin
+			"2"
+			(uuid "2ee0ef2c-3d36-4c52-b476-16d0dfddaf44")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "C301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 143.385 14.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfdf85aa-ad13-4060-91ae-bd682c3b1887")
+		(property
+			"Reference"
+			"#PWR0302"
+			(at 143.385 8.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+1V1"
+			(at 143.385 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 143.385 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 143.385 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol +1V1"
+			(at 143.385 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "bc5df1a7-be93-475c-ba79-53686f0d5711")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.385 22.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ce1988b-f882-4010-a1a9-6ab8a28f2617")
+		(property
+			"Reference"
+			"#PWR0303"
+			(at 143.385 16.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 143.385 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 143.385 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 143.385 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 143.385 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "2fec45a5-ba9d-4192-8231-6ac58fa7e0aa")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 115.45 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46f859a6-bed5-4047-9780-3a09b828d480")
+		(property
+			"Reference"
+			"C302"
+			(at 120.53 16.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 120.53 19.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 115.45 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 115.45 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Unpolarized capacitor"
+			(at 115.45 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "ff9f0c62-7ae6-4f59-806d-bbf01d0661d4")
+		)
+		(pin
+			"2"
+			(uuid "2b55fc51-0203-4643-8aa0-ba19bf580b6d")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "C302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 115.45 14.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82127fdb-9c2c-4456-a49b-d5625178d178")
+		(property
+			"Reference"
+			"#PWR0304"
+			(at 115.45 8.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+2V5"
+			(at 115.45 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 115.45 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 115.45 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol +2V5"
+			(at 115.45 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "878a5524-c4af-45b8-96dc-66077a1bc6d3")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.45 22.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "014bde75-1f02-4260-aa12-c6d3afe2e6af")
+		(property
+			"Reference"
+			"#PWR0305"
+			(at 115.45 16.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 115.45 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 115.45 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 115.45 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 115.45 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "6de69b5d-d7e4-4184-a2b0-012310b66d4c")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 157.065 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "016502d5-2cd7-4602-8fb8-1d8a1f61a4a3")
+		(property
+			"Reference"
+			"C303"
+			(at 162.145 16.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"10uF"
+			(at 162.145 19.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 157.065 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 157.065 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Unpolarized capacitor"
+			(at 157.065 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "8cc6015e-392a-491b-adb4-9bc67fcdbab0")
+		)
+		(pin
+			"2"
+			(uuid "41d483c6-c407-4390-a83a-867dacc836d4")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "C303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 157.065 14.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "48955971-95c5-4bf1-9260-b1e76832a522")
+		(property
+			"Reference"
+			"#PWR0306"
+			(at 157.065 8.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+2V5"
+			(at 157.065 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 157.065 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 157.065 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol +2V5"
+			(at 157.065 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "8c75e9e8-120b-4db8-a272-6d1315aca9cf")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 157.065 22.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a04283b1-bcb7-4cb6-a79e-ec90a1577f9e")
+		(property
+			"Reference"
+			"#PWR0307"
+			(at 157.065 16.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 157.065 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 157.065 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 157.065 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 157.065 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "c62204ba-51a7-4100-bd83-6146e0433f63")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 86.94 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c14f763a-63e9-45cf-b9c6-cefa908b937d")
+		(property
+			"Reference"
+			"C304"
+			(at 92.02 16.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 92.02 19.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 86.94 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 86.94 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Unpolarized capacitor"
+			(at 86.94 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "af39997b-3006-4a26-b63e-8920e395181c")
+		)
+		(pin
+			"2"
+			(uuid "6b156278-232d-4116-8757-2b88fd7855c7")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "C304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 86.94 14.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5bfe8e85-a9da-48ea-aadc-2f763b626d1a")
+		(property
+			"Reference"
+			"#PWR0308"
+			(at 86.94 8.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 86.94 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 86.94 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 86.94 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol +3V3"
+			(at 86.94 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "26a187ba-e095-4a2c-b49c-864820942a43")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.94 22.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c96e3276-d923-43b8-81b8-fa6e230e3743")
+		(property
+			"Reference"
+			"#PWR0309"
+			(at 86.94 16.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 86.94 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 86.94 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 86.94 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 86.94 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "ee94cd61-db97-4c4e-806d-963e3f16f9f0")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 129.705 18.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c074cd0b-82cb-4a47-905e-878343483ee8")
+		(property
+			"Reference"
+			"C305"
+			(at 134.785 16.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"10uF"
+			(at 134.785 19.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 129.705 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 129.705 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Unpolarized capacitor"
+			(at 129.705 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "be3ffb56-eda4-4ac5-b809-072531d791af")
+		)
+		(pin
+			"2"
+			(uuid "49a32aef-1ccc-4fe8-8373-ea4ad4b8ab99")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "C305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 129.705 14.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "feb9bf48-456a-4b42-bd58-9cf36b2d5f6e")
+		(property
+			"Reference"
+			"#PWR0310"
+			(at 129.705 8.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 129.705 11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 129.705 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 129.705 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol +3V3"
+			(at 129.705 14.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "f37c9b33-a5b5-4bb9-bd51-48840027c943")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.705 22.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3a5e57b-65f5-44d1-bc85-410a99b8824f")
+		(property
+			"Reference"
+			"#PWR0311"
+			(at 129.705 16.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 129.705 18.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 129.705 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 129.705 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 129.705 22.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "29fce7b7-cbd3-45c3-ac5c-ca19013a41bc")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0311")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 163.165 69.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b0945c7-5f5d-424c-80a2-89d568ad6291")
+		(property
+			"Reference"
+			"#PWR0323"
+			(at 163.165 62.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 163.165 65.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 163.165 69.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 163.165 69.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Power symbol GND"
+			(at 163.165 69.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "7aa4fb91-526e-4fcf-a1d7-4c895234fd53")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#PWR0323")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 170.785 69.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c2eee7d-0660-441c-a03d-8e3c5f53a1c4")
+		(property
+			"Reference"
+			"#FLG0301"
+			(at 170.785 65.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		
+			(hide yes))
+		(property
+			"Value"
+			"PWR_FLAG"
+			(at 170.785 67.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 170.785 69.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 170.785 69.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Description"
+			"Special symbol for telling ERC where power comes from"
+			(at 170.785 69.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin
+			"1"
+			(uuid "a5117b84-7101-4fbf-8a15-e70dbaa668b4")
+		)
+		(instances
+			(project
+				"PowerModuleControlCard"
+				(path
+					"/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a04/7ab73f23-6c5e-5b2a-bd04-719d376bf69e"
+					(reference "#FLG0301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 163.165 69.07)
+			(xy 170.785 69.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "622d348c-2268-4885-8c03-1f7d920d1343")
+	)
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	(text
+		"POWER / DECOUPLING (README sec. 11):  rails from the Power sheet (3x LMZ14203):\n+3V3 logic/IO, +2V5 FPGA VCCAUX, +1V1 FPGA core.  U10 unit 8 supply pins per symbol:\nVCC -> +1V1 (6 pins), VCCAUX -> +2V5 (4), VCCIO0..8 -> +3V3 (9), GND/VSSIO6 -> GND (14).\nPer-bank VCCIO assignment is PROVISIONAL (3.3 V nominal shown) - confirm with the final pin map.\nDecoupling: fit 100nF at EVERY VCC/VCCAUX/VCCIO pin close to the pin (33 supply/ground pins on\nunit 8) plus bulk 10uF per rail near the FPGA.  C300..C305 show one 100nF + one 10uF per rail as\nplaceholder only; C306..C308 = 100nF at each FE50MLNR Vcc (drawn on the Fiber/FaultSync page).\nFinal values/packages/thermal TBD."
+		(exclude_from_sim no)
+		(at 10 64.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4ffc315b-bdae-4e06-9b6d-87c302745c1f")
+	)
+	(text
+		"ERC POWER FLAGS\n(replace on Power sheet)"
+		(exclude_from_sim no)
+		(at 197.905 64.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dbc7db00-1686-4a0b-a209-ca98147846a1")
+	)
+)

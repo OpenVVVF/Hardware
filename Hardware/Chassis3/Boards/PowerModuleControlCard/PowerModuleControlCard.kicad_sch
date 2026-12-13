@@ -1,0 +1,209 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01")
+	(paper "USLetter")
+	(title_block
+		(title "OpenVVVF - Power Module Control Card")
+		(date "2026-12-02")
+		(rev "A")
+		(company "Corzine Lab, University of California, Santa Cruz")
+		(comment 1 "DRAFT - architecture and connectivity review, not a production release")
+	)
+	(lib_symbols)
+	(sheet
+		(at 190.5 25.4)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8d2799cc-14ba-46da-9044-3f77e00cebdb")
+		(property "Sheetname" "Clock"
+			(at 190.5 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(property "Sheetfile" "Clock.kicad_sch"
+			(at 190.5 52.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(pin "MCU1_HSE_25M" output
+			(at 190.5 26.67 180)
+			(uuid "fa952ed2-1280-4853-a516-ce6ea6a6e5b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "MCU2_HSE_25M" output
+			(at 190.5 29.21 180)
+			(uuid "9163c4dd-7e97-48d1-a611-cec3d05ac283")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FPGA_REF_25M" output
+			(at 190.5 33.02 180)
+			(uuid "8423ef97-2938-49de-b13c-7f296c66cf68")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "SD_REF_25M" output
+			(at 190.5 35.56 180)
+			(uuid "7da4bc9b-2f23-4c42-8e98-f1a76da662c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "CLK_SPARE1" output
+			(at 190.5 39.37 180)
+			(uuid "ef13d29d-0d8b-4696-9c67-b149e9ee496d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "CLK_SPARE2" output
+			(at 190.5 41.91 180)
+			(uuid "7246c775-8037-4feb-887b-9de2688ee371")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/8d2799cc-14ba-46da-9044-3f77e00cebdb"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 25.4)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8f01e119-ede8-4014-9803-b001a8944dba")
+		(property "Sheetname" "MCUs"
+			(at 63.5 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(property "Sheetfile" "MCUs.kicad_sch"
+			(at 63.5 52.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(pin "MCU1_CLK_IN" input
+			(at 114.3 26.67 0)
+			(uuid "1c01a0d7-9d15-4a25-8dd5-0c3e922e5c72")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "MCU2_CLK_IN" input
+			(at 114.3 29.21 0)
+			(uuid "bc8fd032-5788-4888-ac72-aeb0ef194ea1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/8f01e119-ede8-4014-9803-b001a8944dba"
+					(page "2")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 114.3 26.67) (xy 190.5 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1da483db-3aee-453a-ae5f-fe2beb0cd0fb")
+	)
+	(wire
+		(pts
+			(xy 114.3 29.21) (xy 190.5 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62f42f3d-fdad-40f0-9f61-502b6bb53d2f")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

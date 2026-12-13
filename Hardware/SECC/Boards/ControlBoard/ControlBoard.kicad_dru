@@ -1,0 +1,5 @@
+(version 1)
+(rule "Allow components under Nucleo"
+  (condition "A.Reference == 'U1' || B.Reference == 'U1'")
+  (constraint courtyard_clearance (min -1mm))
+)

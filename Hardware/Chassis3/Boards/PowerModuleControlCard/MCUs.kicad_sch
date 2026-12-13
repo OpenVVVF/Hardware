@@ -1,0 +1,4787 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "dc1f6b44-23bf-4d84-aa0f-5e8cb2cc13ea")
+	(paper "A3")
+	(title_block
+		(title "OpenVVVF - Power Module Control Card")
+		(date "2026-12-02")
+		(rev "A")
+		(company "Corzine Lab, University of California, Santa Cruz")
+		(comment 1 "DRAFT - architecture and connectivity review, not a production release")
+	)
+	(lib_symbols)
+	(sheet
+		(at 50.8 25.4)
+		(size 63.5 139.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4128453e-bc56-4aa4-b33b-da5fa3559bd8")
+		(property "Sheetname" "MCU1"
+			(at 50.8 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(property "Sheetfile" "MCU1.kicad_sch"
+			(at 50.8 166.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(pin "BOOT_SEL_A" input
+			(at 50.8 27.94 180)
+			(uuid "26cf7a87-cb5c-4b02-b245-7763758efa85")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "RESET_A" input
+			(at 50.8 30.48 180)
+			(uuid "db500e40-f4a2-47dd-8ba6-8d4b0f3697c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "CLK_IN" input
+			(at 50.8 33.02 180)
+			(uuid "4c060609-0079-4ea1-af2f-47151815857e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DEBUG_JTCK-SWCLK" input
+			(at 50.8 38.1 180)
+			(uuid "c8096dc6-b1da-4f9d-9282-6014ade82ea8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DEBUG_JTDO-SWO" output
+			(at 50.8 40.64 180)
+			(uuid "01b2654f-5e94-4244-98e6-426316846e09")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DEBUG_JTMS-SWDIO" bidirectional
+			(at 50.8 43.18 180)
+			(uuid "4fca4d71-c9a8-4a26-a81e-efc9772fc5f9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN0" input
+			(at 50.8 48.26 180)
+			(uuid "bb9905f1-76d9-472d-b427-b98ea31cf48b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN1" input
+			(at 50.8 50.8 180)
+			(uuid "d4e1e858-aef0-4bee-96c0-6b318bfea9d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN2" input
+			(at 50.8 53.34 180)
+			(uuid "b1b6940a-3ff4-453b-8a16-c43c6e80ffcd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN3" input
+			(at 50.8 55.88 180)
+			(uuid "49fc82f4-6663-4bb5-8320-5c32ea7c397f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN4" input
+			(at 50.8 58.42 180)
+			(uuid "0eb2edbb-b270-4447-bef4-2e8cc1b0f4ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN5" input
+			(at 50.8 60.96 180)
+			(uuid "ee521640-021e-4568-aee0-b0e3dfcc26fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN6" input
+			(at 50.8 63.5 180)
+			(uuid "0eb2368e-9ddc-4662-a544-722ee1fce7ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN7" input
+			(at 50.8 66.04 180)
+			(uuid "175eb3b3-b845-4250-86b6-0e75b00f6702")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT0" output
+			(at 50.8 71.12 180)
+			(uuid "81c18f49-c299-4cfa-b023-2742485f3a3e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT1" output
+			(at 50.8 73.66 180)
+			(uuid "75cf9bf8-6f11-4f3a-b8f8-e115f648637f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT2" output
+			(at 50.8 76.2 180)
+			(uuid "ed0de7a0-8577-4108-b2d6-d7e482af7035")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT3" output
+			(at 50.8 78.74 180)
+			(uuid "bd276fd9-87b3-498a-b031-d89c758cefdf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT4" output
+			(at 50.8 81.28 180)
+			(uuid "0cb36339-6ba5-4dcd-849f-e44f80bc276a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT5" output
+			(at 50.8 83.82 180)
+			(uuid "a9a62b70-a51f-44ba-bfe7-aad482171850")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT6" output
+			(at 50.8 86.36 180)
+			(uuid "034fc0f5-764c-40b8-8702-af278e317547")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT7" output
+			(at 50.8 88.9 180)
+			(uuid "42067550-9513-4eaa-804c-8929b5e39df1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO0" output
+			(at 50.8 93.98 180)
+			(uuid "f55d1bf3-a301-423f-8f44-65e8c39efe5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO1" output
+			(at 50.8 96.52 180)
+			(uuid "fefa5c05-916c-427a-9c63-7ff3e823c31f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO2" output
+			(at 50.8 99.06 180)
+			(uuid "4be4e2ad-3025-4113-8036-f22956d74bc2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO3" output
+			(at 50.8 101.6 180)
+			(uuid "b1ce718f-9703-42b0-a306-c251ca5d3066")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO4" output
+			(at 50.8 104.14 180)
+			(uuid "63b531ab-5148-4031-b758-1e91dff25621")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO5" output
+			(at 50.8 106.68 180)
+			(uuid "807fd438-c6c1-414e-9824-509d21b935b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO6" output
+			(at 50.8 109.22 180)
+			(uuid "1bde53c6-727a-4fee-81be-0d8a4af2b9c7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO7" output
+			(at 50.8 111.76 180)
+			(uuid "dee107c8-8594-432d-b76d-1e3fb7f3f019")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_SPI3_CS" output
+			(at 50.8 116.84 180)
+			(uuid "66b75824-a177-474a-a818-ad3592eea49c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_PWM0" output
+			(at 50.8 121.92 180)
+			(uuid "200d773f-5ccb-45ba-8ac2-fd68bd8f74d2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_PWM1" output
+			(at 50.8 124.46 180)
+			(uuid "9537652c-63a3-4538-a9d7-4a59cfd9f78c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_TACH0" input
+			(at 50.8 127 180)
+			(uuid "a197273a-7fdf-4854-8e7d-f69b15cef699")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_TACH1" input
+			(at 50.8 129.54 180)
+			(uuid "b06b577b-465f-49a6-8631-1c672166877a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN1_RX" input
+			(at 50.8 134.62 180)
+			(uuid "9e74cc53-6043-4a23-8fb6-53b7920568eb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN1_TX" output
+			(at 50.8 137.16 180)
+			(uuid "7919ea7f-a16c-43a4-b6ad-475096c6f923")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN2_RX" input
+			(at 50.8 139.7 180)
+			(uuid "72fc328c-487c-4e32-a069-08c65bb4c88f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN2_TX" output
+			(at 50.8 142.24 180)
+			(uuid "af08b1ca-0746-4fe4-8233-99d495b5772e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "CFG_CSN" output
+			(at 114.3 27.94 0)
+			(uuid "181f58b9-3b85-46b7-adaf-36f9381b01f2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FLTSYN_FAULT_N_MON" input
+			(at 114.3 33.02 0)
+			(uuid "ba1b9686-e8a7-4ab0-b93e-f80e2e3413da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FLTSYN_SYNC_MON" input
+			(at 114.3 35.56 0)
+			(uuid "f6df0882-f45a-4283-b84a-beac8fba846f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_DONE" input
+			(at 114.3 40.64 0)
+			(uuid "1b2a2a22-a301-4562-ae8d-934b519534b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_INITN" input
+			(at 114.3 43.18 0)
+			(uuid "ede70568-33d0-4ddb-919d-9936f0f3f7d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_IRQ" input
+			(at 114.3 45.72 0)
+			(uuid "c3f0fb0b-6e53-4fb9-aa6e-64337b4b1454")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_PROGRAMN" output
+			(at 114.3 48.26 0)
+			(uuid "25215e52-2218-482a-91ee-0353f8ef2042")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FRAM_CS" output
+			(at 114.3 53.34 0)
+			(uuid "7339c491-b7f9-4f3a-bac1-3004c304f48c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FRAM_HOLD" output
+			(at 114.3 55.88 0)
+			(uuid "4006de0d-bc2f-438e-8f79-d946a5aa9e37")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FRAM_WP" output
+			(at 114.3 58.42 0)
+			(uuid "45cee5dc-12c5-437a-8544-9a501e9e85e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "MCU_EN" output
+			(at 114.3 63.5 0)
+			(uuid "887d8966-9eab-4da1-9b6b-e2c4a5f8515d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP1_EN" output
+			(at 114.3 66.04 0)
+			(uuid "718ea754-86d2-455a-9f04-f9828cc176f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP2_EN" output
+			(at 114.3 68.58 0)
+			(uuid "096e5327-8f77-4969-8a58-44c7a0370e29")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP1_FB" input
+			(at 114.3 71.12 0)
+			(uuid "07e4034f-5dcf-493f-afe5-baecd823fb7a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP2_FB" input
+			(at 114.3 73.66 0)
+			(uuid "bcb0b4b3-b010-4f9c-b417-594620ac8cd2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "I2C1_SCL" bidirectional
+			(at 114.3 78.74 0)
+			(uuid "47ba61ac-4620-405c-9fdf-05881d096caa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "I2C1_SDA" bidirectional
+			(at 114.3 81.28 0)
+			(uuid "e450cc38-a231-4764-8567-b5158a51609c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_CLK" output
+			(at 114.3 86.36 0)
+			(uuid "09962be2-e0bc-411e-b3ec-d736d9d473c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_NCS" output
+			(at 114.3 88.9 0)
+			(uuid "fba8e0da-880b-4805-bf7f-d890bf29bcc6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO0" bidirectional
+			(at 114.3 91.44 0)
+			(uuid "f5b78964-720c-4f26-b966-e9e3708956e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO1" bidirectional
+			(at 114.3 93.98 0)
+			(uuid "b1ba8c01-9562-4c53-ab16-459f33514a54")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO2" bidirectional
+			(at 114.3 96.52 0)
+			(uuid "a0e81282-38b4-4316-9c17-4e2da4fa5476")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO3" bidirectional
+			(at 114.3 99.06 0)
+			(uuid "44dcc504-f8a4-4d8d-b85f-7bf24e6f0cd8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI1_SCK" output
+			(at 114.3 104.14 0)
+			(uuid "249a4bc0-3974-46e8-b217-b11280293cd4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI1_MISO" input
+			(at 114.3 106.68 0)
+			(uuid "f0c16051-c7fe-4289-b609-49099065d0c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI1_MOSI" output
+			(at 114.3 109.22 0)
+			(uuid "d626b335-6941-4dc3-bb88-7c5e465c28aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI2_SCK" output
+			(at 114.3 114.3 0)
+			(uuid "fecb7309-9a8b-456f-8909-d2f5e041a688")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI2_MISO" input
+			(at 114.3 116.84 0)
+			(uuid "81cce8ec-b2fa-4d50-851f-847b1bbe664a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI2_MOSI" output
+			(at 114.3 119.38 0)
+			(uuid "125ca99c-f58e-45e4-9ae5-3e98622df159")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI3_SCK" output
+			(at 114.3 124.46 0)
+			(uuid "7c646bd1-8cee-41ba-8d4d-efcb057bb8d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI3_MISO" input
+			(at 114.3 127 0)
+			(uuid "6e98a118-1935-489f-b1b9-58b65abe7931")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI3_MOSI" output
+			(at 114.3 129.54 0)
+			(uuid "468dedb9-ce71-4b57-83c9-c274f8aeb018")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USART1_RX" input
+			(at 114.3 134.62 0)
+			(uuid "d78e8f41-61db-46c3-8eba-be4751c0dbc0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USART1_TX" output
+			(at 114.3 137.16 0)
+			(uuid "5c4e3ee0-c7ce-450b-b9d5-5229f692a2db")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USB_OTG_FS_VBUS" input
+			(at 114.3 142.24 0)
+			(uuid "f20b49a2-7e22-411f-a0c1-38466d84a19b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USB_OTG_FS_DM" bidirectional
+			(at 114.3 144.78 0)
+			(uuid "e6de676e-6a71-4464-be65-63ef98ceb8e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USB_OTG_FS_DP" bidirectional
+			(at 114.3 147.32 0)
+			(uuid "4047b8d2-8ec8-4a11-9950-71db25623499")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/8f01e119-ede8-4014-9803-b001a8944dba/4128453e-bc56-4aa4-b33b-da5fa3559bd8"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 25.4)
+		(size 63.5 139.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "365cb417-b9fd-49ed-92f9-cc77946f9d55")
+		(property "Sheetname" "MCU2"
+			(at 254 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(property "Sheetfile" "MCU1.kicad_sch"
+			(at 254 166.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)		)
+		(pin "BOOT_SEL_A" input
+			(at 254 27.94 180)
+			(uuid "98219f48-b4d8-413b-a432-75b296a6fec8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "RESET_A" input
+			(at 254 30.48 180)
+			(uuid "cf6fed2c-a2c4-409d-bb21-2939264f0473")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "CLK_IN" input
+			(at 254 33.02 180)
+			(uuid "f16dcc6b-069b-4b9d-8701-fac86674fbeb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DEBUG_JTCK-SWCLK" input
+			(at 254 38.1 180)
+			(uuid "a914f5bc-bf87-419a-924c-5755e735894f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DEBUG_JTDO-SWO" output
+			(at 254 40.64 180)
+			(uuid "c329259e-1f6f-4ccd-8ae4-a17a9df57f08")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DEBUG_JTMS-SWDIO" bidirectional
+			(at 254 43.18 180)
+			(uuid "e13726c7-14d5-44c5-af75-693c24489b82")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN0" input
+			(at 254 48.26 180)
+			(uuid "30522847-dc16-4eec-9b6d-97800bdb61c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN1" input
+			(at 254 50.8 180)
+			(uuid "44a8bb84-d9bd-43a0-afdb-7c58cb19dec5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN2" input
+			(at 254 53.34 180)
+			(uuid "c037aefe-a104-4c68-b03e-2827eecc5f21")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN3" input
+			(at 254 55.88 180)
+			(uuid "9124cce3-67cb-4674-86a7-ae3db491ab23")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN4" input
+			(at 254 58.42 180)
+			(uuid "07aaaf4f-a7a1-453d-870d-1677600f0d2c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN5" input
+			(at 254 60.96 180)
+			(uuid "45820945-6b13-4e53-8db7-de81515f2b2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN6" input
+			(at 254 63.5 180)
+			(uuid "97061823-1d4c-40af-bb89-f9a5baf169bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DIN7" input
+			(at 254 66.04 180)
+			(uuid "4b3fcc8b-80c3-4b14-b276-83ce95e69441")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT0" output
+			(at 254 71.12 180)
+			(uuid "fa70c9d5-31d3-4744-8e70-e717e9712e39")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT1" output
+			(at 254 73.66 180)
+			(uuid "1fa00170-845b-4b65-8e3a-836c765667f1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT2" output
+			(at 254 76.2 180)
+			(uuid "fed9ee69-00a4-4c40-9ed9-264e010fe3d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT3" output
+			(at 254 78.74 180)
+			(uuid "286027a4-40f6-463a-a6fa-fa07d6ed40ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT4" output
+			(at 254 81.28 180)
+			(uuid "cbde8c38-31aa-4a31-8650-6d55c8ddecfb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT5" output
+			(at 254 83.82 180)
+			(uuid "19ae582a-2e43-4639-8491-25f9735047fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT6" output
+			(at 254 86.36 180)
+			(uuid "1a2209c9-71ae-4c2f-bb28-f9644fd28a30")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "DOUT7" output
+			(at 254 88.9 180)
+			(uuid "ca9901d1-37e9-4276-b318-2088c96eef2b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO0" output
+			(at 254 93.98 180)
+			(uuid "34e76520-a6ce-47b7-92db-235f38d34a73")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO1" output
+			(at 254 96.52 180)
+			(uuid "6824dc4c-6051-4119-a620-bc8368fc2168")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO2" output
+			(at 254 99.06 180)
+			(uuid "5c3816c8-0726-440b-880f-25b780f7f8de")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO3" output
+			(at 254 101.6 180)
+			(uuid "a12ea863-ef69-4566-9e27-35ee20a84026")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO4" output
+			(at 254 104.14 180)
+			(uuid "4c8a4d37-4012-48c9-9fa2-34943bb62347")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO5" output
+			(at 254 106.68 180)
+			(uuid "59abe6cf-8d0e-40b7-bb50-0e99318c71da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO6" output
+			(at 254 109.22 180)
+			(uuid "6af560dc-2cc3-472e-a62b-bf9ad6a5a643")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_GPIO7" output
+			(at 254 111.76 180)
+			(uuid "296dd685-3ea8-4445-9591-5e5fc76929b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "EXP_SPI3_CS" output
+			(at 254 116.84 180)
+			(uuid "dc3c949a-6278-4383-856d-59a6b2c74a94")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_PWM0" output
+			(at 254 121.92 180)
+			(uuid "5a4cf17e-01d5-494c-b646-526728f5a568")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_PWM1" output
+			(at 254 124.46 180)
+			(uuid "a01effbf-b240-411f-8ebc-445bb34501bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_TACH0" input
+			(at 254 127 180)
+			(uuid "966d6f96-a0e7-473d-a7fd-d385ce9b12b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FAN_TACH1" input
+			(at 254 129.54 180)
+			(uuid "a8ee174a-0103-4da1-821c-e23f8c9e50e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN1_RX" input
+			(at 254 134.62 180)
+			(uuid "4a315b06-f470-4ecd-809a-29a3714084c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN1_TX" output
+			(at 254 137.16 180)
+			(uuid "e2ac5a94-60cf-413d-aaa1-7010ca1321eb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN2_RX" input
+			(at 254 139.7 180)
+			(uuid "72f9e572-8458-4a93-a214-3f209c3b3b7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "FDCAN2_TX" output
+			(at 254 142.24 180)
+			(uuid "85237d3e-773a-40eb-a225-3ea00e0fbcee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+		(pin "CFG_CSN" output
+			(at 317.5 27.94 0)
+			(uuid "eba747b3-22a5-4bd9-b7cc-529e69c4fae9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FLTSYN_FAULT_N_MON" input
+			(at 317.5 33.02 0)
+			(uuid "61801cc5-a8e2-47e4-a3ff-58c919622073")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FLTSYN_SYNC_MON" input
+			(at 317.5 35.56 0)
+			(uuid "4c8e7712-fac2-4949-98b9-de4bb7ad2be1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_DONE" input
+			(at 317.5 40.64 0)
+			(uuid "7a0e58cf-5d19-4705-ab57-aaff1e1c2c33")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_INITN" input
+			(at 317.5 43.18 0)
+			(uuid "a61b249e-6292-4e25-a92d-85c2430a480f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_IRQ" input
+			(at 317.5 45.72 0)
+			(uuid "4a5f41e6-7538-44e5-94cd-caa24df00e03")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FPGA_PROGRAMN" output
+			(at 317.5 48.26 0)
+			(uuid "373eb095-cc4c-47f7-a87c-f2a90260ced8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FRAM_CS" output
+			(at 317.5 53.34 0)
+			(uuid "7cf09fff-3b15-42c8-a3fb-9423b1a4e97d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FRAM_HOLD" output
+			(at 317.5 55.88 0)
+			(uuid "bf611ec0-e40d-4dc8-9404-24e135487289")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "FRAM_WP" output
+			(at 317.5 58.42 0)
+			(uuid "eba25afe-98de-4541-8250-1ff6cd455a90")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "MCU_EN" output
+			(at 317.5 63.5 0)
+			(uuid "de0dff2c-9e79-43fc-9a81-9609077a818a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP1_EN" output
+			(at 317.5 66.04 0)
+			(uuid "ebac2a0f-c197-4dbd-88ec-28774e67c84b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP2_EN" output
+			(at 317.5 68.58 0)
+			(uuid "a80fa3d6-d023-4439-bb6d-fcd68d8061e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP1_FB" input
+			(at 317.5 71.12 0)
+			(uuid "4845b5c6-1239-49ac-a44f-79eaf4085e8f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "GATE_SUP2_FB" input
+			(at 317.5 73.66 0)
+			(uuid "ecf3ec86-6394-4a9e-9623-f9f55c227342")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "I2C1_SCL" bidirectional
+			(at 317.5 78.74 0)
+			(uuid "78d010aa-a287-4328-8724-891915c58adc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "I2C1_SDA" bidirectional
+			(at 317.5 81.28 0)
+			(uuid "9998a63a-d75e-441b-9457-723457ee006c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_CLK" output
+			(at 317.5 86.36 0)
+			(uuid "84ceae5d-f706-446f-893f-f6843a8f95e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_NCS" output
+			(at 317.5 88.9 0)
+			(uuid "0a75444a-3ed7-49b8-9996-437b275076a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO0" bidirectional
+			(at 317.5 91.44 0)
+			(uuid "59c93dd9-5a83-4678-bc79-9d5faffa9725")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO1" bidirectional
+			(at 317.5 93.98 0)
+			(uuid "5bf20212-6495-4f14-bba4-08a055e2f982")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO2" bidirectional
+			(at 317.5 96.52 0)
+			(uuid "7835123d-10eb-40be-9d16-42661a39c3cf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "QUADSPI_BK1_IO3" bidirectional
+			(at 317.5 99.06 0)
+			(uuid "05e34939-e233-4aa3-8a90-05634d9c6641")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI1_SCK" output
+			(at 317.5 104.14 0)
+			(uuid "50043e10-ff17-4406-8c21-ecd1f24a9e0e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI1_MISO" input
+			(at 317.5 106.68 0)
+			(uuid "faeb114e-2b38-4536-9239-280954fedd8e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI1_MOSI" output
+			(at 317.5 109.22 0)
+			(uuid "41692bec-c094-4e5a-8e9e-d865ab879c80")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI2_SCK" output
+			(at 317.5 114.3 0)
+			(uuid "9672df50-7072-4e85-9a22-de19db9157e7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI2_MISO" input
+			(at 317.5 116.84 0)
+			(uuid "68cd193f-d017-4b4f-abaa-6c7cf25a77fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI2_MOSI" output
+			(at 317.5 119.38 0)
+			(uuid "dd1be4a7-18e1-41ca-a0c1-2be235195a08")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI3_SCK" output
+			(at 317.5 124.46 0)
+			(uuid "64a9cccb-31c5-4f7d-9471-82a4665a04c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI3_MISO" input
+			(at 317.5 127 0)
+			(uuid "ecbc7453-5b83-4696-90e2-1bb6f1c08388")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "SPI3_MOSI" output
+			(at 317.5 129.54 0)
+			(uuid "551d4807-6c99-46b2-b5df-dd507add602e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USART1_RX" input
+			(at 317.5 134.62 0)
+			(uuid "386c2b7b-b796-4fa9-b765-dba0835656fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USART1_TX" output
+			(at 317.5 137.16 0)
+			(uuid "9b17e9ee-aec1-4ea9-874e-96fa59b82d64")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USB_OTG_FS_VBUS" input
+			(at 317.5 142.24 0)
+			(uuid "79a913aa-cd48-4f63-b1c8-de7f114d4690")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USB_OTG_FS_DM" bidirectional
+			(at 317.5 144.78 0)
+			(uuid "70516032-3e3e-4421-a786-e87384e33b5c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(pin "USB_OTG_FS_DP" bidirectional
+			(at 317.5 147.32 0)
+			(uuid "ec139d99-f80c-498c-8e1a-c269e8b821fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+		(instances
+			(project "PowerModuleControlCard"
+				(path "/b8f2c3e1-6c2b-4c3b-8b4e-0e5a3f4e5a01/8f01e119-ede8-4014-9803-b001a8944dba/365cb417-b9fd-49ed-92f9-cc77946f9d55"
+					(page "8")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 27.94) (xy 43.18 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e283abfc-2743-4b2c-8819-7969a7df6c7c")
+	)
+	(hierarchical_label "MCU1_BOOT_SEL_A"
+		(shape input)
+		(at 43.18 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d18b871-78d4-47e7-a244-5f67feec2524")
+	)
+	(wire
+		(pts
+			(xy 50.8 30.48) (xy 43.18 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f1f8543-1e32-4ec2-9a54-f2a46b17e4bd")
+	)
+	(hierarchical_label "MCU1_RESET_A"
+		(shape input)
+		(at 43.18 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff24bf2d-c95f-49de-b953-ab08668331d6")
+	)
+	(wire
+		(pts
+			(xy 50.8 33.02) (xy 43.18 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ac21d59-13df-4c1d-ac56-bf0a9d63f43a")
+	)
+	(hierarchical_label "MCU1_CLK_IN"
+		(shape input)
+		(at 43.18 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1acf64c-4887-490e-994f-d9fab41b0282")
+	)
+	(wire
+		(pts
+			(xy 50.8 38.1) (xy 43.18 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a633537f-215d-4cbb-a185-0765124d6edf")
+	)
+	(hierarchical_label "MCU1_DEBUG_JTCK-SWCLK"
+		(shape input)
+		(at 43.18 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36077fad-e59e-4ad9-acb7-b662614e612a")
+	)
+	(wire
+		(pts
+			(xy 50.8 40.64) (xy 43.18 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52cfeb3c-3519-4820-b4cc-8dd95673f6d5")
+	)
+	(hierarchical_label "MCU1_DEBUG_JTDO-SWO"
+		(shape input)
+		(at 43.18 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5bf8f07-dae4-4106-9338-0202680b6a39")
+	)
+	(wire
+		(pts
+			(xy 50.8 43.18) (xy 43.18 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0934f389-91fd-4ed5-bbda-6a904c63be04")
+	)
+	(hierarchical_label "MCU1_DEBUG_JTMS-SWDIO"
+		(shape input)
+		(at 43.18 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "256b892a-99cd-42fb-a416-ca12ade3469d")
+	)
+	(wire
+		(pts
+			(xy 50.8 48.26) (xy 43.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9a9438-b829-4fa9-9c9b-c7c70e15ec72")
+	)
+	(label "DIN0"
+		(at 43.18 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c953c5c-7f33-48ce-a368-5820cdacfc53")
+	)
+	(wire
+		(pts
+			(xy 50.8 50.8) (xy 43.18 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a59a7693-b811-4752-9324-227d0621b76e")
+	)
+	(label "DIN1"
+		(at 43.18 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87fd894f-7e43-4fc6-a3e1-0031f8a49814")
+	)
+	(wire
+		(pts
+			(xy 50.8 53.34) (xy 43.18 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73b7500-893b-4b03-bcd1-64d212f8b3b1")
+	)
+	(label "DIN2"
+		(at 43.18 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78339c29-1ebc-4cac-81d0-d2c49f7bb1b4")
+	)
+	(wire
+		(pts
+			(xy 50.8 55.88) (xy 43.18 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa43597-7b6a-4d01-8f27-cac80c9cf16e")
+	)
+	(label "DIN3"
+		(at 43.18 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "940213c4-0a14-4464-be8e-54f7f25ba5b6")
+	)
+	(wire
+		(pts
+			(xy 50.8 58.42) (xy 43.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c84844e9-1b8b-47bd-8cfe-d40bf8397163")
+	)
+	(label "DIN4"
+		(at 43.18 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0c63f8e7-94e2-4ede-a8cf-5e00d5194713")
+	)
+	(wire
+		(pts
+			(xy 50.8 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9171099-520d-4dc6-a916-f96f940574e0")
+	)
+	(label "DIN5"
+		(at 43.18 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8335b4a5-8dca-4cba-a904-eac0309884da")
+	)
+	(wire
+		(pts
+			(xy 50.8 63.5) (xy 43.18 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a0a45b-a8e3-4b9f-8016-941e54375583")
+	)
+	(label "DIN6"
+		(at 43.18 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f8222fe9-7e6c-42b5-b35c-6fc3902c29d8")
+	)
+	(wire
+		(pts
+			(xy 50.8 66.04) (xy 43.18 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18194ebe-3c7d-424a-90cc-9274261b2f78")
+	)
+	(label "DIN7"
+		(at 43.18 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cda7053d-73be-4828-a12e-385ad874380c")
+	)
+	(wire
+		(pts
+			(xy 50.8 71.12) (xy 43.18 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1deb2b-52c3-4aab-947f-eab82215a102")
+	)
+	(hierarchical_label "MCU1_DOUT0"
+		(shape input)
+		(at 43.18 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "11cdced6-badb-4c1f-a40b-c3948a62191e")
+	)
+	(wire
+		(pts
+			(xy 50.8 73.66) (xy 43.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4a64133-dff3-43df-88c5-a119613130c9")
+	)
+	(hierarchical_label "MCU1_DOUT1"
+		(shape input)
+		(at 43.18 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "abdf6701-2f49-454e-ae87-d2936d96bee0")
+	)
+	(wire
+		(pts
+			(xy 50.8 76.2) (xy 43.18 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551d25fa-ee26-4a2d-a2a1-adf5e236e132")
+	)
+	(hierarchical_label "MCU1_DOUT2"
+		(shape input)
+		(at 43.18 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0065f5e4-fcf7-4e84-b0f1-3c718f2c5299")
+	)
+	(wire
+		(pts
+			(xy 50.8 78.74) (xy 43.18 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f298ba27-3cea-473e-b304-b116525683bb")
+	)
+	(hierarchical_label "MCU1_DOUT3"
+		(shape input)
+		(at 43.18 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "374c3767-8963-4072-a15a-4101e90c0989")
+	)
+	(wire
+		(pts
+			(xy 50.8 81.28) (xy 43.18 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56bd32e4-33d7-41c8-a072-b0b31189ffa0")
+	)
+	(hierarchical_label "MCU1_DOUT4"
+		(shape input)
+		(at 43.18 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "49781f14-f606-41fc-9404-ee2ddfd602eb")
+	)
+	(wire
+		(pts
+			(xy 50.8 83.82) (xy 43.18 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e41d2350-eeb5-4435-b548-3f5650321eee")
+	)
+	(hierarchical_label "MCU1_DOUT5"
+		(shape input)
+		(at 43.18 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cdf3c58f-b431-4835-8187-12eb4a14bf00")
+	)
+	(wire
+		(pts
+			(xy 50.8 86.36) (xy 43.18 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d527da31-8fdb-426d-a3e7-d9dac61d1b77")
+	)
+	(hierarchical_label "MCU1_DOUT6"
+		(shape input)
+		(at 43.18 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a149479a-6b04-4daf-99f4-820bb3be857f")
+	)
+	(wire
+		(pts
+			(xy 50.8 88.9) (xy 43.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99aeb469-fcd3-43b4-a1bc-115cbdc55f28")
+	)
+	(hierarchical_label "MCU1_DOUT7"
+		(shape input)
+		(at 43.18 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a36b307-df84-41ee-aef5-ca1179b25a99")
+	)
+	(wire
+		(pts
+			(xy 50.8 93.98) (xy 43.18 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ca3bb4a-041b-44e7-87c7-c9bd39b42901")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO0"
+		(shape input)
+		(at 43.18 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "62c8868d-a276-436f-9253-1ebcf0a049d2")
+	)
+	(wire
+		(pts
+			(xy 50.8 96.52) (xy 43.18 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f12b2c61-224d-43c8-968e-17c3baafd1f5")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO1"
+		(shape input)
+		(at 43.18 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "16f66ca7-7d79-4f8b-a07b-d9560b63245a")
+	)
+	(wire
+		(pts
+			(xy 50.8 99.06) (xy 43.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd50c419-a27f-4408-ae81-44542866f3d0")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO2"
+		(shape input)
+		(at 43.18 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c01856f-33a3-4a13-aec1-70e98d56ac58")
+	)
+	(wire
+		(pts
+			(xy 50.8 101.6) (xy 43.18 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a78d1a38-d2c5-4178-8b1c-ff7df8bbe873")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO3"
+		(shape input)
+		(at 43.18 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43fd59b9-d720-4805-8574-9bae0a991906")
+	)
+	(wire
+		(pts
+			(xy 50.8 104.14) (xy 43.18 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef098690-25eb-4a94-9c8b-6026b57fcf02")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO4"
+		(shape input)
+		(at 43.18 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f6d6a200-07de-4f28-a519-2c2990046649")
+	)
+	(wire
+		(pts
+			(xy 50.8 106.68) (xy 43.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52d282f3-822d-4417-aeba-a06404ae0b1a")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO5"
+		(shape input)
+		(at 43.18 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "99b5227e-5606-4b9c-8808-4096399eacc2")
+	)
+	(wire
+		(pts
+			(xy 50.8 109.22) (xy 43.18 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d73563-1aae-446a-9e70-286144745277")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO6"
+		(shape input)
+		(at 43.18 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4956cf5d-0947-4e3d-a5db-cb9f36fa0d22")
+	)
+	(wire
+		(pts
+			(xy 50.8 111.76) (xy 43.18 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cb5e438-d848-40c9-88b9-478af92da116")
+	)
+	(hierarchical_label "MCU1_EXP_GPIO7"
+		(shape input)
+		(at 43.18 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "22fc3607-7820-4fde-ae36-7bcbff16cf9e")
+	)
+	(wire
+		(pts
+			(xy 50.8 116.84) (xy 43.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1ad4bea-15e7-4961-820b-d28d013b18aa")
+	)
+	(hierarchical_label "MCU1_EXP_SPI3_CS"
+		(shape input)
+		(at 43.18 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ec26d10-e29e-4c3c-9b8d-547096bb1eb1")
+	)
+	(wire
+		(pts
+			(xy 50.8 121.92) (xy 43.18 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a57a12c4-66c2-4602-a797-8f87c5ea4c04")
+	)
+	(hierarchical_label "MCU1_FAN_PWM0"
+		(shape input)
+		(at 43.18 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f4c364a-d48e-45bb-831f-827041288c9f")
+	)
+	(wire
+		(pts
+			(xy 50.8 124.46) (xy 43.18 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4460b1d-fbc7-40c9-b405-7ef1e4761cbd")
+	)
+	(hierarchical_label "MCU1_FAN_PWM1"
+		(shape input)
+		(at 43.18 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "64d031df-77b1-4d98-bc42-7c68d81aca8b")
+	)
+	(wire
+		(pts
+			(xy 50.8 127) (xy 43.18 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0270c6b6-a790-4498-bd2d-a7d06afb5ec6")
+	)
+	(label "FAN_TACH0"
+		(at 43.18 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "898471bb-4ba1-4042-8dbf-622b1047da69")
+	)
+	(wire
+		(pts
+			(xy 50.8 129.54) (xy 43.18 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7bce376-5e1a-4d67-a314-3da6533bc11b")
+	)
+	(label "FAN_TACH1"
+		(at 43.18 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b055d7bd-d93e-44c0-85f6-8a404f447a25")
+	)
+	(wire
+		(pts
+			(xy 50.8 134.62) (xy 43.18 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df56cb51-edf1-43a0-84bb-b984abf7390c")
+	)
+	(hierarchical_label "MCU1_FDCAN1_RX"
+		(shape input)
+		(at 43.18 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3e2d7f40-1a74-48f5-a9b0-093e9dfb7fc5")
+	)
+	(wire
+		(pts
+			(xy 50.8 137.16) (xy 43.18 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2049ab6e-df24-4631-bd1a-42faa191a680")
+	)
+	(hierarchical_label "MCU1_FDCAN1_TX"
+		(shape input)
+		(at 43.18 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46e20ca4-db39-4596-95a6-ac5e242d5e88")
+	)
+	(wire
+		(pts
+			(xy 50.8 139.7) (xy 43.18 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73895166-4cb0-4ea1-a24f-3304f3d05e6d")
+	)
+	(hierarchical_label "MCU1_FDCAN2_RX"
+		(shape input)
+		(at 43.18 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d95a14e-d8ff-406a-9ec4-f0671509f9bd")
+	)
+	(wire
+		(pts
+			(xy 50.8 142.24) (xy 43.18 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ce5c6d0-aa4a-4913-8899-62b1ccc67034")
+	)
+	(hierarchical_label "MCU1_FDCAN2_TX"
+		(shape input)
+		(at 43.18 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e863464a-6df7-46b8-8019-9e8ed2c1e125")
+	)
+	(wire
+		(pts
+			(xy 114.3 27.94) (xy 121.92 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614a3b94-353f-4710-bb17-904ad5d473b6")
+	)
+	(hierarchical_label "MCU1_CFG_CSN"
+		(shape input)
+		(at 121.92 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0e1a43f-974b-4f62-ab0a-bc763da0dae4")
+	)
+	(wire
+		(pts
+			(xy 114.3 33.02) (xy 121.92 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcea451e-bb0a-4205-868b-a5f2cc26254f")
+	)
+	(label "FLTSYN_FAULT_N_MON"
+		(at 121.92 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85086364-c2f6-4502-a71d-6d54da3a96a8")
+	)
+	(wire
+		(pts
+			(xy 114.3 35.56) (xy 121.92 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c578ed1-e3c3-4fda-ab93-89bb8467105d")
+	)
+	(label "FLTSYN_SYNC_MON"
+		(at 121.92 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a164f225-8b4e-475b-afb8-07191bb06907")
+	)
+	(wire
+		(pts
+			(xy 114.3 40.64) (xy 121.92 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f20189c9-0176-4d93-85e0-2061450cdbf4")
+	)
+	(label "FPGA_DONE"
+		(at 121.92 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "225e3d4c-905c-4b37-9409-36c793c3cc1a")
+	)
+	(wire
+		(pts
+			(xy 114.3 43.18) (xy 121.92 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b520fbd3-091b-4733-811a-890b6ae7676b")
+	)
+	(label "FPGA_INITN"
+		(at 121.92 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ecd78d1-35bb-4be8-a2f2-2b188971158b")
+	)
+	(wire
+		(pts
+			(xy 114.3 45.72) (xy 121.92 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e0e2481-8855-476c-8d8c-a86a44fbf529")
+	)
+	(hierarchical_label "MCU1_FPGA_IRQ"
+		(shape input)
+		(at 121.92 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "086e2e22-358b-49be-8a1f-8acdd18d8b42")
+	)
+	(wire
+		(pts
+			(xy 114.3 48.26) (xy 121.92 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee4c42e6-b10c-4b8c-877b-0a2a0cf383dd")
+	)
+	(label "FPGA_PROGRAMN"
+		(at 121.92 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2aa1e099-3536-4a61-87b6-9e3dfb00b09b")
+	)
+	(wire
+		(pts
+			(xy 114.3 53.34) (xy 121.92 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a297ce3-46a2-49d6-90da-4f850ed619fb")
+	)
+	(hierarchical_label "MCU1_FRAM_CS"
+		(shape input)
+		(at 121.92 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbc4cbb9-7ccf-48ec-b559-86617149bc08")
+	)
+	(wire
+		(pts
+			(xy 114.3 55.88) (xy 121.92 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "331538c1-bbe6-4e24-a602-b1d60b4a0816")
+	)
+	(hierarchical_label "MCU1_FRAM_HOLD"
+		(shape input)
+		(at 121.92 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0b30ab8-97e2-4bce-bd59-76283785680d")
+	)
+	(wire
+		(pts
+			(xy 114.3 58.42) (xy 121.92 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccfbc0ee-1119-4250-b9f7-854debc60dc2")
+	)
+	(hierarchical_label "MCU1_FRAM_WP"
+		(shape input)
+		(at 121.92 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff752456-f99a-4822-a34c-e79da00ed6ab")
+	)
+	(wire
+		(pts
+			(xy 114.3 63.5) (xy 121.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e95b969-02d8-4cc3-b6cd-32174abf064c")
+	)
+	(hierarchical_label "MCU1_MCU_EN"
+		(shape input)
+		(at 121.92 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbd96790-0306-4878-8c86-7217ef82439b")
+	)
+	(wire
+		(pts
+			(xy 114.3 66.04) (xy 121.92 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d23cb1-3938-4e72-8e11-8ec92cd423e4")
+	)
+	(hierarchical_label "MCU1_GATE_SUP1_EN"
+		(shape input)
+		(at 121.92 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7eb8377-2cf0-4f11-9a29-6c21aa2a5fb1")
+	)
+	(wire
+		(pts
+			(xy 114.3 68.58) (xy 121.92 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "374d6129-aa91-4204-8a69-a1af3ce811f4")
+	)
+	(hierarchical_label "MCU1_GATE_SUP2_EN"
+		(shape input)
+		(at 121.92 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a83bc5a-c927-4193-adad-7cde9a12bc89")
+	)
+	(wire
+		(pts
+			(xy 114.3 71.12) (xy 121.92 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32f275dd-6ed7-435e-b8db-2dd27bb14abe")
+	)
+	(label "GATE_SUP1_FB"
+		(at 121.92 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41ccc466-afff-4716-8da4-fa696ecaae12")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 121.92 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8e33d51-9eee-43ea-9e4f-1fc4d8320cdb")
+	)
+	(label "GATE_SUP2_FB"
+		(at 121.92 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b94e7a57-fca0-4077-9fd2-6f2ca595642b")
+	)
+	(wire
+		(pts
+			(xy 114.3 78.74) (xy 121.92 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32af6852-55bd-486c-be77-69ec5027de6b")
+	)
+	(label "I2C1_SCL"
+		(at 121.92 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2a7037d7-f0a3-4822-9043-877c2f20b327")
+	)
+	(wire
+		(pts
+			(xy 114.3 81.28) (xy 121.92 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a478e11-2b07-442a-a241-0f09b0606020")
+	)
+	(label "I2C1_SDA"
+		(at 121.92 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "671769d5-8935-45c3-a631-38deac412004")
+	)
+	(wire
+		(pts
+			(xy 114.3 86.36) (xy 121.92 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b466c4-78ba-4589-829f-5d0146e696f9")
+	)
+	(hierarchical_label "MCU1_QUADSPI_CLK"
+		(shape input)
+		(at 121.92 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c7bcdd53-772c-4995-a3bf-c0e964033545")
+	)
+	(wire
+		(pts
+			(xy 114.3 88.9) (xy 121.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c78eb23-0b94-49cc-896e-28fe896604fa")
+	)
+	(hierarchical_label "MCU1_QUADSPI_BK1_NCS"
+		(shape input)
+		(at 121.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e1a88ea-f87d-465d-ac78-4022b1207a9a")
+	)
+	(wire
+		(pts
+			(xy 114.3 91.44) (xy 121.92 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b3f89d0-472d-43b1-a074-92bccf065a6d")
+	)
+	(hierarchical_label "MCU1_QUADSPI_BK1_IO0"
+		(shape input)
+		(at 121.92 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "64702753-4fae-458e-81dd-f67d8d401d40")
+	)
+	(wire
+		(pts
+			(xy 114.3 93.98) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14f9fdb3-bcc5-4b37-a72e-5f31ac89f4e2")
+	)
+	(hierarchical_label "MCU1_QUADSPI_BK1_IO1"
+		(shape input)
+		(at 121.92 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db38dd65-2feb-44ac-b72f-d4a34981438d")
+	)
+	(wire
+		(pts
+			(xy 114.3 96.52) (xy 121.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11c13824-8397-43e8-aba7-7d42d2ffd291")
+	)
+	(hierarchical_label "MCU1_QUADSPI_BK1_IO2"
+		(shape input)
+		(at 121.92 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "78d9b100-5aa2-46e9-b899-1beb90d33e63")
+	)
+	(wire
+		(pts
+			(xy 114.3 99.06) (xy 121.92 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4397964-3e31-4454-9071-c0cf492af75c")
+	)
+	(hierarchical_label "MCU1_QUADSPI_BK1_IO3"
+		(shape input)
+		(at 121.92 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a68f6ba7-0b31-4234-8241-30a7138af855")
+	)
+	(wire
+		(pts
+			(xy 114.3 104.14) (xy 121.92 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff9f2677-8a40-46ed-9219-88c90da3ccb5")
+	)
+	(hierarchical_label "MCU1_SPI1_SCK"
+		(shape input)
+		(at 121.92 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "61d0bc1a-3e0e-476f-897f-645844e38f63")
+	)
+	(wire
+		(pts
+			(xy 114.3 106.68) (xy 121.92 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7095f1d-faf0-4b31-bce6-146c89fe9a5f")
+	)
+	(hierarchical_label "MCU1_SPI1_MISO"
+		(shape input)
+		(at 121.92 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3b53b4cd-282a-4e86-9995-518e827730b3")
+	)
+	(wire
+		(pts
+			(xy 114.3 109.22) (xy 121.92 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6682b502-21d7-45a5-819a-bd78135cb8e7")
+	)
+	(hierarchical_label "MCU1_SPI1_MOSI"
+		(shape input)
+		(at 121.92 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9676d2b7-2708-43b1-907b-f39cc2252073")
+	)
+	(wire
+		(pts
+			(xy 114.3 114.3) (xy 121.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf06d7ae-6df5-4f1b-af48-d869e2ba32ab")
+	)
+	(hierarchical_label "MCU1_SPI2_SCK"
+		(shape input)
+		(at 121.92 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aed282d7-4610-4e27-89f6-813417571170")
+	)
+	(wire
+		(pts
+			(xy 114.3 116.84) (xy 121.92 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea08a1f-41be-4efa-9124-4417f078d4ca")
+	)
+	(hierarchical_label "MCU1_SPI2_MISO"
+		(shape input)
+		(at 121.92 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36bb5fae-f887-416a-9dce-3390f32e1f45")
+	)
+	(wire
+		(pts
+			(xy 114.3 119.38) (xy 121.92 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7b66d31-d0cd-4b67-aa2e-299d734abbbc")
+	)
+	(hierarchical_label "MCU1_SPI2_MOSI"
+		(shape input)
+		(at 121.92 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19769c31-2e1a-4533-ae38-4a832e502242")
+	)
+	(wire
+		(pts
+			(xy 114.3 124.46) (xy 121.92 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c49edf3-d158-4705-9d2c-3ea5ea98b748")
+	)
+	(hierarchical_label "MCU1_SPI3_SCK"
+		(shape input)
+		(at 121.92 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99370b7f-d243-420b-a853-0998a995df5e")
+	)
+	(wire
+		(pts
+			(xy 114.3 127) (xy 121.92 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe33d4f3-061c-442c-89bf-197b1bcc0971")
+	)
+	(hierarchical_label "MCU1_SPI3_MISO"
+		(shape input)
+		(at 121.92 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28b1dca2-8e4e-40d5-a24b-6ca815e5c3bd")
+	)
+	(wire
+		(pts
+			(xy 114.3 129.54) (xy 121.92 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941e5163-e760-4002-a049-80c22cee0013")
+	)
+	(hierarchical_label "MCU1_SPI3_MOSI"
+		(shape input)
+		(at 121.92 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66990ba1-3484-4133-a5be-0ec70c0b48d5")
+	)
+	(wire
+		(pts
+			(xy 114.3 134.62) (xy 121.92 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f17b359-708e-487e-a94e-e2bd0e4ca7a7")
+	)
+	(hierarchical_label "MCU1_USART1_RX"
+		(shape input)
+		(at 121.92 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cb9fe118-368f-4cb4-ba27-6d450ca264f1")
+	)
+	(wire
+		(pts
+			(xy 114.3 137.16) (xy 121.92 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d216e0d4-0ab9-4f97-9f60-0bb4872b76d1")
+	)
+	(hierarchical_label "MCU1_USART1_TX"
+		(shape input)
+		(at 121.92 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b09f0f84-0840-41d4-a796-1f43103d1337")
+	)
+	(wire
+		(pts
+			(xy 114.3 142.24) (xy 121.92 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74861ba7-1764-4024-92bd-25ac56cf7f6f")
+	)
+	(hierarchical_label "MCU1_USB_OTG_FS_VBUS"
+		(shape input)
+		(at 121.92 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3174058-3ce2-4c13-9a73-295c37df73b9")
+	)
+	(wire
+		(pts
+			(xy 114.3 144.78) (xy 121.92 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b41cd41f-b0a1-4177-bafc-d66b2d83cb61")
+	)
+	(hierarchical_label "MCU1_USB_OTG_FS_DM"
+		(shape input)
+		(at 121.92 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "538b5153-464e-4435-b92d-03b7c7812b98")
+	)
+	(wire
+		(pts
+			(xy 114.3 147.32) (xy 121.92 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61547fed-390f-4279-bc91-489fd4ca5bff")
+	)
+	(hierarchical_label "MCU1_USB_OTG_FS_DP"
+		(shape input)
+		(at 121.92 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8374062a-c192-4024-a71e-434576c6598b")
+	)
+	(wire
+		(pts
+			(xy 254 27.94) (xy 246.38 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0d8d313-a57d-4b61-bfb2-d6debc8174fb")
+	)
+	(hierarchical_label "MCU2_BOOT_SEL_A"
+		(shape input)
+		(at 246.38 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a482bd6-c0dd-4070-aa43-b32eeec6c330")
+	)
+	(wire
+		(pts
+			(xy 254 30.48) (xy 246.38 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d4a4a6-b200-4cfc-a74d-af1349aa9478")
+	)
+	(hierarchical_label "MCU2_RESET_A"
+		(shape input)
+		(at 246.38 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d976df8e-539c-4e6d-8ea8-b6cc8651547d")
+	)
+	(wire
+		(pts
+			(xy 254 33.02) (xy 246.38 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "952d9d37-ace7-4bef-aeca-c336af5c1eee")
+	)
+	(hierarchical_label "MCU2_CLK_IN"
+		(shape input)
+		(at 246.38 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25eb110a-5837-4184-a778-6aafdd1ce949")
+	)
+	(wire
+		(pts
+			(xy 254 38.1) (xy 246.38 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1d13b12-f585-4d2a-904a-79069bce8bae")
+	)
+	(hierarchical_label "MCU2_DEBUG_JTCK-SWCLK"
+		(shape input)
+		(at 246.38 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c39935b-b376-4128-886d-356a9d43c2cb")
+	)
+	(wire
+		(pts
+			(xy 254 40.64) (xy 246.38 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b05f9fcd-d4eb-445d-a76c-8b87c005abd9")
+	)
+	(hierarchical_label "MCU2_DEBUG_JTDO-SWO"
+		(shape input)
+		(at 246.38 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34c26901-bb69-4bb4-a8ff-a961382ae979")
+	)
+	(wire
+		(pts
+			(xy 254 43.18) (xy 246.38 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe8edacd-7b8f-4be2-aad3-a5855a395564")
+	)
+	(hierarchical_label "MCU2_DEBUG_JTMS-SWDIO"
+		(shape input)
+		(at 246.38 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eb92f8d0-bd57-4839-ac7b-7b5b1c27a52c")
+	)
+	(wire
+		(pts
+			(xy 254 48.26) (xy 246.38 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea25f7f3-1e10-45e4-84d5-81ddd5b2955c")
+	)
+	(label "DIN0"
+		(at 246.38 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b31951ee-4168-4a19-8053-380bb461f8fa")
+	)
+	(wire
+		(pts
+			(xy 254 50.8) (xy 246.38 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89fe8b7d-c1d0-4fc5-8f41-7ba6365502f6")
+	)
+	(label "DIN1"
+		(at 246.38 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "830cc786-285f-4715-b4ad-c6022b28fdaa")
+	)
+	(wire
+		(pts
+			(xy 254 53.34) (xy 246.38 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "407bd137-25d8-4ad5-8a74-7eb4d971f0d3")
+	)
+	(label "DIN2"
+		(at 246.38 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "71adabfe-20b2-4b7d-afd9-21428085da44")
+	)
+	(wire
+		(pts
+			(xy 254 55.88) (xy 246.38 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06dff28c-7df0-4408-9ff8-ebfc02d6a1d9")
+	)
+	(label "DIN3"
+		(at 246.38 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25aa0f68-5243-417a-97e1-9e0d392379b6")
+	)
+	(wire
+		(pts
+			(xy 254 58.42) (xy 246.38 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6146ae6-d270-42f1-8042-d859f0b96bce")
+	)
+	(label "DIN4"
+		(at 246.38 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1980b370-0326-458a-a846-4921d78562cd")
+	)
+	(wire
+		(pts
+			(xy 254 60.96) (xy 246.38 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4d00572-94fa-44ef-9003-207dfce68ab4")
+	)
+	(label "DIN5"
+		(at 246.38 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e576721c-f53a-4488-bb6e-6fc8e7832fc9")
+	)
+	(wire
+		(pts
+			(xy 254 63.5) (xy 246.38 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8990b92b-eb61-428e-b205-b47e38bc4009")
+	)
+	(label "DIN6"
+		(at 246.38 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "07e006bb-57cd-4b2c-8bfe-3d2ece704ad2")
+	)
+	(wire
+		(pts
+			(xy 254 66.04) (xy 246.38 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "786a28f9-72e9-4b65-bc66-85ee437987a7")
+	)
+	(label "DIN7"
+		(at 246.38 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "82c99cd8-7455-49df-9283-2cb54461d06e")
+	)
+	(wire
+		(pts
+			(xy 254 71.12) (xy 246.38 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f55c1a8-1e56-4f35-914a-f8a1759d0c7a")
+	)
+	(hierarchical_label "MCU2_DOUT0"
+		(shape input)
+		(at 246.38 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c3ef483-ab25-4604-a440-7017feaceae6")
+	)
+	(wire
+		(pts
+			(xy 254 73.66) (xy 246.38 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db54c2dd-de64-49b2-9685-e3c5480df58c")
+	)
+	(hierarchical_label "MCU2_DOUT1"
+		(shape input)
+		(at 246.38 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3cd49f6b-ef64-4778-a0f3-bf43f56c6d9b")
+	)
+	(wire
+		(pts
+			(xy 254 76.2) (xy 246.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b362926b-77d4-43e9-a54a-d47d0bfbc5f1")
+	)
+	(hierarchical_label "MCU2_DOUT2"
+		(shape input)
+		(at 246.38 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d3e09ef-b485-4624-8aea-a9a9e0843c2c")
+	)
+	(wire
+		(pts
+			(xy 254 78.74) (xy 246.38 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fec43794-2e82-4305-a3f1-a60a7af25b96")
+	)
+	(hierarchical_label "MCU2_DOUT3"
+		(shape input)
+		(at 246.38 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "afbb1758-29fb-4cf0-bce5-1fc7793b888b")
+	)
+	(wire
+		(pts
+			(xy 254 81.28) (xy 246.38 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1ea9502-cf56-453f-a92f-4435448ec2a0")
+	)
+	(hierarchical_label "MCU2_DOUT4"
+		(shape input)
+		(at 246.38 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7a2d6078-c3f1-403e-83e2-c29af0dc08b3")
+	)
+	(wire
+		(pts
+			(xy 254 83.82) (xy 246.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792cbe6d-75f9-4d59-8a94-32953489d780")
+	)
+	(hierarchical_label "MCU2_DOUT5"
+		(shape input)
+		(at 246.38 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4cfa8f29-5476-466e-afe8-75a38d1943f2")
+	)
+	(wire
+		(pts
+			(xy 254 86.36) (xy 246.38 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "100d0c01-e2bf-40ff-a687-690cd5f2c0d9")
+	)
+	(hierarchical_label "MCU2_DOUT6"
+		(shape input)
+		(at 246.38 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "92bb349d-9341-4b8f-8d53-517ef6bebcd3")
+	)
+	(wire
+		(pts
+			(xy 254 88.9) (xy 246.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6f8dcd-b87d-4543-8842-39ba8e8cdc11")
+	)
+	(hierarchical_label "MCU2_DOUT7"
+		(shape input)
+		(at 246.38 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7faa03bc-474c-4735-9d0a-4de672f41d05")
+	)
+	(wire
+		(pts
+			(xy 254 93.98) (xy 246.38 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e12cbe08-a8c1-4efb-8d86-27d1f4baf683")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO0"
+		(shape input)
+		(at 246.38 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9ae3a0f9-dda3-4e8b-b580-c6f8b50dcb75")
+	)
+	(wire
+		(pts
+			(xy 254 96.52) (xy 246.38 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52a33d64-fe1f-4bb7-b400-c5164fb61a64")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO1"
+		(shape input)
+		(at 246.38 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9e2fe41a-2533-4434-ae74-b0a45ce24816")
+	)
+	(wire
+		(pts
+			(xy 254 99.06) (xy 246.38 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62aafa8d-fdc7-4a1f-8a3e-abc205d64040")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO2"
+		(shape input)
+		(at 246.38 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cf9e407-5304-4fad-bfbd-a72b3ae916c3")
+	)
+	(wire
+		(pts
+			(xy 254 101.6) (xy 246.38 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f54a13cd-4eaf-4f44-8929-90ad05d8b413")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO3"
+		(shape input)
+		(at 246.38 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "49cf0e15-e791-495b-93d9-9a82cf9c663b")
+	)
+	(wire
+		(pts
+			(xy 254 104.14) (xy 246.38 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14bafb5-be50-4fc2-9946-5ca1eb46c3da")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO4"
+		(shape input)
+		(at 246.38 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6825a864-bf5b-4450-8f5d-1c932f650191")
+	)
+	(wire
+		(pts
+			(xy 254 106.68) (xy 246.38 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74f081e7-bec5-4b81-b2bb-424627a82cf9")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO5"
+		(shape input)
+		(at 246.38 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "207d9ceb-085e-4216-98c0-6b63ff0fcc50")
+	)
+	(wire
+		(pts
+			(xy 254 109.22) (xy 246.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f74c66c-d908-44fd-859b-8c771f62f923")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO6"
+		(shape input)
+		(at 246.38 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cdf6f111-7e2c-481b-8793-86712f81cb17")
+	)
+	(wire
+		(pts
+			(xy 254 111.76) (xy 246.38 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db0ded78-7c61-470f-9a5b-8bfe1e57c1bc")
+	)
+	(hierarchical_label "MCU2_EXP_GPIO7"
+		(shape input)
+		(at 246.38 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e4a79a5d-e02c-4deb-a2e1-29123cce5c74")
+	)
+	(wire
+		(pts
+			(xy 254 116.84) (xy 246.38 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d70d1ab8-ecd7-4c97-8941-048a4cd67ded")
+	)
+	(hierarchical_label "MCU2_EXP_SPI3_CS"
+		(shape input)
+		(at 246.38 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9b3bea4-54bf-43af-b562-820acdc539c0")
+	)
+	(wire
+		(pts
+			(xy 254 121.92) (xy 246.38 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b248169-8b84-4aa7-88f6-ffea35d30c6b")
+	)
+	(hierarchical_label "MCU2_FAN_PWM0"
+		(shape input)
+		(at 246.38 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8df4e503-e536-44e6-a196-70b0015f2cd4")
+	)
+	(wire
+		(pts
+			(xy 254 124.46) (xy 246.38 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa035677-5902-4720-88b5-13f2fd5225d2")
+	)
+	(hierarchical_label "MCU2_FAN_PWM1"
+		(shape input)
+		(at 246.38 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8492c42b-7782-4728-a100-8a5954afef33")
+	)
+	(wire
+		(pts
+			(xy 254 127) (xy 246.38 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f234352-17ec-4aa9-88c6-885747292184")
+	)
+	(label "FAN_TACH0"
+		(at 246.38 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c5e5867-f529-4eee-b467-306886486d81")
+	)
+	(wire
+		(pts
+			(xy 254 129.54) (xy 246.38 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bde1c16f-0044-4cb5-8a15-04e0b220d853")
+	)
+	(label "FAN_TACH1"
+		(at 246.38 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65713d5e-54df-4d6a-8d0b-210dc4e0617e")
+	)
+	(wire
+		(pts
+			(xy 254 134.62) (xy 246.38 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d41472cf-8bed-42d8-ba30-5ccb8dff53e5")
+	)
+	(hierarchical_label "MCU2_FDCAN1_RX"
+		(shape input)
+		(at 246.38 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d2c9a9e-415d-4261-af80-cf6e823a57ab")
+	)
+	(wire
+		(pts
+			(xy 254 137.16) (xy 246.38 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62f15829-d121-4c18-9a1f-33a5a065a797")
+	)
+	(hierarchical_label "MCU2_FDCAN1_TX"
+		(shape input)
+		(at 246.38 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a91f3396-f51e-4b4a-bb0a-86fc23633ce8")
+	)
+	(wire
+		(pts
+			(xy 254 139.7) (xy 246.38 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60f85e04-8c59-4a96-b457-8e570e9805bd")
+	)
+	(hierarchical_label "MCU2_FDCAN2_RX"
+		(shape input)
+		(at 246.38 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0c5a6dfb-ea49-4bbc-a08f-a8072541f87e")
+	)
+	(wire
+		(pts
+			(xy 254 142.24) (xy 246.38 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b110a4-d601-4ce0-92f3-3d168f1e6ace")
+	)
+	(hierarchical_label "MCU2_FDCAN2_TX"
+		(shape input)
+		(at 246.38 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a07a0d65-9c67-4b4c-8262-da18c51a25ce")
+	)
+	(wire
+		(pts
+			(xy 317.5 27.94) (xy 325.12 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7309620-543b-4848-a8fd-fc7b6fd32d84")
+	)
+	(hierarchical_label "MCU2_CFG_CSN"
+		(shape input)
+		(at 325.12 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e68ddb35-0db7-4418-86cc-877952b2f749")
+	)
+	(wire
+		(pts
+			(xy 317.5 33.02) (xy 325.12 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f571b7ee-85c0-49e4-9015-71fea6399f4a")
+	)
+	(label "FLTSYN_FAULT_N_MON"
+		(at 325.12 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "895cb2f8-51f8-4a34-85ac-db46a6a33a7b")
+	)
+	(wire
+		(pts
+			(xy 317.5 35.56) (xy 325.12 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a60675f-6bf2-4185-b920-649035fcd812")
+	)
+	(label "FLTSYN_SYNC_MON"
+		(at 325.12 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c775e60-57fa-485e-9b4b-5206afd252d4")
+	)
+	(wire
+		(pts
+			(xy 317.5 40.64) (xy 325.12 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9f3344f-391b-4897-b147-92755933070c")
+	)
+	(label "FPGA_DONE"
+		(at 325.12 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7dea2741-cc53-4ab9-9630-f123db66745d")
+	)
+	(wire
+		(pts
+			(xy 317.5 43.18) (xy 325.12 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db628d7-0369-43e7-b5fc-a40a0d864968")
+	)
+	(label "FPGA_INITN"
+		(at 325.12 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae3c4e74-c33d-473a-85a7-0578124c3ade")
+	)
+	(wire
+		(pts
+			(xy 317.5 45.72) (xy 325.12 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e35e1a24-7678-4ed8-a1e8-ac5b28d52cff")
+	)
+	(hierarchical_label "MCU2_FPGA_IRQ"
+		(shape input)
+		(at 325.12 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca4b0cff-d871-4d5d-bba7-18b2fd87516b")
+	)
+	(wire
+		(pts
+			(xy 317.5 48.26) (xy 325.12 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e63b87a1-ddba-4268-a9fc-052cf284f3f0")
+	)
+	(label "FPGA_PROGRAMN"
+		(at 325.12 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df96687a-d4ee-407c-8cc3-b211bb47946a")
+	)
+	(wire
+		(pts
+			(xy 317.5 53.34) (xy 325.12 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d7b7b0-9abf-4035-9d9d-038abf2d770b")
+	)
+	(hierarchical_label "MCU2_FRAM_CS"
+		(shape input)
+		(at 325.12 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "332cf31e-9738-4a35-a41e-28fa0fc8d0e3")
+	)
+	(wire
+		(pts
+			(xy 317.5 55.88) (xy 325.12 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43c89826-6c26-4f59-8981-d3f8f3bdaad1")
+	)
+	(hierarchical_label "MCU2_FRAM_HOLD"
+		(shape input)
+		(at 325.12 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "804c68a8-ad2c-4462-b584-648e7c926980")
+	)
+	(wire
+		(pts
+			(xy 317.5 58.42) (xy 325.12 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4402382-29ed-4b3a-8b1e-b1b5fc838d6a")
+	)
+	(hierarchical_label "MCU2_FRAM_WP"
+		(shape input)
+		(at 325.12 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24b94657-1555-431f-94fd-56c0f45a4f97")
+	)
+	(wire
+		(pts
+			(xy 317.5 63.5) (xy 325.12 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1435963d-7311-49b9-a35d-07c30890fc80")
+	)
+	(hierarchical_label "MCU2_MCU_EN"
+		(shape input)
+		(at 325.12 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8b80d59-5201-400a-a0b5-25eb62256a26")
+	)
+	(wire
+		(pts
+			(xy 317.5 66.04) (xy 325.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b402da6-5b60-47c2-b826-19de9f936fc3")
+	)
+	(hierarchical_label "MCU2_GATE_SUP1_EN"
+		(shape input)
+		(at 325.12 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2cb8676b-04bc-4138-8352-16ff01358c6b")
+	)
+	(wire
+		(pts
+			(xy 317.5 68.58) (xy 325.12 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fddfd31d-7d71-431b-b869-52ef41ecc476")
+	)
+	(hierarchical_label "MCU2_GATE_SUP2_EN"
+		(shape input)
+		(at 325.12 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a56513b9-8311-46d0-abee-05e3bc763624")
+	)
+	(wire
+		(pts
+			(xy 317.5 71.12) (xy 325.12 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049f1bdb-5b21-4264-9a02-770580510dc6")
+	)
+	(label "GATE_SUP1_FB"
+		(at 325.12 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4efe4e9c-c811-4841-92ac-ec6e067a864a")
+	)
+	(wire
+		(pts
+			(xy 317.5 73.66) (xy 325.12 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd829757-d564-45fe-89e5-dc4ee2aeaf6e")
+	)
+	(label "GATE_SUP2_FB"
+		(at 325.12 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "059efd36-2f91-4be0-aa3b-da837d98f824")
+	)
+	(wire
+		(pts
+			(xy 317.5 78.74) (xy 325.12 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bda1401a-0bb9-423a-94da-526d7adc13a7")
+	)
+	(label "I2C1_SCL"
+		(at 325.12 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bccdbb6d-6734-41ef-baf7-706e3fa99b23")
+	)
+	(wire
+		(pts
+			(xy 317.5 81.28) (xy 325.12 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38390a6a-54e5-4730-a559-94a36abac64d")
+	)
+	(label "I2C1_SDA"
+		(at 325.12 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e4a0504b-9658-467d-84dd-79516153d893")
+	)
+	(wire
+		(pts
+			(xy 317.5 86.36) (xy 325.12 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "030ae11d-2acf-469d-b841-e72d4a8018bb")
+	)
+	(hierarchical_label "MCU2_QUADSPI_CLK"
+		(shape input)
+		(at 325.12 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a0028d06-610d-4eda-b793-14b087631eab")
+	)
+	(wire
+		(pts
+			(xy 317.5 88.9) (xy 325.12 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fdb7eae-454e-4423-ac9a-ec9a69fa7d0a")
+	)
+	(hierarchical_label "MCU2_QUADSPI_BK1_NCS"
+		(shape input)
+		(at 325.12 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4e7ca808-3b85-48c1-942b-2fa36c0dd75a")
+	)
+	(wire
+		(pts
+			(xy 317.5 91.44) (xy 325.12 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67a785a1-662d-4743-9af9-84c768920c6c")
+	)
+	(hierarchical_label "MCU2_QUADSPI_BK1_IO0"
+		(shape input)
+		(at 325.12 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7024bd3a-7de8-49f1-be52-0c617f64c70a")
+	)
+	(wire
+		(pts
+			(xy 317.5 93.98) (xy 325.12 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bef3070-c56d-4ef0-aafd-fe39b50e5ac8")
+	)
+	(hierarchical_label "MCU2_QUADSPI_BK1_IO1"
+		(shape input)
+		(at 325.12 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "45836fa7-c18c-4f10-a180-503db3933d75")
+	)
+	(wire
+		(pts
+			(xy 317.5 96.52) (xy 325.12 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90b0e835-38c6-4649-8004-c7c8976041fe")
+	)
+	(hierarchical_label "MCU2_QUADSPI_BK1_IO2"
+		(shape input)
+		(at 325.12 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "46d08140-33a6-4656-9340-ec397a751241")
+	)
+	(wire
+		(pts
+			(xy 317.5 99.06) (xy 325.12 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d836779f-9511-44a2-b8a9-177f4a4f3896")
+	)
+	(hierarchical_label "MCU2_QUADSPI_BK1_IO3"
+		(shape input)
+		(at 325.12 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbe9e924-a6ee-42d7-aea7-053ca68cf640")
+	)
+	(wire
+		(pts
+			(xy 317.5 104.14) (xy 325.12 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6283b6ca-1057-4d15-a3bb-6c95aa8d4c85")
+	)
+	(hierarchical_label "MCU2_SPI1_SCK"
+		(shape input)
+		(at 325.12 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "137db0dc-9dc7-47e9-a289-0a187dbeefb5")
+	)
+	(wire
+		(pts
+			(xy 317.5 106.68) (xy 325.12 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e41871ff-f20a-4f14-bcdd-b0baafbfa5de")
+	)
+	(hierarchical_label "MCU2_SPI1_MISO"
+		(shape input)
+		(at 325.12 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5510e26a-9232-48c1-885e-21470d799985")
+	)
+	(wire
+		(pts
+			(xy 317.5 109.22) (xy 325.12 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8effda6f-ad6e-4a24-bda0-d8796b1229ce")
+	)
+	(hierarchical_label "MCU2_SPI1_MOSI"
+		(shape input)
+		(at 325.12 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa6372bf-412d-4de3-8ba3-2be81ed20fb0")
+	)
+	(wire
+		(pts
+			(xy 317.5 114.3) (xy 325.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50fdc22b-c9c1-4811-8704-f808e54e0b82")
+	)
+	(hierarchical_label "MCU2_SPI2_SCK"
+		(shape input)
+		(at 325.12 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e09c4bc-b110-4dcd-b45f-4e8fe57c545e")
+	)
+	(wire
+		(pts
+			(xy 317.5 116.84) (xy 325.12 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48eedb9f-baf6-4e6e-a5db-d07263984dea")
+	)
+	(hierarchical_label "MCU2_SPI2_MISO"
+		(shape input)
+		(at 325.12 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56bd468f-2187-497f-be0c-3182b88add90")
+	)
+	(wire
+		(pts
+			(xy 317.5 119.38) (xy 325.12 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5971dd25-c88a-4148-a1c9-b3b7e8a9c0d0")
+	)
+	(hierarchical_label "MCU2_SPI2_MOSI"
+		(shape input)
+		(at 325.12 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4a316e8-9ec8-4eb3-ae6d-914c86c02426")
+	)
+	(wire
+		(pts
+			(xy 317.5 124.46) (xy 325.12 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "922f2588-667d-49d4-b555-77d904144616")
+	)
+	(hierarchical_label "MCU2_SPI3_SCK"
+		(shape input)
+		(at 325.12 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cf15a907-94df-4549-8f3f-6d375fb73c9b")
+	)
+	(wire
+		(pts
+			(xy 317.5 127) (xy 325.12 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12bbff03-d3c2-406f-811f-6002ac53f2b0")
+	)
+	(hierarchical_label "MCU2_SPI3_MISO"
+		(shape input)
+		(at 325.12 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44f0ae63-93ff-435a-b8a7-96f947fd901d")
+	)
+	(wire
+		(pts
+			(xy 317.5 129.54) (xy 325.12 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20804b8c-a24c-4059-a764-9a2280a87d84")
+	)
+	(hierarchical_label "MCU2_SPI3_MOSI"
+		(shape input)
+		(at 325.12 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d99943f-f550-4052-8f09-2cbe40751f2b")
+	)
+	(wire
+		(pts
+			(xy 317.5 134.62) (xy 325.12 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2fd5454-9d40-47bc-9948-3aeed32dcc2b")
+	)
+	(hierarchical_label "MCU2_USART1_RX"
+		(shape input)
+		(at 325.12 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b7a8cfc-745e-454b-990e-584f4205df74")
+	)
+	(wire
+		(pts
+			(xy 317.5 137.16) (xy 325.12 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "537d8ef2-3116-40e3-9231-acf79f0db53b")
+	)
+	(hierarchical_label "MCU2_USART1_TX"
+		(shape input)
+		(at 325.12 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a28a00b-e6e9-4f5a-bd91-3abe878bfd85")
+	)
+	(wire
+		(pts
+			(xy 317.5 142.24) (xy 325.12 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a6cc6e2-7f3e-4c6a-aac5-991ba94eadbb")
+	)
+	(hierarchical_label "MCU2_USB_OTG_FS_VBUS"
+		(shape input)
+		(at 325.12 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e9fd109-8f50-4c96-bbc6-89ce3a178d62")
+	)
+	(wire
+		(pts
+			(xy 317.5 144.78) (xy 325.12 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ca4796-fc7b-442a-92fc-b54e24c41b2c")
+	)
+	(hierarchical_label "MCU2_USB_OTG_FS_DM"
+		(shape input)
+		(at 325.12 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "942fcec3-fd72-4394-b893-96ce89acfbcf")
+	)
+	(wire
+		(pts
+			(xy 317.5 147.32) (xy 325.12 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d9b76a9-4803-4b01-aa21-9a919ea076bf")
+	)
+	(hierarchical_label "MCU2_USB_OTG_FS_DP"
+		(shape input)
+		(at 325.12 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "546d3ee0-09fc-499b-8370-7eba6feac3da")
+	)
+	(text "Identical MCU sheets and shared IOC. Matching unprefixed labels are shared; MCU1_/MCU2_ labels are independent."
+		(exclude_from_sim no)
+		(at 50.8 175.26 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+	)
+	(text "FPGA_PROGRAMN is shared open-drain. MCU and gate-supply enable outputs remain independent for external safety logic."
+		(exclude_from_sim no)
+		(at 50.8 179.07 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+	)
+)
