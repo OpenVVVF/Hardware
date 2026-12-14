@@ -3,3 +3,21 @@
   (condition "A.Reference == 'U1' || B.Reference == 'U1'")
   (constraint courtyard_clearance (min -1mm))
 )
+# Keep the J8 raw inputs apart from each other and the field return.
+# Only nominal copper spacing is checked. Insulation depends on the assembly.
+(rule "J8 raw input separation"
+  (condition "A.NetName == '/VS_*_Y' && B.NetName == '/VS_*_Y' && A.NetName != B.NetName")
+  (constraint clearance (min 5mm))
+)
+# Preserve the setback of the return pour from the four lowest 250k taps.
+(rule "J8 divider taps to field return"
+  (condition "A.NetName == '/VS_GND_Y' && (B.NetName == 'Net-(R3-Pad2)' || B.NetName == 'Net-(R10-Pad1)' || B.NetName == 'Net-(R19-Pad2)' || B.NetName == 'Net-(R25-Pad2)')")
+  (constraint clearance (min 2mm))
+)
+
+# Guard the existing ADC barrier against new logic traces and plane encroachment.
+# 7.45 mm is a layout floor below the 7.499 mm between the SOIC pad rows.
+(rule "IC2 field side to logic"
+  (condition "(A.NetName == '/VS_*_Y' || A.NetName == '/ADC/VoltageSenseInputStage*/LV_OUT' || A.NetName == 'Net-(IC2-REF)' || A.NetName == 'Net-(IC2-VDDF)') && (B.NetName == '/AC_EARTH' || B.NetName == '/+3.3V_A' || B.NetName == '/+12V_A' || B.NetName == '/ADC/ADC1_*' || B.NetName == '/ADC/SPI_*')")
+  (constraint clearance (min 7.45mm))
+)
