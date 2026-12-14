@@ -613,48 +613,42 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "InverterCom:RD7-12S033R"
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "PS"
-				(at 67.31 7.62 0)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 			)
-			(property "Value" "RD7-12S033R"
-				(at 67.31 5.08 0)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 			)
-			(property "Footprint" "RD712S033R"
-				(at 67.31 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/247025/rd7-12s033r-data-sheet.pdf"
-				(at 67.31 -194.92 0)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -662,10 +656,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Description" "Isolated DC/DC Converters - Through Hole DC-DC Converter, Isolated Module, Single Output, 9V-18VDC Input, 3.3VDC, 3W"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -676,8 +669,8 @@
 					)
 				)
 			)
-			(property "Height" "11.6"
-				(at 67.31 -394.92 0)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -685,11 +678,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" ""
-				(at 67.31 -494.92 0)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -697,11 +689,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" ""
-				(at 67.31 -594.92 0)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -709,49 +700,39 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Adam Tech"
-				(at 67.31 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
 					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "RD7-12S033R"
-				(at 67.31 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "RD7-12S033R_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 66.04 -15.24)
 					(stroke
-						(width 0.254)
+						(width 0.508)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
 				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "-VIN"
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -767,9 +748,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "+VIN"
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -784,95 +765,57 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "CTRL-CONTROL_INPUT_CAN_(CAN_BE_LEFT_OPEN)"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 0)
-					(length 5.08)
-					(name "+VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 0)
-					(length 5.08)
-					(name "-VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 -12.7 0)
-					(length 5.08)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ControlBoard:RBT20W24S3V3"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no) (in_bom yes) (on_board yes)
+			(property "Reference" "PS" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "RBT20W24S3V3" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "ControlBoard:Converter_DCDC_XP_Power_RBT20W_SIP3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Datasheet" "https://www.xppower.com/storage/portals/0/pdfs/SF_RBT20W.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Description" "XP Power 4.75-36 V in, 3.3 V 2 A out, non-isolated switching regulator, SIP-3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Height" "17.5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Mouser Part Number" "209-RBT20W24S3V3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/XP-Power/RBT20W24S3V3?qs=savM97goi5hZfuz68SFM9Q%3D%3D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Manufacturer_Name" "XP Power" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Manufacturer_Part_Number" "RBT20W24S3V3" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+			(symbol "RBT20W24S3V3_0_1"
+				(rectangle (start -7.62 3.81) (end 7.62 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "RBT20W24S3V3_1_1"
+				(pin power_in line (at -10.16 0 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin power_in line (at 0 -8.89 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin power_out line (at 10.16 0 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+			)
+		)
 	)
-	(text "3.3V POWER, 3W MAX"
+	(wire (pts (xy 99.06 38.1) (xy 105.41 38.1)) (stroke (width 0) (type default)) (uuid "22b61ce5-962e-5ca5-882d-f157c39d5aee"))
+	(wire (pts (xy 105.41 38.1) (xy 113.03 38.1)) (stroke (width 0) (type default)) (uuid "f1f96a18-81c5-5b94-94c7-9ce6ccbc7abd"))
+	(wire (pts (xy 133.35 38.1) (xy 140.97 38.1)) (stroke (width 0) (type default)) (uuid "121e314e-9fed-5cce-813f-3fccc1efad45"))
+	(wire (pts (xy 140.97 38.1) (xy 147.32 38.1)) (stroke (width 0) (type default)) (uuid "ca3c1fb7-d14c-5481-8141-8c7e0610ff5d"))
+	(wire (pts (xy 99.06 50.8) (xy 105.41 50.8)) (stroke (width 0) (type default)) (uuid "7de050e0-fbd1-51f5-8d10-209035a153bf"))
+	(wire (pts (xy 105.41 50.8) (xy 123.19 50.8)) (stroke (width 0) (type default)) (uuid "46b99a1b-7926-58d2-b178-d94a2e1d0183"))
+	(wire (pts (xy 123.19 50.8) (xy 140.97 50.8)) (stroke (width 0) (type default)) (uuid "87e40101-94d7-588d-af91-62e855fc80f9"))
+	(wire (pts (xy 123.19 46.99) (xy 123.19 50.8)) (stroke (width 0) (type default)) (uuid "47ccf6b9-4615-5338-931b-9804313a835a"))
+	(wire (pts (xy 105.41 38.1) (xy 105.41 39.37)) (stroke (width 0) (type default)) (uuid "afc00820-1979-528b-bb72-6d04796168c1"))
+	(wire (pts (xy 105.41 46.99) (xy 105.41 50.8)) (stroke (width 0) (type default)) (uuid "3c697bcc-5598-5171-bf0c-ef56b8dd1d20"))
+	(wire (pts (xy 140.97 38.1) (xy 140.97 39.37)) (stroke (width 0) (type default)) (uuid "4de6d16c-aa6b-5fe1-b142-e3521db52843"))
+	(wire (pts (xy 140.97 46.99) (xy 140.97 50.8)) (stroke (width 0) (type default)) (uuid "663e39ae-837c-5ae4-a805-df7af4a72768"))
+	(junction (at 105.41 38.1) (diameter 0) (color 0 0 0 0) (uuid "7ce9c5bb-5f04-59ca-8064-4e43f9f7742f"))
+	(junction (at 140.97 38.1) (diameter 0) (color 0 0 0 0) (uuid "8e691bb9-c535-54fe-a0e1-f4b13711e2ef"))
+	(junction (at 105.41 50.8) (diameter 0) (color 0 0 0 0) (uuid "1ce72a3f-6135-5d6a-9bee-c7e743ac488f"))
+	(junction (at 123.19 50.8) (diameter 0) (color 0 0 0 0) (uuid "61f3cca6-1060-58af-8221-f1538ff45f7c"))
+	(text "3.3 V POWER   /   2 A   /   6.6 W"
 		(exclude_from_sim no)
-		(at 143.51 25.4 0)
+		(at 123.19 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "7e64ac8d-30fa-4e54-919c-cc1d7e1ecd17")
-	)
-	(no_connect
-		(at 107.95 40.64)
-		(uuid "86920442-7e6f-417e-9666-7e54e6692130")
 	)
 	(hierarchical_label "AC_LINE1"
 		(shape input)
@@ -909,7 +852,7 @@
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
-		(at 107.95 45.72 180)
+		(at 99.06 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -920,7 +863,7 @@
 	)
 	(hierarchical_label "+12V_A"
 		(shape input)
-		(at 107.95 38.1 180)
+		(at 99.06 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -939,17 +882,6 @@
 			(justify left)
 		)
 		(uuid "899864eb-3531-4d49-8c6f-9b6ffbbf846c")
-	)
-	(hierarchical_label "GND_A"
-		(shape input)
-		(at 107.95 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a84d412a-3d66-44c6-878a-a4f03faa08b8")
 	)
 	(hierarchical_label "AC_LINE2"
 		(shape input)
@@ -975,12 +907,12 @@
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
-		(at 107.95 43.18 180)
+		(at 147.32 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "bd510a44-a890-45e2-b133-ea2306859d84")
 	)
@@ -1093,8 +1025,8 @@
 		)
 	)
 	(symbol
-		(lib_id "InverterCom:RD7-12S033R")
-		(at 107.95 35.56 0)
+		(lib_id "ControlBoard:RBT20W24S3V3")
+		(at 123.19 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1105,7 +1037,7 @@
 		(fields_autoplaced yes)
 		(uuid "afbd6791-9fd0-4ac1-89f1-0182d286915c")
 		(property "Reference" "PS6"
-			(at 143.51 27.94 0)
+			(at 123.19 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1114,8 +1046,8 @@
 				)
 			)
 		)
-		(property "Value" "RD7-12S033R"
-			(at 143.51 30.48 0)
+		(property "Value" "RBT20W24S3V3"
+			(at 123.19 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1124,123 +1056,193 @@
 				)
 			)
 		)
-		(property "Footprint" "InverterCom:RD712S033R"
-			(at 175.26 130.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/247025/rd7-12s033r-data-sheet.pdf"
-			(at 175.26 230.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Isolated DC/DC Converters - Through Hole DC-DC Converter, Isolated Module, Single Output, 9V-18VDC Input, 3.3VDC, 3W"
-			(at 107.95 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "11.6"
-			(at 175.26 430.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 175.26 530.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 175.26 630.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Adam Tech"
-			(at 175.26 730.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RD7-12S033R"
-			(at 175.26 830.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "7"
-			(uuid "56177cb8-fbeb-454c-bcd6-485a820242bf")
-		)
-		(pin "3"
-			(uuid "7b338999-bab5-4ec4-8a95-dd7ffe756611")
-		)
-		(pin "1"
-			(uuid "bfc9cc02-1033-4b1a-8c0b-c8ff93326e90")
-		)
-		(pin "2"
-			(uuid "071a95a3-b71f-468e-8cf0-5b1ad7b4589e")
-		)
-		(pin "6"
-			(uuid "53a9a042-05e1-41f3-84a6-6ca9488ba6b6")
-		)
-		(pin "8"
-			(uuid "2edc5ce5-32e4-44eb-bb3b-4248b563d67b")
-		)
+		(property "Footprint" "ControlBoard:Converter_DCDC_XP_Power_RBT20W_SIP3" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.xppower.com/storage/portals/0/pdfs/SF_RBT20W.pdf" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "XP Power 4.75-36 V in, 3.3 V 2 A out, non-isolated switching regulator, SIP-3" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Height" "17.5" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mouser Part Number" "209-RBT20W24S3V3" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/XP-Power/RBT20W24S3V3?qs=savM97goi5hZfuz68SFM9Q%3D%3D" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Name" "XP Power" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "RBT20W24S3V3" (at 123.19 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "44096c3f-5354-58af-9e13-2515cb7c4c06"))
+		(pin "2" (uuid "b2589cf2-4817-5c00-8329-d081b81ec134"))
+		(pin "3" (uuid "b28b2e41-83d2-5b5e-9542-c8219d8ea41b"))
 		(instances
 			(project "ControlBoard"
 				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/f43d716c-803e-4298-9377-543b8fb7319f"
 					(reference "PS6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 105.41 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c66f74e-0606-5bfc-8573-6acc4a557417")
+		(property "Reference" "C59"
+			(at 101.6 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7uF,50V"
+			(at 101.6 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 105.41 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 105.41 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics" (at 105.41 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "CL32B475KBJNNNE" (at 105.41 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mouser Part Number" "187-CL32B475KBJNNNE" (at 105.41 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL32B475KBJNNNE?qs=r5DSvlrkXmIyyKN6jKB5cQ%3D%3D" (at 105.41 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "2"
+			(uuid "8034e435-9e18-54c7-84d3-2ba28238af48")
+		)
+		(pin "1"
+			(uuid "8b7ed7c5-ff43-5158-84fe-8f4e63bed616")
+		)
+		(instances
+			(project "ControlBoard"
+				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/f43d716c-803e-4298-9377-543b8fb7319f"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 140.97 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e0680bb-afc2-55c1-b32f-ba19cc824cac")
+		(property "Reference" "C60"
+			(at 144.78 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF,50V"
+			(at 144.78 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 140.97 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 140.97 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics" (at 140.97 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "CL32B475KBJNNNE" (at 140.97 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mouser Part Number" "187-CL32B475KBJNNNE" (at 140.97 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL32B475KBJNNNE?qs=r5DSvlrkXmIyyKN6jKB5cQ%3D%3D" (at 140.97 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "2"
+			(uuid "18dc21ca-ab99-5030-a8a6-58a044df871c")
+		)
+		(pin "1"
+			(uuid "f39138ad-96b6-56d7-8395-aa8dac8930a8")
+		)
+		(instances
+			(project "ControlBoard"
+				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/f43d716c-803e-4298-9377-543b8fb7319f"
+					(reference "C60")
 					(unit 1)
 				)
 			)

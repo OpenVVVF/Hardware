@@ -308,7 +308,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Module:ESP32-C3-WROOM-02"
+		(symbol "RF_Module:ESP32-C3-WROOM-02U"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -324,8 +324,8 @@
 					)
 				)
 			)
-			(property "Value" "ESP32-C3-WROOM-02"
-				(at 12.192 21.336 0)
+			(property "Value" "ESP32-C3-WROOM-02U"
+				(at 12.7 21.336 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -334,8 +334,8 @@
 					)
 				)
 			)
-			(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
-				(at 0 0.635 0)
+			(property "Footprint" "RF_Module:ESP32-C3-WROOM-02U"
+				(at 0 -0.635 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -346,7 +346,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf"
-				(at 0 0.635 0)
+				(at 0 -0.635 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -357,7 +357,7 @@
 				)
 			)
 			(property "Description" "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
-				(at 0 0.635 0)
+				(at 0 -0.635 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -378,7 +378,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "ESP32?C3*WROOM?02*"
+			(property "ki_fp_filters" "ESP32?C3*WROOM?02U*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -389,7 +389,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-C3-WROOM-02_1_1"
+			(symbol "ESP32-C3-WROOM-02U_1_1"
 				(rectangle
 					(start -12.7 20.32)
 					(end 12.7 -20.32)
@@ -938,12 +938,6 @@
 		(uuid "a054e9b6-3f8a-4cfc-b7ef-5af83668cb0a")
 	)
 	(junction
-		(at 163.83 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b614687b-29b6-4065-a2b5-152ff8dbffe4")
-	)
-	(junction
 		(at 97.79 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1272,16 +1266,6 @@
 			(type default)
 		)
 		(uuid "e364ae1f-4e87-41b5-96be-eb0f6d07ab3f")
-	)
-	(wire
-		(pts
-			(xy 163.83 74.93) (xy 163.83 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7754f7e-266d-4383-a41e-d31e3972368d")
 	)
 	(wire
 		(pts
@@ -1704,7 +1688,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RF_Module:ESP32-C3-WROOM-02")
+		(lib_id "RF_Module:ESP32-C3-WROOM-02U")
 		(at 171.45 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -1726,7 +1710,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-C3-WROOM-02"
+		(property "Value" "ESP32-C3-WROOM-02U"
 			(at 173.5933 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1737,7 +1721,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
+		(property "Footprint" "RF_Module:ESP32-C3-WROOM-02U"
 			(at 171.45 108.585 0)
 			(hide yes)
 			(show_name no)
@@ -1759,7 +1743,7 @@
 				)
 			)
 		)
-		(property "Description" "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
+		(property "Description" "ESP32-C3 Wi-Fi and Bluetooth LE module with external antenna connector"
 			(at 171.45 108.585 0)
 			(hide yes)
 			(show_name no)
@@ -2153,84 +2137,6 @@
 			(project "ControlBoard"
 				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/04e52f17-5fba-4525-ba0f-14300afabd4b"
 					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 163.83 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90cf6704-4bce-4f11-bd52-5c484f3183a4")
-		(property "Reference" "#FLG01"
-			(at 163.83 80.645 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 163.83 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 163.83 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "95d83755-50d9-4fd1-bb0e-6650964a8d51")
-		)
-		(instances
-			(project "ControlBoard"
-				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/04e52f17-5fba-4525-ba0f-14300afabd4b"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
