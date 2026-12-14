@@ -223,14 +223,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "InverterCom:TBP01R2-508-06BE"
+		(symbol "InverterCom:524265-E"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 16.51 7.62 0)
+				(at 19.05 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -240,8 +240,8 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "TBP01R2-508-06BE"
-				(at 16.51 5.08 0)
+			(property "Value" "524265-E"
+				(at 19.05 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -251,20 +251,8 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "TBP01R250806BE"
-				(at 16.51 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.sameskydevices.com/product/resource/tbp01r2-508.pdf"
-				(at 16.51 -194.92 0)
+			(property "Footprint" "524265E"
+				(at 19.05 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -275,7 +263,19 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "6 Position Terminal Block Header, Male Pins, Shrouded (4 Side) 0.200\" (5.08mm) Vertical Through Hole"
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F524266-E%7FA1%7Fpdf%7FEnglish%7FENG_CD_524266-E_A1.pdf%7F524265-E"
+				(at 19.05 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "PCB Mount Header, Right Angle, Cable-to-Board, 6 Position, 6.2 mm [.244 in] Centerline, Fully Shrouded, Gold (Au), Surface Mount, ERNI VolTron 1000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -286,8 +286,8 @@
 					)
 				)
 			)
-			(property "Height" "12.4"
-				(at 16.51 -394.92 0)
+			(property "Height" "9.4"
+				(at 19.05 -394.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -298,8 +298,8 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" "490-TBP01R2-508-06BE"
-				(at 16.51 -494.92 0)
+			(property "Mouser Part Number" ""
+				(at 19.05 -494.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -310,8 +310,8 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CUI-Devices/TBP01R2-508-06BE?qs=PzGy0jfpSMsphIICa8uwtQ%3D%3D"
-				(at 16.51 -594.92 0)
+			(property "Mouser Price/Stock" ""
+				(at 19.05 -594.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -322,8 +322,8 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Same Sky"
-				(at 16.51 -694.92 0)
+			(property "Manufacturer_Name" "TE Connectivity"
+				(at 19.05 -694.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -334,8 +334,8 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Part_Number" "TBP01R2-508-06BE"
-				(at 16.51 -794.92 0)
+			(property "Manufacturer_Part_Number" "524265-E"
+				(at 19.05 -794.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -346,10 +346,10 @@
 					(justify left top)
 				)
 			)
-			(symbol "TBP01R2-508-06BE_1_1"
+			(symbol "524265-E_1_1"
 				(rectangle
 					(start 5.08 2.54)
-					(end 15.24 -15.24)
+					(end 17.78 -12.7)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -449,7 +449,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -12.7 0)
+					(at 22.86 0 180)
 					(length 5.08)
 					(name "6"
 						(effects
@@ -459,6 +459,78 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -2.54 180)
+					(length 5.08)
+					(name "MP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -5.08 180)
+					(length 5.08)
+					(name "MP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -7.62 180)
+					(length 5.08)
+					(name "MP3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -10.16 180)
+					(length 5.08)
+					(name "MP4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1394,8 +1466,24 @@
 		(uuid "e5e9800b-eb65-4153-9fef-e1fdf4569442")
 	)
 	(no_connect
-		(at 251.46 119.38)
-		(uuid "40ff431c-4ad1-4187-8112-befaabf21186")
+		(at 228.6 132.08)
+		(uuid "d70f1768-15c9-59d2-aa6e-992c22402a18")
+	)
+	(no_connect
+		(at 228.6 129.54)
+		(uuid "5a003fbc-d834-5657-929b-33eb7dc8c16d")
+	)
+	(no_connect
+		(at 228.6 127.00)
+		(uuid "e175ef5f-f7f5-543e-8acd-9c093e5b680f")
+	)
+	(no_connect
+		(at 228.6 124.46)
+		(uuid "af80cad9-f883-5456-ae0c-da19522395e8")
+	)
+	(no_connect
+		(at 228.6 121.92)
+		(uuid "ed5656f4-f121-5fea-b4d4-dc89f231b086")
 	)
 	(no_connect
 		(at 40.64 198.12)
@@ -3182,7 +3270,7 @@
 		)
 	)
 	(symbol
-		(lib_id "InverterCom:TBP01R2-508-06BE")
+		(lib_id "InverterCom:524265-E")
 		(at 251.46 132.08 180)
 		(unit 1)
 		(body_style 1)
@@ -3193,7 +3281,7 @@
 		(dnp no)
 		(uuid "336a825f-ca4b-43fb-9f43-fd862e511265")
 		(property "Reference" "J8"
-			(at 254 114.046 0)
+			(at 234.95 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3202,8 +3290,8 @@
 				)
 			)
 		)
-		(property "Value" "TBP01R2-508-06BE"
-			(at 241.3 114.3 0)
+		(property "Value" "524265-E"
+			(at 243.84 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3212,7 +3300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "InverterCom:TBP01R250806BE"
+		(property "Footprint" "InverterCom:524265E"
 			(at 234.95 37.16 0)
 			(hide yes)
 			(show_name no)
@@ -3224,7 +3312,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/tbp01r2-508.pdf"
+		(property "Datasheet" "https://www.te.com/en/product-524265-E.html"
 			(at 234.95 -62.84 0)
 			(hide yes)
 			(show_name no)
@@ -3236,7 +3324,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "6 Position Terminal Block Header, Male Pins, Shrouded (4 Side) 0.200\" (5.08mm) Vertical Through Hole"
+		(property "Description" "TE Connectivity ERNI VolTron 1000, 6-position SMT header, 6.2 mm pitch, orange coding, mate 524201-E"
 			(at 251.46 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3247,7 +3335,7 @@
 				)
 			)
 		)
-		(property "Height" "12.4"
+		(property "Height" "9.4"
 			(at 234.95 -262.84 0)
 			(hide yes)
 			(show_name no)
@@ -3259,7 +3347,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "490-TBP01R2-508-06BE"
+		(property "Mouser Part Number" ""
 			(at 234.95 -362.84 0)
 			(hide yes)
 			(show_name no)
@@ -3271,7 +3359,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CUI-Devices/TBP01R2-508-06BE?qs=PzGy0jfpSMsphIICa8uwtQ%3D%3D"
+		(property "Mouser Price/Stock" ""
 			(at 234.95 -462.84 0)
 			(hide yes)
 			(show_name no)
@@ -3283,7 +3371,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "Same Sky"
+		(property "Manufacturer_Name" "TE Connectivity"
 			(at 234.95 -562.84 0)
 			(hide yes)
 			(show_name no)
@@ -3295,7 +3383,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TBP01R2-508-06BE"
+		(property "Manufacturer_Part_Number" "524265-E"
 			(at 234.95 -662.84 0)
 			(hide yes)
 			(show_name no)
@@ -3324,6 +3412,18 @@
 		)
 		(pin "6"
 			(uuid "669aff04-d292-432d-8d4a-683559bb87f7")
+		)
+		(pin "7"
+			(uuid "16ce6a31-f0b9-5c68-a384-29e33cdbb5f4")
+		)
+		(pin "8"
+			(uuid "ab5978b0-4b8f-55d8-8c80-3020aa14c0e5")
+		)
+		(pin "9"
+			(uuid "98d795f2-34a0-5d40-bf10-ce4d36af5eca")
+		)
+		(pin "10"
+			(uuid "42f69121-94bb-5ab1-9c86-6aab18aba347")
 		)
 		(instances
 			(project "ControlBoard"
