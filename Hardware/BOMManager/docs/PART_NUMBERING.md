@@ -64,7 +64,8 @@ You can edit `bom_manager/data/part_descriptors.json` directly at any time to re
   "Chassis2|pcb|gatedriver": "GD",
   "Chassis2|pcb|dcbuscapacitorboard": "DCBUSCAP",
   "Chassis2|pcb|dcbusfilter": "DCFLT",
-  "Chassis2|pcb|ioboard": "IO"
+  "Chassis2|pcb|ioboard-automotive": "IOA",
+  "Chassis2|pcb|ioboard-industrial": "IOI"
 }
 ```
 
@@ -76,7 +77,8 @@ You can edit `bom_manager/data/part_descriptors.json` directly at any time to re
 | Gate driver PCB | `pcb` | `GD` | `HW-C2-PCB-GD-A` |
 | DC bus capacitor bulk board PCB | `pcb` | `DCBUSCAP` | `HW-C2-PCB-DCBUSCAP-A` |
 | DC bus filter PCB | `pcb` | `DCFLT` | `HW-C2-PCB-DCFLT-A` |
-| IO board PCB | `pcb` | `IO` | `HW-C2-PCB-IO-A` |
+| Automotive IO board PCB | `pcb` | `IOA` | `HW-C2-PCB-IOA-A` |
+| Industrial IO board PCB | `pcb` | `IOI` | `HW-C2-PCB-IOI-A` |
 | DC link positive bus bar | `busbar` | `DCLBB` | `HW-C2-BB-DCLBB-A` |
 | Phase bus bar | `busbar` | `PBB` | `HW-C2-BB-PBB-A` |
 | Capacitor heat spreader plate | `plate` | `CHSP` | `HW-C2-PLT-CHSP-A` |

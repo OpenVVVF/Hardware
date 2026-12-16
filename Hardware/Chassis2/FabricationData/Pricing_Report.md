@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-14T06:26:01.779145Z
+Generated: 2026-12-16T23:25:32.982545Z
 
 Base quantity: 1 unit(s)
 
@@ -149,8 +149,8 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-PCB-DCBUSCAP-A | DCBusCapacitorBoard | DCBusCapacitorBoard | N/A | N/A | unknown |
 | 1 |  | HW-C2-PCB-DCFLT-A | DCBusFilter | DCBusFilter | N/A | N/A | unknown |
 | 1 |  | HW-C2-PCB-GD-A | GateDriver | GateDriver | N/A | N/A | unknown |
-| 1 |  | HW-C2-PCB-IO-A | IOBoard | IOBoard | N/A | N/A | unknown |
-| 1 |  | HW-C2-PCB-QUIT-A | IOBoard-Industrial | IOBoard-Industrial | N/A | N/A | unknown |
+| 1 |  | HW-C2-PCB-IOA-A | IOBoard-Automotive | IOBoard-Automotive | N/A | N/A | unknown |
+| 1 |  | HW-C2-PCB-IOI-A | IOBoard-Industrial | IOBoard-Industrial | N/A | N/A | unknown |
 
 **PCB Fabrication subtotal:** $0.00
 
@@ -237,7 +237,7 @@ Base quantity: 1 unit(s)
 - DCBusCapacitorBoard (pcb)
 - DCBusFilter (pcb)
 - GateDriver (pcb)
-- IOBoard (pcb)
+- IOBoard-Automotive (pcb)
 - IOBoard-Industrial (pcb)
 - DC Link Module Holder Spacer - Printed (sendcutsend)
 - HW-C2-DCLSPCR-PRINTED-B (sendcutsend)
@@ -365,7 +365,7 @@ Base quantity: 1 unit(s)
 | DCBusCapacitorBoard | 28 | built | **missing** |
 | DCBusFilter | 28 | built | **missing** |
 | GateDriver | 32 | built | **missing** |
-| IOBoard | 32 | built | **missing** |
+| IOBoard-Automotive | 32 | missing | **missing** |
 | IOBoard-Industrial | 32 | built | **missing** |
 
 | Fab Part | Rev | Qty | STEP | info.txt | Price | Spec |
@@ -398,7 +398,7 @@ Base quantity: 1 unit(s)
 - board DCBusCapacitorBoard: no fab price (fab pcb-price DCBusCapacitorBoard <usd>)
 - board DCBusFilter: no fab price (fab pcb-price DCBusFilter <usd>)
 - board GateDriver: no fab price (fab pcb-price GateDriver <usd>)
-- board IOBoard: no fab price (fab pcb-price IOBoard <usd>)
+- board IOBoard-Automotive: no fab price (fab pcb-price IOBoard-Automotive <usd>)
 - board IOBoard-Industrial: no fab price (fab pcb-price IOBoard-Industrial <usd>)
 - fab part HW-C2-DCLMH-200-PRINTED-B: no price
 - fab part HW-C2-DCLMH-200-SPCR-PRINTED-A: no price
