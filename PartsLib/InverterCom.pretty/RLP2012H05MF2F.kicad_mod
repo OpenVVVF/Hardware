@@ -1,0 +1,154 @@
+(footprint "RLP2012H05MF2F"
+	(version 20241229)
+	(generator "gen_rlp20")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "GCT RLP20-12H05MF2F power relay, SPST-NO, 12V coil, 5A, THT, 18.2x10.2x14.8mm")
+	(tags "Relay SPST Form_A GCT RLP20")
+	(property "Reference" "K**"
+		(at 7.9 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "cdfaa563-9f53-4885-8169-5e37d26ea3a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "RLP2012H05MF2F"
+		(at 7.9 11.43 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6cbd052a-b3cb-400e-9d9c-037f360a63d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.farnell.com/datasheets/4796760.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "861167d9-819d-48d6-8811-02e817785e39")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "GCT RLP20 power relay SPST-NO 12VDC 5A THT"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e1c1d1a-de1e-495c-bb54-ac97b9d5924a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.2 -0.8)
+		(end 17 9.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ba884b81-1157-4896-beac-35fe1cbe510a")
+	)
+	(fp_circle
+		(center -1.8 -1.4)
+		(end -1.5 -1.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "80ccb018-b4d0-4e0e-be4d-b009c9a3207a")
+	)
+	(fp_rect
+		(start -1.2 -0.8)
+		(end 17 9.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "d7d72b01-8c4b-4c49-9553-34bdc19aaeb4")
+	)
+	(fp_rect
+		(start -1.45 -1.05)
+		(end 17.25 9.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b6f580d2-affe-417f-9d1e-7f6d5892c18c")
+	)
+	(fp_rect
+		(start -1.2 -0.8)
+		(end 17 9.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e71358c0-ca80-4f9a-82a6-4893b3ebe447")
+	)
+	(pad "1" thru_hole rect
+		(at 0.0 0.0 90)
+		(size 2.4 2.4)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b5d56567-996d-4966-8f77-4d851572b284")
+	)
+	(pad "2" thru_hole circle
+		(at 0.0 7.6 90)
+		(size 2.1 2.1)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d408e575-9d00-4e2e-8238-d54333c66e3f")
+	)
+	(pad "3" thru_hole circle
+		(at 12.7 0.0 90)
+		(size 2.4 2.4)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3d8db879-9860-4ad3-a056-1e5a484a4397")
+	)
+	(pad "4" thru_hole circle
+		(at 15.24 7.1 90)
+		(size 2.4 2.4)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a5ae3f4c-36f4-43eb-a7bf-f44fb0841585")
+	)
+	(model "./PartsLib/3D/RLP20-12H05MF2F.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

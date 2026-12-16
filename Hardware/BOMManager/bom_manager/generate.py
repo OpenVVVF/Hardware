@@ -232,12 +232,39 @@ def descriptor_for_line(line, descriptor_registry: DescriptorRegistry, chassis: 
 
 
 def zip_pcb_fab(fab_dir: Path, zip_path: Path) -> None:
-    """Zip the contents of a KiCad Fab directory."""
+    """Zip the gerber/drill contents of a KiCad Fab directory.
+
+    JLCPCB assembly files (*_BOM.csv / *_CPL.csv) are excluded here — they are
+    uploaded separately from the gerber zip.  Use zip_jlc_assembly() for those.
+    """
     zip_path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
         for path in sorted(fab_dir.iterdir()):
-            if path.is_file() and not path.name.startswith("."):
-                zf.write(path, path.name)
+            if not path.is_file() or path.name.startswith("."):
+                continue
+            if path.name.endswith("_BOM.csv") or path.name.endswith("_CPL.csv"):
+                continue
+            zf.write(path, path.name)
+
+
+def copy_jlc_assembly(fab_dir: Path, out_dir: Path) -> bool:
+    """Copy the JLCPCB assembly files (*_BOM.csv / *_CPL.csv) next to the zips.
+
+    JLCPCB's assembly order takes these as two separate CSV uploads, so they
+    are emitted loose rather than zipped.  Returns True when any were copied.
+    """
+    import shutil
+
+    jlc_files = sorted(
+        p for p in fab_dir.iterdir()
+        if p.is_file() and (p.name.endswith("_BOM.csv") or p.name.endswith("_CPL.csv"))
+    )
+    if not jlc_files:
+        return False
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for path in jlc_files:
+        shutil.copy2(path, out_dir / path.name)
+    return True
 
 
 # Spares tiers for --variants. Bare minimum (this run's outputs) orders exactly
@@ -508,6 +535,9 @@ def write_chassis_outputs(
                 zip_path = pcb_zip_dir / f"{board}.zip"
                 zip_pcb_fab(fab_dir, zip_path)
                 print(f"  Wrote PCB_Fab_Zips/{board}.zip")
+                if copy_jlc_assembly(fab_dir, pcb_zip_dir):
+                    for f in sorted(fab_dir.glob("*_BOM.csv")) + sorted(fab_dir.glob("*_CPL.csv")):
+                        print(f"  Wrote PCB_Fab_Zips/{f.name}")
 
 
 def run(argv, ctx: Context) -> int:

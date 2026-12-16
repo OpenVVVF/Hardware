@@ -6,9 +6,9 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v (default) | 200 V class — stock 60x UCS2D331MHD 330uF/200V DC-link bank | 118 | $2,149.71 |
-| 450v | 450 V class — capacitor swap to 60x UCS2W680MHD 68uF/450V (18x31.5 mm, ~5 mm shorter) | 118 | $2,237.91 |
-| dcdc | C2-DCDC-A — 15 kW DC/DC converter build (450 V class): base C2 power stage + Hammond 195C100 choke pair, Boyd 416201U00000G coldplates, TDK MKK DC-link film cap, and frame/cabinet hardware (Mechanical/DC-DC-Module.FCStd) | 136 | $3,513.91 |
+| 200v (default) | 200 V class — stock 60x UCS2D331MHD 330uF/200V DC-link bank | 125 | $2,241.56 |
+| 450v | 450 V class — capacitor swap to 60x UCS2W680MHD 68uF/450V (18x31.5 mm, ~5 mm shorter) | 125 | $2,329.76 |
+| dcdc | C2-DCDC-A — 15 kW DC/DC converter build (450 V class): base C2 power stage + Hammond 195C100 choke pair, Boyd 416201U00000G coldplates, TDK MKK DC-link film cap, and frame/cabinet hardware (Mechanical/DC-DC-Module.FCStd) | 143 | $3,605.76 |
 
 ## Only in 450v
 

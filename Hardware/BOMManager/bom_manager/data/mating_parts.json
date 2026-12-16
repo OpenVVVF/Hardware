@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "comment": "Mating-part rules for BOM aggregation. Each rule matches a line's designation (Value), footprint, or MPN; the mate is added as its own BOM line with quantity = parent quantity * num / den. '{N}' placeholders are filled from regex capture groups.",
+  "rules": [
+    {
+      "id": "tbp01-508-receptacle-to-plug",
+      "description": "Same Sky TBP01 5.08mm receptacles (R1/R2/R2W) mate with the TBP01P1W-508 plug, same pole count, 1:1",
+      "match": {
+        "designation": "^TBP01R[12]W?-508-(\\d{2})BE$"
+      },
+      "mate": {
+        "designation": "TBP01P1W-508-{1}BE",
+        "footprint": "TBP01P1W508{1}BE",
+        "description": "TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector",
+        "type": "connector",
+        "customer_part": "TBP01P1W-508-{1}BE",
+        "mouser_part": "490-TBP01P1W-508{1}BE"
+      },
+      "quantity_ratio": [1, 1]
+    },
+    {
+      "id": "tbp02-381-receptacle-to-plug",
+      "description": "Same Sky TBP02 3.81mm receptacles (R1/R2W) mate with the TBP02P1W-381 plug, same pole count, 1:1",
+      "match": {
+        "designation": "^TBP02R[12]W?-381-(\\d{2})BE$"
+      },
+      "mate": {
+        "designation": "TBP02P1W-381-{1}BE",
+        "footprint": "TBP02P1W381{1}BE",
+        "description": "TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector",
+        "type": "connector",
+        "customer_part": "TBP02P1W-381-{1}BE",
+        "mouser_part": "490-TBP02P1W-381{1}BE"
+      },
+      "quantity_ratio": [1, 1]
+    }
+  ]
+}

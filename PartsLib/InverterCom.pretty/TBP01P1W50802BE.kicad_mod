@@ -1,0 +1,205 @@
+(footprint "TBP01P1W50802BE"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TBP01P1W-508-02BE")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 2.54 -10.3 0)
+		(layer "F.SilkS")
+		(uuid "21ccec17-7214-5b41-8b83-53d9f2d4ba45")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "TBP01P1W50802BE"
+		(at 2.54 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e65642c2-f031-5a3a-9d4a-8d29cfdc1559")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19f33b0e-6c60-5e2d-83f2-a136a5b31834")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8e0965d9-aae6-5b6d-a99d-34fc764a7203")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.62 -9)
+		(end 12.7 -9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27f8b5cc-b260-5435-b109-8b76a326d1d2")
+	)
+	(fp_line
+		(start -7.62 9)
+		(end -7.62 -9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f4ac7cb-52bb-5d3f-ab71-c20a10819fa3")
+	)
+	(fp_line
+		(start 12.7 -9)
+		(end 12.7 9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9e979159-2443-56f5-be5e-f8de6292d3df")
+	)
+	(fp_line
+		(start 12.7 9)
+		(end -7.62 9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2854ce4-d773-5df3-b333-65ff1e3a7041")
+	)
+	(fp_line
+		(start -7.62 -9)
+		(end 12.7 -9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3c31924b-c4ee-5b37-a7c4-d72c186d8d99")
+	)
+	(fp_line
+		(start -7.62 9)
+		(end -7.62 -9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "21248698-1bca-551e-9bd5-64c7b44b7071")
+	)
+	(fp_line
+		(start 12.7 -9)
+		(end 12.7 9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "cf39bfa3-14dd-54e1-ad83-66baac139c1d")
+	)
+	(fp_line
+		(start 12.7 9)
+		(end -7.62 9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0e2050b9-dc6f-5d80-878e-3979f4a26454")
+	)
+	(fp_line
+		(start -8.62 -10)
+		(end 13.7 -10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "56f038e5-df73-585f-9247-b1b4c5cf51f2")
+	)
+	(fp_line
+		(start -8.62 10)
+		(end -8.62 -10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3d6209de-65d4-52a1-94f0-59403d8aadd3")
+	)
+	(fp_line
+		(start 13.7 -10)
+		(end 13.7 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "f59f0add-0ca7-5d0e-863b-fb984fddf2b7")
+	)
+	(fp_line
+		(start 13.7 10)
+		(end -8.62 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8e738515-d059-59ce-969d-5920de4dfcd2")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 90)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "d52d7902-cc72-5e85-872b-a2e245a78391")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0 90)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "aa7cb193-6232-5091-be0f-1019f111bf6d")
+	)
+	(embedded_fonts no)
+	(model "./PartsLib/3D/TBP01P1W-508-02BE.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

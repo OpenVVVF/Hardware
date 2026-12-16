@@ -662,21 +662,176 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "hw ocp not needed, see HARA for addt'l info\ndesat + redundant adc current sense determined to be acceptable\n\nSafe Torque Off can be achieved within 100mS\nwithout OCP comparators\n\nBoth STM MCUs have hw analog watchdogs that\nachieve the same function"
-		(exclude_from_sim no)
-		(at 106.934 175.006 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(symbol "Jumper:Jumper_2_Open"
+			(pin_numbers
+				(hide yes)
 			)
-			(justify left)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(uuid "06020b60-f070-464c-8703-d005345c36ac")
 	)
 	(text "bootsel switch, push for bootloader"
 		(exclude_from_sim no)
-		(at 98.044 17.526 0)
+		(at 94.234 17.526 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1373,6 +1528,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 24.13) (xy 111.76 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e9e70f9-93ee-49d5-90e1-07ac725a8978")
+	)
+	(wire
+		(pts
 			(xy 106.68 77.47) (xy 119.38 77.47)
 		)
 		(stroke
@@ -1420,6 +1585,16 @@
 			(type default)
 		)
 		(uuid "5c825b25-a42e-4bc3-9011-387cdb8ff8a7")
+	)
+	(wire
+		(pts
+			(xy 232.41 26.67) (xy 233.68 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c8dc72a-3309-441a-80d0-daa5be4b069e")
 	)
 	(wire
 		(pts
@@ -1643,6 +1818,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 26.67) (xy 222.25 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e6d5bbf-27e4-45a4-a9d7-0ec5d9126f95")
+	)
+	(wire
+		(pts
 			(xy 119.38 81.28) (xy 119.38 82.55)
 		)
 		(stroke
@@ -1670,6 +1855,16 @@
 			(type default)
 		)
 		(uuid "938620a4-3d10-4ddd-9ab5-7e8e07a58d6c")
+	)
+	(wire
+		(pts
+			(xy 100.33 24.13) (xy 101.6 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96f5305d-3713-4dd7-adcc-d8d1c7aae7c4")
 	)
 	(wire
 		(pts
@@ -1983,7 +2178,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 24.13) (xy 88.9 29.21)
+			(xy 85.09 24.13) (xy 85.09 29.21)
 		)
 		(stroke
 			(width 0)
@@ -2251,16 +2446,6 @@
 		)
 		(uuid "ff6686fd-a8e4-454e-8596-029e779d92ba")
 	)
-	(label "DC_LINK_CURSENSE_COMP_N"
-		(at 43.18 175.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0a3dd696-8c5e-488c-affe-f2f1b5e0ffc6")
-	)
 	(label "OBTS_I2C_SDA"
 		(at 215.9 54.61 0)
 		(effects
@@ -2320,16 +2505,6 @@
 			(justify left bottom)
 		)
 		(uuid "a47a62cd-6bc8-4e7d-96b9-5e014b080957")
-	)
-	(label "PHASE_CURSENSE_COMP_N"
-		(at 43.18 172.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ca18295c-2dce-428f-8d6d-6e27f86cab82")
 	)
 	(hierarchical_label "SN_PH_U_HIGH"
 		(shape input)
@@ -2496,17 +2671,6 @@
 		)
 		(uuid "260324b9-1710-4dd8-a845-5c804f25b567")
 	)
-	(hierarchical_label "+3.3V_A"
-		(shape input)
-		(at 43.18 170.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "270228a6-165e-4a9f-a5db-2eb0dbef1185")
-	)
 	(hierarchical_label "MP_FDCAN2_TX"
 		(shape input)
 		(at 215.9 83.82 0)
@@ -2628,17 +2792,6 @@
 		)
 		(uuid "55e85899-cc28-4939-93d3-02265d276911")
 	)
-	(hierarchical_label "MP_BOOT_SEL"
-		(shape input)
-		(at 104.14 24.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "57420eae-1a3b-4084-bd48-3758f6535b46")
-	)
 	(hierarchical_label "SN_GATE_DRIVE_READY"
 		(shape input)
 		(at 119.38 99.06 0)
@@ -2727,17 +2880,6 @@
 		)
 		(uuid "6cf9f111-052d-4ef2-8820-6047c70baaec")
 	)
-	(hierarchical_label "SN_CUR_SENSE_DC_LINK_SIG"
-		(shape input)
-		(at 43.18 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6fe962ab-ec69-4113-8e84-d3719c676751")
-	)
 	(hierarchical_label "MP_SPI2_MOSI"
 		(shape input)
 		(at 215.9 95.25 0)
@@ -2748,17 +2890,6 @@
 			(justify left)
 		)
 		(uuid "738fb73e-c523-4faf-8855-22adc9383099")
-	)
-	(hierarchical_label "SN_CUR_SENSE_PH_U_SIG"
-		(shape input)
-		(at 43.18 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "77f30064-c879-4556-a08c-43745c5b69b8")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -2881,17 +3012,6 @@
 		)
 		(uuid "8cced710-d044-46f6-89ae-c2a01952d321")
 	)
-	(hierarchical_label "GND_A"
-		(shape input)
-		(at 43.18 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "901ccab0-597f-4cec-aac4-5c28b4f129be")
-	)
 	(hierarchical_label "SN_MOTOR_TEMP"
 		(shape input)
 		(at 119.38 63.5 0)
@@ -2946,17 +3066,6 @@
 			(justify left)
 		)
 		(uuid "9f389ecb-41a6-4422-bf9b-5cd3d4542b75")
-	)
-	(hierarchical_label "MP_RESET"
-		(shape input)
-		(at 220.98 26.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a3968a40-8190-49f9-90f9-b14f06f1bbcf")
 	)
 	(hierarchical_label "CP_BOOT_SEL"
 		(shape input)
@@ -3079,6 +3188,17 @@
 		)
 		(uuid "b7bb8d6b-e318-4d43-848e-5abd256e0c7d")
 	)
+	(hierarchical_label "MP_BOOT_SEL"
+		(shape input)
+		(at 113.03 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc786dde-8317-4e86-afdb-131ddcec12f0")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 247.65 20.32 180)
@@ -3145,17 +3265,6 @@
 		)
 		(uuid "c6280e96-d8f9-45c4-a9ab-4e08325c438b")
 	)
-	(hierarchical_label "SN_CUR_SENSE_PH_W_SIG"
-		(shape input)
-		(at 43.18 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c6b8eb80-639e-4447-8c59-3197b5377e35")
-	)
 	(hierarchical_label "GND_ANALOG_A"
 		(shape input)
 		(at 73.66 35.56 90)
@@ -3180,7 +3289,7 @@
 	)
 	(hierarchical_label "CP_BOOT_SEL"
 		(shape input)
-		(at 104.14 29.21 0)
+		(at 100.33 29.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3257,7 +3366,7 @@
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
-		(at 88.9 26.67 180)
+		(at 85.09 26.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3387,6 +3496,17 @@
 		)
 		(uuid "f56366de-78a9-44fb-ba4c-98efbb23a6f3")
 	)
+	(hierarchical_label "MP_RESET"
+		(shape input)
+		(at 233.68 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6f38055-aa3d-4bc0-a813-3273909fc36f")
+	)
 	(hierarchical_label "MP_SPI2_SCK"
 		(shape input)
 		(at 215.9 97.79 0)
@@ -3397,17 +3517,6 @@
 			(justify left)
 		)
 		(uuid "fb402884-d862-454e-abb9-fd85ab6572b2")
-	)
-	(hierarchical_label "SN_CUR_SENSE_PH_V_SIG"
-		(shape input)
-		(at 43.18 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fe770e5d-b7c3-4850-83bc-b8932cbe1a6d")
 	)
 	(hierarchical_label "MP_DEBUG_JTCK_SWDIO"
 		(shape input)
@@ -3444,7 +3553,7 @@
 	)
 	(symbol
 		(lib_id "InverterCom:TS40-66-50-R-260-SMT-TR")
-		(at 88.9 24.13 0)
+		(at 85.09 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3452,10 +3561,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0aa76d1e-7bd5-4ec4-b8f4-409cca0d72ee")
 		(property "Reference" "S1"
-			(at 96.52 19.05 0)
+			(at 92.71 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3465,7 +3573,7 @@
 			)
 		)
 		(property "Value" "TS40-66-50-R-260-SMT-TR"
-			(at 96.52 21.59 0)
+			(at 89.916 21.336 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3475,7 +3583,7 @@
 			)
 		)
 		(property "Footprint" "InverterCom:TS406650R260SMTTR"
-			(at 101.6 120.32 0)
+			(at 97.79 120.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3487,7 +3595,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/ts40.pdf"
-			(at 101.6 220.32 0)
+			(at 97.79 220.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3499,7 +3607,7 @@
 			)
 		)
 		(property "Description" "6 x 6 mm, 5 mm Actuator Height Off PCB, 260 gf, Red, Surface Mount, SPST, Tactile Switch"
-			(at 88.9 24.13 0)
+			(at 85.09 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3510,7 +3618,7 @@
 			)
 		)
 		(property "Height" "5.1"
-			(at 101.6 420.32 0)
+			(at 97.79 420.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3522,7 +3630,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 101.6 520.32 0)
+			(at 97.79 520.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3534,7 +3642,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 101.6 620.32 0)
+			(at 97.79 620.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3546,7 +3654,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 101.6 720.32 0)
+			(at 97.79 720.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3558,7 +3666,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TS40-66-50-R-260-SMT-TR"
-			(at 101.6 820.32 0)
+			(at 97.79 820.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3749,7 +3857,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "88a544c2-779d-43b1-bb7e-bac6efa4b96b")
 		(property "Reference" "S2"
 			(at 213.36 21.59 0)
@@ -3762,7 +3869,7 @@
 			)
 		)
 		(property "Value" "TS40-66-50-R-260-SMT-TR"
-			(at 213.36 24.13 0)
+			(at 205.994 23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3968,168 +4075,162 @@
 			)
 		)
 	)
-	(sheet
-		(at 43.18 167.64)
-		(size 63.5 26.67)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 106.68 24.13 0)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board no)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "34a09237-f7f6-4acd-b5a9-9fc836a077d3")
-		(property "Sheetname" "Hardware Overcurrent Detection"
-			(at 43.18 166.9284 0)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b55f30ef-7a93-45c9-98c5-35c6d61a6195")
+		(property "Reference" "JP1"
+			(at 106.68 21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "HWOCP.kicad_sch"
-			(at 43.18 194.8946 0)
+		(property "Value" "Jumper_2_Open"
+			(at 106.68 20.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(pin "+3.3V_A" input
-			(at 43.18 170.18 180)
-			(uuid "897d7c49-b39a-4814-86dd-e5e0c59f78db")
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 106.68 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(pin "DC_LINK_CURRENT_REF_N" input
-			(at 43.18 175.26 180)
-			(uuid "438a2f12-e026-4587-9444-c09269205eb4")
+		(property "Datasheet" ""
+			(at 106.68 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(pin "DC_LINK_CURSENS" input
-			(at 43.18 182.88 180)
-			(uuid "b1a6c92e-a5b4-49d0-809a-b489a4c73042")
+		(property "Description" "Jumper, 2-pole, open"
+			(at 106.68 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(pin "DC_LINK_OCP_TRIPPED" input
-			(at 106.68 182.88 0)
-			(uuid "a3f97120-8114-4b47-b127-e527aba2306c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
+		(pin "2"
+			(uuid "a458c6d4-bedc-496b-9fd7-e022df9493c9")
 		)
-		(pin "GND_A" input
-			(at 43.18 177.8 180)
-			(uuid "c79bfdeb-bebf-4b5d-9d16-ceb4fa235645")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PHASE_CURRENT_REF_N" input
-			(at 43.18 172.72 180)
-			(uuid "82b1ee41-6fd4-4116-adc5-3017581c61c5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PH_U_CURSENS" input
-			(at 43.18 185.42 180)
-			(uuid "06082c51-e520-4b67-b354-98f4ff915a80")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PH_U_OCP_TRIPPED" input
-			(at 106.68 185.42 0)
-			(uuid "6fd81639-4383-4324-8a57-dee22db49f43")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PH_V_CURSENS" input
-			(at 43.18 187.96 180)
-			(uuid "9dafdf11-6daa-48a4-95cd-797ac3e3109c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PH_V_OCP_TRIPPED" input
-			(at 106.68 187.96 0)
-			(uuid "59b5f66b-88ea-4368-92c3-0ddd0c0443a1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PH_W_CURSENS" input
-			(at 43.18 190.5 180)
-			(uuid "682d9150-822b-47ba-b319-4448d8db7105")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PH_W_OCP_TRIPPED" input
-			(at 106.68 190.5 0)
-			(uuid "c64a3ba5-2fef-4cbc-8f10-6bcdac9dfa3d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
+		(pin "1"
+			(uuid "c642911f-6050-425b-bbdb-4be50c45d55b")
 		)
 		(instances
 			(project "ControlBoard"
 				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/0ea8cdf4-b6d0-41be-8e8a-b9b799ce9f5d"
-					(page "10")
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 227.33 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8303f91-1dc0-4395-8f40-fe9b00126848")
+		(property "Reference" "JP2"
+			(at 227.33 23.622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 227.33 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 227.33 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 227.33 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a6848b7b-c8c6-466a-b0e9-042191ada65d")
+		)
+		(pin "1"
+			(uuid "f8bae03b-d1f4-4a48-ac78-7bcde800b175")
+		)
+		(instances
+			(project "ControlBoard"
+				(path "/66e49eb5-2741-49e2-b48a-baf482488ca8/0ea8cdf4-b6d0-41be-8e8a-b9b799ce9f5d"
+					(reference "JP2")
+					(unit 1)
 				)
 			)
 		)

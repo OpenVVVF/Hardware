@@ -87,6 +87,61 @@ class TestAggregate:
         assert line.vendor_part_number("mcmaster") == "94669A199"
 
 
+class TestMatingParts:
+    def test_receptacle_gains_plug_line(self, tmp_path):
+        db = PartDatabase(tmp_path / "db.json")
+        lines = aggregate_bom(iter([
+            _item("TBP02R2W-381-08BE", footprint="TBP02R2W38108BE", qty=4,
+                  hint="mouser", category="board"),
+        ]), db)
+        by_des = {l.designation: l for l in lines}
+        assert "TBP02P1W-381-08BE" in by_des
+        mate = by_des["TBP02P1W-381-08BE"]
+        assert mate.quantity == 4
+        assert mate.footprint == "TBP02P1W38108BE"
+        assert mate.type == "connector"
+        assert mate.metadata.get("mating_of")
+
+    def test_both_pitches_map_to_their_plug(self, tmp_path):
+        db = PartDatabase(tmp_path / "db.json")
+        lines = aggregate_bom(iter([
+            _item("TBP01R1-508-06BE", footprint="TBP01R150806BE", qty=1,
+                  hint="mouser", category="board"),
+            _item("TBP02R2W-381-06BE", footprint="TBP02R2W38106BE", qty=2,
+                  hint="mouser", category="board"),
+        ]), db)
+        by_des = {l.designation: l.quantity for l in lines}
+        assert by_des.get("TBP01P1W-508-06BE") == 1
+        assert by_des.get("TBP02P1W-381-06BE") == 2
+
+    def test_explicit_mate_line_not_duplicated(self, tmp_path):
+        db = PartDatabase(tmp_path / "db.json")
+        lines = aggregate_bom(iter([
+            _item("TBP02R2W-381-08BE", footprint="TBP02R2W38108BE", qty=2,
+                  hint="mouser", category="board"),
+            _item("TBP02P1W-381-08BE", footprint="TBP02P1W38108BE", qty=1,
+                  hint="mouser", category="board"),
+        ]), db)
+        by_des = {l.designation: l.quantity for l in lines}
+        assert by_des.get("TBP02P1W-381-08BE") == 1
+
+    def test_plug_does_not_cascade(self, tmp_path):
+        db = PartDatabase(tmp_path / "db.json")
+        lines = aggregate_bom(iter([
+            _item("TBP02P1W-381-08BE", footprint="TBP02P1W38108BE", qty=2,
+                  hint="mouser", category="board"),
+        ]), db)
+        assert [l.designation for l in lines] == ["TBP02P1W-381-08BE"]
+
+    def test_find_mates_substitution(self):
+        from bom_manager.mating import find_mates
+        mates = find_mates("TBP01R2W-508-12BE")
+        assert len(mates) == 1
+        assert mates[0]["designation"] == "TBP01P1W-508-12BE"
+        assert mates[0]["footprint"] == "TBP01P1W50812BE"
+        assert find_mates("100nF") == []
+
+
 class TestSpareTiers:
     def _line(self, qty, pack=1, vendor="mouser"):
         from bom_manager.bom import BomLine

@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Dict, Iterator, List, Optional
 
 from .db import PartDatabase
+from .mating import find_mates
 from .parsers import LineItem
 
 
@@ -221,6 +222,40 @@ def aggregate_bom(
         source_label = f"{item.chassis}/{item.source}"
         if source_label not in raw[key].sources:
             raw[key].sources.append(source_label)
+
+    # Mating parts: every line whose part has a counterpart (data/mating_parts.json)
+    # grows that counterpart as its own BOM line, quantity-scaled by the rule
+    # (default 1:1). An explicit board line for the mate always wins.
+    for line in list(raw.values()):
+        for mate in find_mates(line.designation, line.footprint):
+            mate_key = db.normalize_key(mate["footprint"], mate["designation"])
+            if mate_key in raw:
+                continue
+            entry = db.lookup(mate["footprint"], mate["designation"]) or {}
+            if entry.get("mouser_part") == "DNO":
+                continue
+            den = mate["quantity_den"] or 1
+            qty = -(-line.quantity * mate["quantity_num"] // den)  # ceil
+            mate_line = BomLine(
+                key=mate_key,
+                footprint=mate["footprint"],
+                designation=mate["designation"],
+                description=entry.get("description") or mate["description"],
+                customer_part=entry.get("customer_part", "") or mate["customer_part"],
+                quantity=qty,
+                type=entry.get("type") or mate["type"],
+                sources=list(line.sources),
+                mouser_part=entry.get("mouser_part", "") or mate["mouser_part"],
+                digikey_part=entry.get("digikey_part", ""),
+                octopart_uid=entry.get("octopart_uid", ""),
+                mcmaster_part=entry.get("mcmaster_part", ""),
+                sendcutsend_id=entry.get("sendcutsend_id", ""),
+                manual_price=entry.get("manual_price"),
+                pack_size=_as_positive_int(entry.get("pack_size"), default=1),
+                on_hand=inventory.get(mate["footprint"], mate["designation"]) if inventory else 0,
+                metadata={"mating_of": line.key, "mating_rule": mate["rule_id"]},
+            )
+            raw[mate_key] = mate_line
 
     lines = list(raw.values())
 
