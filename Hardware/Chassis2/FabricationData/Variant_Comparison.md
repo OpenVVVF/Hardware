@@ -6,56 +6,56 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,741.09 |
-| control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $420.50 |
-| control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 73 | $350.79 |
-| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,647.09 |
-| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,690.75 |
-| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,596.74 |
-| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,690.75 |
-| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,596.74 |
-| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,770.59 |
-| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,676.59 |
-| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,836.97 |
-| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,742.97 |
-| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,786.62 |
-| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,692.62 |
-| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,786.62 |
-| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,692.62 |
-| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,866.46 |
-| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,772.47 |
-| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,611.49 |
-| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,517.49 |
-| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,561.14 |
-| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,467.14 |
-| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,561.14 |
-| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,467.14 |
-| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,640.98 |
-| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,546.99 |
-| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,671.38 |
-| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,577.38 |
-| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,621.04 |
-| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,527.04 |
-| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,621.04 |
-| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,527.04 |
-| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,700.88 |
-| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,606.88 |
-| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,767.26 |
-| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,673.26 |
-| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,716.92 |
-| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,622.92 |
-| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,716.92 |
-| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,622.92 |
-| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,796.76 |
-| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.76 |
-| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,541.78 |
-| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,447.78 |
-| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,491.44 |
-| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,397.44 |
-| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,491.44 |
-| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,397.44 |
-| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,571.28 |
-| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,477.28 |
+| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,778.03 |
+| control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $420.96 |
+| control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 73 | $408.22 |
+| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,684.03 |
+| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,809.64 |
+| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,715.64 |
+| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,809.64 |
+| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,715.64 |
+| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,807.53 |
+| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,713.53 |
+| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,873.91 |
+| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,779.91 |
+| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,905.53 |
+| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,811.53 |
+| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,905.53 |
+| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,811.53 |
+| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,903.40 |
+| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,809.41 |
+| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,893.22 |
+| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,799.22 |
+| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,924.85 |
+| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,830.84 |
+| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,924.85 |
+| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,830.84 |
+| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,922.72 |
+| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,828.72 |
+| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,765.29 |
+| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,671.29 |
+| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,796.91 |
+| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.91 |
+| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,796.91 |
+| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.91 |
+| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,794.79 |
+| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,700.79 |
+| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,861.17 |
+| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,767.17 |
+| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,892.79 |
+| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,798.79 |
+| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,892.79 |
+| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,798.79 |
+| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,890.67 |
+| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,796.67 |
+| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,880.49 |
+| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,786.49 |
+| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,912.11 |
+| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,818.11 |
+| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,912.11 |
+| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,818.11 |
+| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,909.99 |
+| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,815.99 |
 
 ## Only in 200v-automotive (removed in control-automotive)
 
@@ -82,7 +82,7 @@ Totals at qty 1:
 | 6 | 94669A190 | 94669A190 | 94669A190 | $1.3900 | $8.34 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 12 | 94669A199 | 94669A199 | 94669A199 | $3.1000 | $37.20 |
-| 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | — | — |
+| 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | $36.4800 | $36.48 |
 | 12 | 96738A257 | 96738A257 | 96738A257 | $4.1900 | $50.28 |
 | 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
 | 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
@@ -123,12 +123,12 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in control-industrial)
 
@@ -156,7 +156,7 @@ Totals at qty 1:
 | 6 | 94669A190 | 94669A190 | 94669A190 | $1.3900 | $8.34 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 12 | 94669A199 | 94669A199 | 94669A199 | $3.1000 | $37.20 |
-| 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | — | — |
+| 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | $36.4800 | $36.48 |
 | 12 | 96738A257 | 96738A257 | 96738A257 | $4.1900 | $50.28 |
 | 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
 | 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
@@ -209,7 +209,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450cm)
 
@@ -224,7 +224,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450cm-dcdc)
 
@@ -238,7 +238,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450ff)
 
@@ -253,7 +253,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450ff-dcdc)
 
@@ -344,7 +344,7 @@ Totals at qty 1:
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450cm)
@@ -373,7 +373,7 @@ Totals at qty 1:
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450cm-dcdc)
@@ -401,7 +401,7 @@ Totals at qty 1:
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450ff)
@@ -430,7 +430,7 @@ Totals at qty 1:
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450ff-dcdc)
@@ -507,7 +507,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 
 ## Only in 200v-automotive (removed in 450v-150uf)
 
@@ -520,7 +520,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-dcdc)
 
@@ -532,9 +532,9 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450cm)
 
@@ -549,9 +549,9 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450cm-dcdc)
 
@@ -565,9 +565,9 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff)
 
@@ -582,9 +582,9 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff-dcdc)
 
@@ -598,7 +598,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff)
@@ -613,7 +613,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff-dcdc)
@@ -628,12 +628,12 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial)
 
@@ -658,12 +658,12 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-dcdc)
 
@@ -688,13 +688,13 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-450cm)
 
@@ -722,13 +722,13 @@ Totals at qty 1:
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-450cm-dcdc)
 
@@ -755,13 +755,13 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-450ff)
 
@@ -789,13 +789,13 @@ Totals at qty 1:
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-450ff-dcdc)
 
@@ -822,12 +822,12 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-800ff)
 
@@ -854,12 +854,12 @@ Totals at qty 1:
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-800ff-dcdc)
 
@@ -887,12 +887,12 @@ Totals at qty 1:
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial)
@@ -926,12 +926,12 @@ Totals at qty 1:
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-dcdc)
@@ -965,13 +965,13 @@ Totals at qty 1:
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-450cm)
@@ -1008,13 +1008,13 @@ Totals at qty 1:
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-450cm-dcdc)
@@ -1050,13 +1050,13 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-450ff)
@@ -1093,13 +1093,13 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-450ff-dcdc)
@@ -1135,12 +1135,12 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-800ff)
@@ -1176,12 +1176,12 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-800ff-dcdc)
@@ -1211,14 +1211,14 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial)
 
@@ -1243,14 +1243,14 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-dcdc)
 
@@ -1274,16 +1274,16 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm)
 
@@ -1310,16 +1310,16 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm-dcdc)
 
@@ -1345,16 +1345,16 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff)
 
@@ -1381,16 +1381,16 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff-dcdc)
 
@@ -1416,15 +1416,15 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-800ff)
 
@@ -1450,15 +1450,15 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | $1.0200 | $1.02 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | $2.6200 | $15.72 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-800ff-dcdc)
 

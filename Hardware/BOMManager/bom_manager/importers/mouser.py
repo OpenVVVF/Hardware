@@ -213,9 +213,17 @@ def backfill_mouser_pns(ctx: Context, parts: dict) -> int:
     Returns entries created/updated.
     """
     from ..addpart import PartMatch, collect_lines, ensure_entry
+    from ..variants import load_chassis_variants
+
+    lines = collect_lines(ctx)
+    for chassis in sorted({ch for ch, _ in lines}):
+        variant_set = load_chassis_variants(ctx.hardware_root / chassis)
+        if variant_set:
+            for name in variant_set.names():
+                lines.extend(collect_lines(ctx, chassis, variant=name))
 
     lines_by_des = {}
-    for ch, line in collect_lines(ctx):
+    for ch, line in lines:
         lines_by_des.setdefault(line.designation.replace(" ", "").lower(), (ch, line))
 
     count = 0

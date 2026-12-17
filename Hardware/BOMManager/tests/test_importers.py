@@ -116,3 +116,14 @@ def test_backfill_mouser_pns(ctx):
     assert n == 2
     assert ctx.db.lookup("R_1210_3225Metric", "10k")["mouser_part"] == "80-RES10K"
     assert ctx.db.lookup("C_1210_3225Metric", "100nF 100V")["mouser_part"] == "80-CAP100N"
+
+
+def test_backfill_mouser_pns_includes_variant_lines(ctx):
+    from bom_manager.importers.mouser import backfill_mouser_pns
+    from conftest import make_chassis
+
+    make_chassis(ctx.hardware_root)
+    ctx.db.add("C_1210_3225Metric", "220nF 100V", {"mouser_part": ""})
+    n = backfill_mouser_pns(ctx, {"80-CAP220NF": {"mfr_input": "220nF 100V"}})
+    assert n == 1
+    assert ctx.db.lookup("C_1210_3225Metric", "220nF 100V")["mouser_part"] == "80-CAP220NF"

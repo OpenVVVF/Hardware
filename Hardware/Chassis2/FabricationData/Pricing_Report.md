@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T08:28:21.761082Z
+Generated: 2026-12-17T08:38:36.583229Z
 
 Base quantity: 1 unit(s)
 
@@ -75,7 +75,7 @@ Base quantity: 1 unit(s)
 | 5 |  | HW-C2-HW-524265-E-A | 524265-E | 305-524265-E | $7.8700 | $39.35 | manual |
 | 5 |  | HW-C2-HW-544959-E-A | 544959-E |  | N/A | N/A | manual |
 | 1 |  | HW-C2-HW-776231-1-A | 776231-1 | 571-776231-1 | $16.6900 | $16.69 | manual |
-| 1 |  | HW-C2-HW-951-GP1500-080-02-A | 951-GP1500-080-02 | 951-GP1500-080-02 | N/A | N/A | unknown |
+| 1 |  | HW-C2-HW-951-GP1500-080-02-A | 951-GP1500-080-02 | 951-GP1500-080-02 | $36.4800 | $36.48 | mouser_cart_import |
 | 8 |  | HW-C2-HW-971150581-A | 971150581 | 710-971150581 | $0.6000 | $4.80 | manual |
 | 8 |  | HW-C2-HW-971250581-A | 971250581 | 710-971250581 | $1.1000 | $8.80 | manual |
 | 8 |  | HW-C2-HW-971350581-A | 971350581 | 710-971350581 | $1.4800 | $11.84 | manual |
@@ -131,10 +131,10 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-RES-499K-A | 499kohm 1210 resistor | 667-ERJ-P14F4993U | $0.4400 | $0.44 | manual |
 | 9 |  | HW-C2-RES-560-A | 560ohm 1210 resistor | 667-ERJ-P14F5600U | $0.4400 | $3.96 | manual |
 | 16 |  | HW-C2-RES-250K-A | Thick Film Resistors - SMD 1/2watt 249Kohms 1% | 71-CRCW1210-249K-E3 | $0.0700 | $1.12 | manual |
-| 2 |  | HW-C2-RES-2K-A | Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 | 667-ERJ-P14J202U | N/A | N/A | unknown |
+| 2 |  | HW-C2-RES-2K-A | Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 | 667-ERJ-P14J202U | $0.2300 | $0.46 | mouser_cart_import |
 | 2 |  | HW-C2-WH-JUMPER_2_OPEN-A | Jumper_2_Open |  | N/A | N/A | manual |
 
-**Mouser subtotal:** $1748.25
+**Mouser subtotal:** $1785.19
 
 
 ## PCB Fabrication
@@ -169,17 +169,17 @@ Base quantity: 1 unit(s)
 
 ---
 
-## Grand Total (1 unit): **$2741.08**
+## Grand Total (1 unit): **$2778.02**
 
 
 ## Quantity Scaling
 
 | Quantity | Estimated Total |
 |----------|----------------|
-| 3 | $8108.27 |
-| 5 | $13483.38 |
-| 10 | $26923.75 |
-| 25 | $67269.31 |
+| 3 | $8219.09 |
+| 5 | $13668.08 |
+| 10 | $27293.15 |
+| 25 | $68192.81 |
 
 
 ## Pack Rounding & Stock
@@ -203,8 +203,6 @@ Base quantity: 1 unit(s)
 - 0022011042 (mouser)
 - 08-50-0113 (mouser)
 - 544959-E (mouser)
-- 951-GP1500-080-02 (mouser)
-- Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 (mouser)
 - Jumper_2_Open (mouser)
 - ControlBoard (pcb)
 - DCBusCapacitorBoard (pcb)
