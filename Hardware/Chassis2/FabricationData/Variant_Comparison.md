@@ -6,56 +6,56 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,164.68 |
+| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,741.09 |
 | control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $420.50 |
 | control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 73 | $350.79 |
-| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,070.68 |
-| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,114.34 |
-| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,020.34 |
-| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,114.34 |
-| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,020.34 |
-| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,194.17 |
-| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,100.18 |
-| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,252.88 |
-| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,158.88 |
-| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,202.54 |
-| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,108.53 |
-| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,202.54 |
-| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,108.53 |
-| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,282.38 |
-| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,188.38 |
-| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,035.08 |
-| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,941.07 |
-| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $984.74 |
-| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $1,890.73 |
-| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $984.74 |
-| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $1,890.73 |
-| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,064.58 |
-| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $1,970.58 |
-| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,094.97 |
-| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,000.97 |
-| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,044.63 |
-| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,950.63 |
-| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,044.63 |
-| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,950.63 |
-| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,124.47 |
-| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,030.47 |
-| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,183.17 |
-| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,089.17 |
-| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,132.83 |
-| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,038.83 |
-| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,132.83 |
-| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,038.83 |
-| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,212.67 |
-| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,118.67 |
-| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $1,965.37 |
-| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,871.37 |
-| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $915.03 |
-| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,821.03 |
-| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $915.03 |
-| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,821.03 |
-| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $994.87 |
-| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,900.87 |
+| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,647.09 |
+| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,690.75 |
+| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,596.74 |
+| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,690.75 |
+| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,596.74 |
+| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,770.59 |
+| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,676.59 |
+| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,836.97 |
+| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,742.97 |
+| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,786.62 |
+| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,692.62 |
+| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,786.62 |
+| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,692.62 |
+| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,866.46 |
+| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,772.47 |
+| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,611.49 |
+| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,517.49 |
+| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,561.14 |
+| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,467.14 |
+| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,561.14 |
+| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,467.14 |
+| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,640.98 |
+| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,546.99 |
+| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,671.38 |
+| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,577.38 |
+| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,621.04 |
+| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,527.04 |
+| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,621.04 |
+| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,527.04 |
+| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,700.88 |
+| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,606.88 |
+| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,767.26 |
+| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,673.26 |
+| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,716.92 |
+| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,622.92 |
+| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,716.92 |
+| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,622.92 |
+| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,796.76 |
+| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.76 |
+| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,541.78 |
+| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,447.78 |
+| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,491.44 |
+| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,397.44 |
+| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,491.44 |
+| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,397.44 |
+| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,571.28 |
+| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,477.28 |
 
 ## Only in 200v-automotive (removed in control-automotive)
 
@@ -63,29 +63,29 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 8 | 0022011042 | 0022011042 | — | — | — |
 | 32 | 08-50-0113 | 08-50-0113 | — | — | — |
-| 1 | 1821A55 | 1821A55 | 1821A55 | — | — |
+| 1 | 1821A55 | 1821A55 | 1821A55 | $7.1300 | $7.13 |
 | 3 | 455-2266-ND | 455-2266-ND | 306-XHP-2 | $0.1000 | $0.30 |
 | 25 | 464762-E | 464762-E | 305-464762 | $0.3970 | $9.93 |
 | 5 | 544959-E | 544959-E | — | — | — |
-| 8 | 6926K352 | 6926K352 | 6926K352 | — | — |
-| 5 | 6926K56 | 6926K56 | 6926K56 | — | — |
-| 1 | 7381K23 | 7381K23 | 7381K23 | — | — |
-| 8 | 90128A232 | 90128A232 | 90128A232 | — | — |
-| 5 | 90225A102 | 90225A102 | 90225A102 | — | — |
-| 4 | 91292A108 | 91292A108 | 91292A108 | — | — |
-| 18 | 91292A134 | 91292A134 | 91292A134 | — | — |
-| 1 | 91458A112 | 91458A112 | 91458A112 | — | — |
-| 6 | 91502A180 | 91502A180 | 91502A180 | — | — |
-| 6 | 91502A183 | 91502A183 | 91502A183 | — | — |
-| 4 | 92125A228 | 92125A228 | 92125A228 | — | — |
-| 4 | 94180A351 | 94180A351 | 94180A351 | — | — |
-| 6 | 94669A190 | 94669A190 | 94669A190 | — | — |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
-| 12 | 94669A199 | 94669A199 | 94669A199 | — | — |
+| 8 | 6926K352 | 6926K352 | 6926K352 | $14.8600 | $118.88 |
+| 5 | 6926K56 | 6926K56 | 6926K56 | $7.0000 | $35.00 |
+| 1 | 7381K23 | 7381K23 | 7381K23 | $3.3500 | $3.35 |
+| 8 | 90128A232 | 90128A232 | 90128A232 | $10.5500 | $10.55 |
+| 5 | 90225A102 | 90225A102 | 90225A102 | $12.8000 | $12.80 |
+| 4 | 91292A108 | 91292A108 | 91292A108 | $9.6900 | $38.76 |
+| 18 | 91292A134 | 91292A134 | 91292A134 | $11.7200 | $11.72 |
+| 1 | 91458A112 | 91458A112 | 91458A112 | $18.8000 | $18.80 |
+| 6 | 91502A180 | 91502A180 | 91502A180 | $19.6500 | $19.65 |
+| 6 | 91502A183 | 91502A183 | 91502A183 | $17.2700 | $17.27 |
+| 4 | 92125A228 | 92125A228 | 92125A228 | $16.6900 | $66.76 |
+| 4 | 94180A351 | 94180A351 | 94180A351 | $21.8200 | $87.28 |
+| 6 | 94669A190 | 94669A190 | 94669A190 | $1.3900 | $8.34 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
+| 12 | 94669A199 | 94669A199 | 94669A199 | $3.1000 | $37.20 |
 | 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | — | — |
-| 12 | 96738A257 | 96738A257 | 96738A257 | — | — |
+| 12 | 96738A257 | 96738A257 | 96738A257 | $4.1900 | $50.28 |
 | 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
-| 25 | 98044A224 | 98044A224 | 98044A224 | — | — |
+| 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
 | 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
 | 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | — | — | — |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
@@ -136,30 +136,30 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 8 | 0022011042 | 0022011042 | — | — | — |
 | 32 | 08-50-0113 | 08-50-0113 | — | — | — |
-| 1 | 1821A55 | 1821A55 | 1821A55 | — | — |
+| 1 | 1821A55 | 1821A55 | 1821A55 | $7.1300 | $7.13 |
 | 3 | 455-2266-ND | 455-2266-ND | 306-XHP-2 | $0.1000 | $0.30 |
 | 25 | 464762-E | 464762-E | 305-464762 | $0.3970 | $9.93 |
 | 5 | 544959-E | 544959-E | — | — | — |
-| 8 | 6926K352 | 6926K352 | 6926K352 | — | — |
-| 5 | 6926K56 | 6926K56 | 6926K56 | — | — |
-| 1 | 7381K23 | 7381K23 | 7381K23 | — | — |
+| 8 | 6926K352 | 6926K352 | 6926K352 | $14.8600 | $118.88 |
+| 5 | 6926K56 | 6926K56 | 6926K56 | $7.0000 | $35.00 |
+| 1 | 7381K23 | 7381K23 | 7381K23 | $3.3500 | $3.35 |
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 8 | 90128A232 | 90128A232 | 90128A232 | — | — |
-| 5 | 90225A102 | 90225A102 | 90225A102 | — | — |
-| 4 | 91292A108 | 91292A108 | 91292A108 | — | — |
-| 18 | 91292A134 | 91292A134 | 91292A134 | — | — |
-| 1 | 91458A112 | 91458A112 | 91458A112 | — | — |
-| 6 | 91502A180 | 91502A180 | 91502A180 | — | — |
-| 6 | 91502A183 | 91502A183 | 91502A183 | — | — |
-| 4 | 92125A228 | 92125A228 | 92125A228 | — | — |
-| 4 | 94180A351 | 94180A351 | 94180A351 | — | — |
-| 6 | 94669A190 | 94669A190 | 94669A190 | — | — |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
-| 12 | 94669A199 | 94669A199 | 94669A199 | — | — |
+| 8 | 90128A232 | 90128A232 | 90128A232 | $10.5500 | $10.55 |
+| 5 | 90225A102 | 90225A102 | 90225A102 | $12.8000 | $12.80 |
+| 4 | 91292A108 | 91292A108 | 91292A108 | $9.6900 | $38.76 |
+| 18 | 91292A134 | 91292A134 | 91292A134 | $11.7200 | $11.72 |
+| 1 | 91458A112 | 91458A112 | 91458A112 | $18.8000 | $18.80 |
+| 6 | 91502A180 | 91502A180 | 91502A180 | $19.6500 | $19.65 |
+| 6 | 91502A183 | 91502A183 | 91502A183 | $17.2700 | $17.27 |
+| 4 | 92125A228 | 92125A228 | 92125A228 | $16.6900 | $66.76 |
+| 4 | 94180A351 | 94180A351 | 94180A351 | $21.8200 | $87.28 |
+| 6 | 94669A190 | 94669A190 | 94669A190 | $1.3900 | $8.34 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
+| 12 | 94669A199 | 94669A199 | 94669A199 | $3.1000 | $37.20 |
 | 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | — | — |
-| 12 | 96738A257 | 96738A257 | 96738A257 | — | — |
+| 12 | 96738A257 | 96738A257 | 96738A257 | $4.1900 | $50.28 |
 | 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
-| 25 | 98044A224 | 98044A224 | 98044A224 | — | — |
+| 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
 | 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | — | — | — |
@@ -291,7 +291,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
@@ -300,7 +300,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
@@ -316,7 +316,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
@@ -325,7 +325,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
@@ -340,7 +340,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
@@ -351,7 +351,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -369,7 +369,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
@@ -380,7 +380,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -397,7 +397,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
@@ -408,7 +408,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -426,7 +426,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
@@ -437,7 +437,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -454,7 +454,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
@@ -464,7 +464,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -481,7 +481,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
@@ -491,7 +491,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -883,7 +883,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
@@ -900,7 +900,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -922,7 +922,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
@@ -939,7 +939,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -960,7 +960,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
@@ -979,7 +979,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
@@ -1003,7 +1003,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
@@ -1022,7 +1022,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
@@ -1045,7 +1045,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
@@ -1064,7 +1064,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
@@ -1088,7 +1088,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
@@ -1107,7 +1107,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
@@ -1130,7 +1130,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
@@ -1148,7 +1148,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
@@ -1171,7 +1171,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
@@ -1189,7 +1189,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |

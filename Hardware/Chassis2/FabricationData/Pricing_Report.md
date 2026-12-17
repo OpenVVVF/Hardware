@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T06:33:45.163504Z
+Generated: 2026-12-17T08:28:21.761082Z
 
 Base quantity: 1 unit(s)
 
@@ -23,26 +23,26 @@ Base quantity: 1 unit(s)
 
 | Qty | Order | Internal P/N | Description | Part Number | Unit Price | Line Total | Source |
 |-----|-------|--------------|-------------|-------------|------------|------------|--------|
-| 1 |  | HW-C2-MECH-1821A55-A | 1821A55 | 1821A55 | N/A | N/A | mcmaster_scrape |
-| 8 |  | HW-C2-MECH-6926K352-A | 6926K352 | 6926K352 | N/A | N/A | mcmaster_scrape |
-| 5 |  | HW-C2-MECH-6926K56-A | 6926K56 | 6926K56 | N/A | N/A | mcmaster_scrape |
-| 1 |  | HW-C2-MECH-7381K23-A | 7381K23 | 7381K23 | N/A | N/A | mcmaster_scrape |
-| 8 | 1 pack x 100 (left 92) | HW-C2-MECH-90128A232-A | 90128A232 | 90128A232 | N/A | N/A | mcmaster_scrape |
-| 5 | 1 pack x 50 (left 45) | HW-C2-MECH-90225A102-A | 90225A102 | 90225A102 | N/A | N/A | mcmaster_scrape |
-| 4 |  | HW-C2-MECH-91292A108-A | 91292A108 | 91292A108 | N/A | N/A | mcmaster_scrape |
-| 18 | 1 pack x 50 (left 32) | HW-C2-MECH-91292A134-A | 91292A134 | 91292A134 | N/A | N/A | mcmaster_scrape |
-| 1 |  | HW-C2-MECH-91458A112-A | 91458A112 | 91458A112 | N/A | N/A | mcmaster_scrape |
-| 6 | 1 pack x 25 (left 19) | HW-C2-MECH-91502A180-A | 91502A180 | 91502A180 | N/A | N/A | mcmaster_scrape |
-| 6 | 1 pack x 10 (left 4) | HW-C2-MECH-91502A183-A | 91502A183 | 91502A183 | N/A | N/A | mcmaster_scrape |
-| 4 |  | HW-C2-MECH-92125A228-A | 92125A228 | 92125A228 | N/A | N/A | mcmaster_scrape |
-| 4 |  | HW-C2-MECH-94180A351-A | 94180A351 | 94180A351 | N/A | N/A | mcmaster_scrape |
-| 6 |  | HW-C2-MECH-94669A190-A | 94669A190 | 94669A190 | N/A | N/A | mcmaster_scrape |
-| 6 |  | HW-C2-MECH-94669A196-A | 94669A196 | 94669A196 | N/A | N/A | mcmaster_scrape |
-| 12 |  | HW-C2-MECH-94669A199-A | 94669A199 | 94669A199 | N/A | N/A | mcmaster_scrape |
-| 12 |  | HW-C2-MECH-96738A257-A | 96738A257 | 96738A257 | N/A | N/A | mcmaster_scrape |
-| 25 | 1 pack x 25 (left 0) | HW-C2-MECH-98044A224-A | 98044A224 | 98044A224 | N/A | N/A | mcmaster_scrape |
+| 1 |  | HW-C2-MECH-1821A55-A | 1821A55 | 1821A55 | $7.1300 | $7.13 | mcmaster_order_import |
+| 8 |  | HW-C2-MECH-6926K352-A | 6926K352 | 6926K352 | $14.8600 | $118.88 | mcmaster_order_import |
+| 5 |  | HW-C2-MECH-6926K56-A | 6926K56 | 6926K56 | $7.0000 | $35.00 | mcmaster_order_import |
+| 1 |  | HW-C2-MECH-7381K23-A | 7381K23 | 7381K23 | $3.3500 | $3.35 | mcmaster_order_import |
+| 8 | 1 pack x 100 (left 92) | HW-C2-MECH-90128A232-A | 90128A232 | 90128A232 | $10.5500/pk | $10.55 | mcmaster_order_import |
+| 5 | 1 pack x 50 (left 45) | HW-C2-MECH-90225A102-A | 90225A102 | 90225A102 | $12.8000/pk | $12.80 | mcmaster_order_import |
+| 4 |  | HW-C2-MECH-91292A108-A | 91292A108 | 91292A108 | $9.6900 | $38.76 | mcmaster_order_import |
+| 18 | 1 pack x 50 (left 32) | HW-C2-MECH-91292A134-A | 91292A134 | 91292A134 | $11.7200/pk | $11.72 | mcmaster_order_import |
+| 1 |  | HW-C2-MECH-91458A112-A | 91458A112 | 91458A112 | $18.8000 | $18.80 | mcmaster_order_import |
+| 6 | 1 pack x 25 (left 19) | HW-C2-MECH-91502A180-A | 91502A180 | 91502A180 | $19.6500/pk | $19.65 | mcmaster_order_import |
+| 6 | 1 pack x 10 (left 4) | HW-C2-MECH-91502A183-A | 91502A183 | 91502A183 | $17.2700/pk | $17.27 | mcmaster_order_import |
+| 4 |  | HW-C2-MECH-92125A228-A | 92125A228 | 92125A228 | $16.6900 | $66.76 | mcmaster_order_import |
+| 4 |  | HW-C2-MECH-94180A351-A | 94180A351 | 94180A351 | $21.8200 | $87.28 | mcmaster_order_import |
+| 6 |  | HW-C2-MECH-94669A190-A | 94669A190 | 94669A190 | $1.3900 | $8.34 | mcmaster_order_import |
+| 6 |  | HW-C2-MECH-94669A196-A | 94669A196 | 94669A196 | $2.9600 | $17.76 | mcmaster_order_import |
+| 12 |  | HW-C2-MECH-94669A199-A | 94669A199 | 94669A199 | $3.1000 | $37.20 | mcmaster_order_import |
+| 12 |  | HW-C2-MECH-96738A257-A | 96738A257 | 96738A257 | $4.1900 | $50.28 | mcmaster_order_import |
+| 25 | 1 pack x 25 (left 0) | HW-C2-MECH-98044A224-A | 98044A224 | 98044A224 | $14.8800/pk | $14.88 | mcmaster_order_import |
 
-**McMaster-Carr subtotal:** $0.00
+**McMaster-Carr subtotal:** $576.41
 
 
 ## Mouser
@@ -169,17 +169,17 @@ Base quantity: 1 unit(s)
 
 ---
 
-## Grand Total (1 unit): **$2164.67**
+## Grand Total (1 unit): **$2741.08**
 
 
 ## Quantity Scaling
 
 | Quantity | Estimated Total |
 |----------|----------------|
-| 3 | $6494.02 |
-| 5 | $10823.38 |
-| 10 | $21646.75 |
-| 25 | $54116.88 |
+| 3 | $8108.27 |
+| 5 | $13483.38 |
+| 10 | $26923.75 |
+| 25 | $67269.31 |
 
 
 ## Pack Rounding & Stock
@@ -200,24 +200,6 @@ Base quantity: 1 unit(s)
 - CurrentSenseHarness (assembly)
 - GDVSHarness (assembly)
 - TempSenseHarness (assembly)
-- 1821A55 (mcmaster)
-- 6926K352 (mcmaster)
-- 6926K56 (mcmaster)
-- 7381K23 (mcmaster)
-- 90128A232 (mcmaster)
-- 90225A102 (mcmaster)
-- 91292A108 (mcmaster)
-- 91292A134 (mcmaster)
-- 91458A112 (mcmaster)
-- 91502A180 (mcmaster)
-- 91502A183 (mcmaster)
-- 92125A228 (mcmaster)
-- 94180A351 (mcmaster)
-- 94669A190 (mcmaster)
-- 94669A196 (mcmaster)
-- 94669A199 (mcmaster)
-- 96738A257 (mcmaster)
-- 98044A224 (mcmaster)
 - 0022011042 (mouser)
 - 08-50-0113 (mouser)
 - 544959-E (mouser)
