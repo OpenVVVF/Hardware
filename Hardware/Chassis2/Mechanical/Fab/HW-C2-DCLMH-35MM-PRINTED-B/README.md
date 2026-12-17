@@ -4,7 +4,7 @@
 
 ## What goes here
 
-- `HW-C2-DCLMH-200-PRINTED-B.step` — CAD model exported from FreeCAD (required)
+- `HW-C2-DCLMH-35MM-PRINTED-B.step` — CAD model exported from FreeCAD (required)
 - `info.png` — render or photo, embedded in the price report (optional)
 - `info.txt` — specs and price
 

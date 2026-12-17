@@ -5,23 +5,20 @@
   - Decide before releasing the mechanical BOM / assembly docs.
 
 - [x] Fix and finalize internal part numbers for the DC link module holders.
-  - Current placeholders: `HW-C2-DCLMH-200-PRINTED-B` and `HW-C2-DCLMH-450-PRINTED-A`.
-  - `HW-C2-DCLMH-200-PRINTED-B` is registered (`part_numbers.json`); the 450V
-    placeholder folder now exists under `Mechanical/Fab/` and is wired into the
-    `450v` build variant in `variants.yaml` (variant-only folder — stays out of
-    the 200v BOM; its IPN is assigned on the next `generate` run).
-  - Done with the C2-DCDC-A release: `python3 bom.py generate` ran and the IPNs are registered.
+  - Height-based names: `HW-C2-DCLMH-35MM-PRINTED-B` and `HW-C2-DCLMH-30MM-PRINTED-A`.
+  - Both are registered in `part_numbers.json` and wired into the capacitor
+    package rules in `variants.yaml`.
 
 - [x] Design actual DC link module holder geometry in FreeCAD.
-  - 200V variant uses 35.5 mm tall caps.
-  - 450V variant uses shorter caps (~5 mm shorter than 200V).
+  - The 200V and Rubycon 450V / 150 µF variants use 35.5 mm tall caps.
+  - The Nichicon 450V / 68 µF variant uses shorter caps (~5 mm shorter).
   - Done for C2-DCDC-A: STEP/STL/holes.json/renders exported from the model into
-    `Mechanical/Fab/HW-C2-DCLMH-450-PRINTED-A/` and
-    `Mechanical/Fab/HW-C2-DCLMH-450-SPCR-PRINTED-A/`; `info.txt` filled in
-    (Thickness_mm=31.50 for the 450V holder).
+    `Mechanical/Fab/HW-C2-DCLMH-30MM-PRINTED-A/` and
+    `Mechanical/Fab/HW-C2-DCLMH-30MM-SPCR-PRINTED-A/`; `info.txt` filled in
+    (Thickness_mm=31.50 for the 30 mm holder).
   - Standoff (94669A196 -> 94669A193) and cap-spacer swap rules are live in the
-    `450v` build variant in `variants.yaml` (also carried into the `dcdc` variant).
-  - Thermal calcs will vary with aluminum heat-spreader plate thickness per voltage class.
+    `450v-30mm` capacitor rules in `variants.yaml` (also carried into its `dcdc` variants).
+  - Thermal calcs will vary with aluminum heat-spreader plate thickness per capacitor package.
 
 - [ ] DC/DC converter module (C2-DCDC-A) follow-ups.
   - Released as the `dcdc` build variant (`variants.yaml`); orderable outputs in

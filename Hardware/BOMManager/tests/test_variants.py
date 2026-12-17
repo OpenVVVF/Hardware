@@ -66,6 +66,70 @@ def test_add_rule_flows_through_aggregation(ctx):
     assert added.sources == ["Chassis1/MainBoard"]
 
 
+def test_option_metadata_flows_to_manifest(ctx):
+    chassis = make_chassis(ctx.hardware_root)
+    path = chassis / "variants.yaml"
+    text = path.read_text()
+    text = text.replace(
+        "default: base\n",
+        "default: base\noptions:\n  io:\n    label: IO board\n"
+        "    choices: {automotive: Automotive, industrial: Industrial}\n",
+    ).replace(
+        "description: Base build\n",
+        "description: Base build\n    options: {io: automotive}\n",
+    ).replace(
+        "description: Alt build\n",
+        "description: Alt build\n    options: {io: industrial}\n",
+    )
+    path.write_text(text)
+    variant_set = load_chassis_variants(chassis)
+    assert variant_set.options["io"]["label"] == "IO board"
+    assert variant_set.get("alt").options == {"io": "industrial"}
+    _register_descriptors(ctx)
+    assert _run_generate(ctx) == 0
+    manifest = json.loads((chassis / "FabricationData" / "variants.json").read_text())
+    assert manifest["options"]["io"]["choices"]["industrial"] == "Industrial"
+    by_name = {variant["name"]: variant for variant in manifest["variants"]}
+    assert by_name["base"]["options"] == {"io": "automotive"}
+    assert by_name["alt"]["options"] == {"io": "industrial"}
+
+
+def test_matrix_expands_enabled_option_combinations(ctx):
+    chassis = make_chassis(ctx.hardware_root)
+    path = chassis / "variants.yaml"
+    path.write_text(path.read_text().replace(
+        "default: base\n",
+        "default: base\n"
+        "options:\n"
+        "  io:\n"
+        "    choices: {auto: Automotive, ind: Industrial}\n"
+        "  power:\n"
+        "    choices: {p1: Power 1, p2: Power 2}\n"
+        "matrix:\n"
+        "  options: [io, power]\n"
+        "  base_options: {scope: inverter}\n"
+        "  default_options: {power: p1}\n"
+        "  name_fields: [io]\n"
+        "  option_rules:\n"
+        "    io: {auto: [], ind: []}\n"
+        "    power:\n"
+        "      p1: []\n"
+        "      p2:\n"
+        "        - setqty: {designation: 100nF 100V, quantity: 2}\n"
+        "  add_ons:\n"
+        "    DCDC:\n"
+        "      rules:\n"
+        "        - add: {designation: 220nF 100V, quantity: 1}\n",
+    ))
+    variants = load_chassis_variants(chassis).variants
+    assert set(variants) >= {"auto", "ind", "auto-p2", "ind-p2"}
+    assert variants["auto-p2"].options == {
+        "scope": "inverter", "io": "auto", "power": "p2"}
+    assert variants["auto-p2"].rules[0]["setqty"]["quantity"] == 2
+    assert variants["auto-p2-dcdc"].options == variants["auto-p2"].options
+    assert variants["auto-p2-dcdc"].rules[-1]["add"]["designation"] == "220nF 100V"
+
+
 def test_unknown_variant_raises(ctx):
     make_chassis(ctx.hardware_root)
     with pytest.raises(ValueError, match="unknown variant"):
@@ -108,6 +172,16 @@ def test_setqty_rule(ctx):
         apply_variant(base, Variant("broken", rules=[{"setqty": {"designation": "NOPE", "quantity": 1}}]))
     with pytest.raises(ValueError, match="needs 'quantity'"):
         apply_variant(base, Variant("broken", rules=[{"setqty": {"designation": "100nF 100V"}}]))
+
+
+def test_optional_sources_stay_out_of_base(ctx):
+    chassis = make_chassis(ctx.hardware_root)
+    _add_plate_b(chassis)
+    path = chassis / "variants.yaml"
+    path.write_text(path.read_text().replace(
+        "default: base\n", "default: base\noptional_sources: [HW-C1-PLATE-B]\n"))
+    _, items_by_chassis, _, _ = collect_items(ctx)
+    assert all(i.source != "HW-C1-PLATE-B" for i in items_by_chassis["Chassis1"])
 
 
 def test_add_fab_rule(ctx):
@@ -165,6 +239,7 @@ def test_generate_writes_builds_and_comparison(ctx):
 
     # Default variant at root; the alt build under Builds/alt/ with the same file set.
     root_bom = (fab_dir / "BOMs" / "Consolidated_BOM.csv").read_text()
+    assert root_bom.splitlines()[0].endswith(",Unit Price,Line Total")
     assert "100nF 100V" in root_bom and "220nF 100V" not in root_bom
     alt_dir = fab_dir / "Builds" / "alt"
     alt_bom = (alt_dir / "BOMs" / "Consolidated_BOM.csv").read_text()
@@ -194,6 +269,16 @@ def test_generate_writes_builds_and_comparison(ctx):
     builds_gitignore = (alt_dir / ".gitignore").read_text()
     assert "!Pricing_Report.md" in builds_gitignore
     assert "!Variant_Comparison.md" not in builds_gitignore
+
+
+def test_spares_generated_for_nondefault_build(ctx):
+    make_chassis(ctx.hardware_root)
+    _register_descriptors(ctx)
+    assert _run_generate(ctx, "--variants") == 0
+    alt_variants = (ctx.hardware_root / "Chassis1" / "FabricationData" /
+                    "Builds" / "alt" / "BOMs" / "Variants")
+    assert (alt_variants / "standard" / "Consolidated_BOM.csv").is_file()
+    assert (alt_variants / "generous" / "Consolidated_BOM.csv").is_file()
 
 
 def test_single_variant_flag_routing(ctx):

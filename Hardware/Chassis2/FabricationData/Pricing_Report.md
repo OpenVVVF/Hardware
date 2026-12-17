@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T00:00:50.919245Z
+Generated: 2026-12-17T06:33:45.163504Z
 
 Base quantity: 1 unit(s)
 
@@ -245,9 +245,9 @@ Base quantity: 1 unit(s)
 - **Thickness:** N/A mm
 - **Finish:** as printed
 - **Unit Price:** N/A
-- **STEP:** `../Mechanical/Fab/HW-C2-DCLMH-200-SPCR-PRINTED-A/HW-C2-DCLMH-200-SPCR-PRINTED-A.step`
+- **STEP:** `../Mechanical/Fab/HW-C2-DCLMH-35MM-SPCR-PRINTED-A/HW-C2-DCLMH-35MM-SPCR-PRINTED-A.step`
 
-![DC Link Module Holder Spacer - Printed](../Mechanical/Fab/HW-C2-DCLMH-200-SPCR-PRINTED-A/info.png)
+![DC Link Module Holder Spacer - Printed](../Mechanical/Fab/HW-C2-DCLMH-35MM-SPCR-PRINTED-A/info.png)
 
 
 ### HW-C2-DCLSPCR-PRINTED-B
@@ -305,9 +305,9 @@ Base quantity: 1 unit(s)
 - **Thickness:** 35.50 mm
 - **Finish:** as printed
 - **Unit Price:** N/A
-- **STEP:** `../Mechanical/Fab/HW-C2-DCLMH-200-PRINTED-B/HW-C2-DCLMH-200-PRINTED-B.step`
+- **STEP:** `../Mechanical/Fab/HW-C2-DCLMH-35MM-PRINTED-B/HW-C2-DCLMH-35MM-PRINTED-B.step`
 
-![DC Link Module Holder - 200V Class](../Mechanical/Fab/HW-C2-DCLMH-200-PRINTED-B/info.png)
+![DC Link Module Holder - 200V Class](../Mechanical/Fab/HW-C2-DCLMH-35MM-PRINTED-B/info.png)
 
 
 ### Thermal Pad Cutting Stencil
@@ -363,10 +363,10 @@ Base quantity: 1 unit(s)
 | HW-C2-BSP-A | A | 1 | yes | yes | $207.54 | 6061 T6 Aluminum / 9.52 mm / Sheet Cutting / Deburring, Tapping |
 | HW-C2-CHSP-B | A | 1 | yes | yes | $42.64 | 6061 T6 Aluminum / 6.35 mm / Sheet Cutting / Deburring |
 | HW-C2-DCLBB-A | A | 2 | yes | yes | $52.64 | Copper / 4.75 mm / Sheet Cutting / Bending |
-| HW-C2-DCLMH-200-PRINTED-B | A | 1 | yes | yes | **missing** | 35.50 mm / 3D Printing / as printed |
-| HW-C2-DCLMH-200-SPCR-PRINTED-A | A | 6 | yes | yes | **missing** | Nylon (PA12 or PA6/66) / 3D Printing / as printed |
-| HW-C2-DCLMH-450-PRINTED-A | A | 1 | yes | yes | **missing** | Nylon (PA12 or PA6/66) / 31.50 mm / 3D Printing / as printed |
-| HW-C2-DCLMH-450-SPCR-PRINTED-A | A | 6 | yes | yes | **missing** | Nylon (PA12 or PA6/66) / 3D Printing / as printed |
+| HW-C2-DCLMH-30MM-PRINTED-A | A | 1 | yes | yes | **missing** | Nylon (PA12 or PA6/66) / 31.50 mm / 3D Printing / as printed |
+| HW-C2-DCLMH-30MM-SPCR-PRINTED-A | A | 6 | yes | yes | **missing** | Nylon (PA12 or PA6/66) / 3D Printing / as printed |
+| HW-C2-DCLMH-35MM-PRINTED-B | A | 1 | yes | yes | **missing** | 35.50 mm / 3D Printing / as printed |
+| HW-C2-DCLMH-35MM-SPCR-PRINTED-A | A | 6 | yes | yes | **missing** | Nylon (PA12 or PA6/66) / 3D Printing / as printed |
 | HW-C2-DCLSPCR-PRINTED-B | A | 3 | yes | yes | **missing** | Nylon (PA12 or PA6/66, solid) / 3D Printing / as printed |
 | HW-C2-FR-BSP-A | A | 2 | yes | yes | **missing** | 5052 H32 Aluminum / 3.0 mm / Sheet Cutting / Deburring, Bending |
 | HW-C2-FR-CLPHLD-A | A | 1 | yes | yes | **missing** | 5052 H32 Aluminum / 3.0 mm / Sheet Cutting / Deburring, Bending |
@@ -390,10 +390,10 @@ Base quantity: 1 unit(s)
 - board GateDriver: no fab price (fab pcb-price GateDriver <usd>)
 - board IOBoard-Automotive: no fab price (fab pcb-price IOBoard-Automotive <usd>)
 - board IOBoard-Industrial: no fab price (fab pcb-price IOBoard-Industrial <usd>)
-- fab part HW-C2-DCLMH-200-PRINTED-B: no price
-- fab part HW-C2-DCLMH-200-SPCR-PRINTED-A: no price
-- fab part HW-C2-DCLMH-450-PRINTED-A: no price
-- fab part HW-C2-DCLMH-450-SPCR-PRINTED-A: no price
+- fab part HW-C2-DCLMH-30MM-PRINTED-A: no price
+- fab part HW-C2-DCLMH-30MM-SPCR-PRINTED-A: no price
+- fab part HW-C2-DCLMH-35MM-PRINTED-B: no price
+- fab part HW-C2-DCLMH-35MM-SPCR-PRINTED-A: no price
 - fab part HW-C2-DCLSPCR-PRINTED-B: no price
 - fab part HW-C2-FR-BSP-A: no price
 - fab part HW-C2-FR-CLPHLD-A: no price

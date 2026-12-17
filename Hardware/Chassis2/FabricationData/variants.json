@@ -5,8 +5,14 @@
   "variants": [
     {
       "name": "200v-automotive",
-      "description": "Full 200 V C2 inverter with automotive IO board (HW-C2-PCB-IOA-A)",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V \u00b7 35 mm capacitors / 600 A \u00b7 CM600DY-24T + LA37S600S05KM",
       "is_default": true,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "600a"
+      },
       "output_dir": "FabricationData",
       "bom_lines": 120,
       "total_usd": 2164.68,
@@ -14,32 +20,13 @@
       "removed_designations": []
     },
     {
-      "name": "200v-industrial",
-      "description": "Full 200 V C2 inverter with industrial IO board (HW-C2-PCB-IOI-A)",
-      "is_default": false,
-      "output_dir": "FabricationData/Builds/200v-industrial",
-      "bom_lines": 123,
-      "total_usd": 2094.97,
-      "added_designations": [
-        "IOBOARD-INDUSTRIAL",
-        "REC30K-4812DZ",
-        "RLP20-12H05MF2F",
-        "TBP01P1W-508-02BE",
-        "TBP01R2W-508-02BE",
-        "TBP02P1W-381-08BE",
-        "TBP02R2W-381-08BE"
-      ],
-      "removed_designations": [
-        "776231-1",
-        "AWHSH105D00G",
-        "EC7BW-110S12",
-        "IOBOARD-AUTOMOTIVE"
-      ]
-    },
-    {
       "name": "control-automotive",
       "description": "Control module only: ControlBoard + GateDriver + automotive IO board",
       "is_default": false,
+      "options": {
+        "scope": "control",
+        "io": "automotive"
+      },
       "output_dir": "FabricationData/Builds/control-automotive",
       "bom_lines": 70,
       "total_usd": 420.5,
@@ -101,6 +88,10 @@
       "name": "control-industrial",
       "description": "Control module only: ControlBoard + GateDriver + industrial IO board",
       "is_default": false,
+      "options": {
+        "scope": "control",
+        "io": "industrial"
+      },
       "output_dir": "FabricationData/Builds/control-industrial",
       "bom_lines": 73,
       "total_usd": 350.79,
@@ -171,9 +162,164 @@
       ]
     },
     {
-      "name": "450v",
-      "description": "450 V class \u2014 capacitor swap to 60x UCS2W680MHD 68uF/450V (18x31.5 mm, ~5 mm shorter)",
+      "name": "200v-automotive-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
       "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-dcdc",
+      "bom_lines": 121,
+      "total_usd": 3070.68,
+      "added_designations": [
+        "195C100"
+      ],
+      "removed_designations": []
+    },
+    {
+      "name": "200v-automotive-450cm",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V \u00b7 35 mm capacitors / 450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-450cm",
+      "bom_lines": 120,
+      "total_usd": 1114.34,
+      "added_designations": [
+        "CM450DY-24T",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-automotive-450cm-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-450cm-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2020.34,
+      "added_designations": [
+        "195C100",
+        "CM450DY-24T",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-automotive-450ff",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V \u00b7 35 mm capacitors / 450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-450ff",
+      "bom_lines": 120,
+      "total_usd": 1114.34,
+      "added_designations": [
+        "FF450R12KE7",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-automotive-450ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-450ff-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2020.34,
+      "added_designations": [
+        "195C100",
+        "FF450R12KE7",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-automotive-800ff",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V \u00b7 35 mm capacitors / 800 A \u00b7 FF800R12KE7 + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-800ff",
+      "bom_lines": 120,
+      "total_usd": 1194.17,
+      "added_designations": [
+        "FF800R12KE7"
+      ],
+      "removed_designations": [
+        "CM600DY-24T"
+      ]
+    },
+    {
+      "name": "200v-automotive-800ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "200v-35mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-automotive-800ff-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2100.18,
+      "added_designations": [
+        "195C100",
+        "FF800R12KE7"
+      ],
+      "removed_designations": [
+        "CM600DY-24T"
+      ]
+    },
+    {
+      "name": "450v",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 600 A \u00b7 CM600DY-24T + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "600a"
+      },
       "output_dir": "FabricationData/Builds/450v",
       "bom_lines": 120,
       "total_usd": 2252.88,
@@ -191,34 +337,23 @@
       ]
     },
     {
-      "name": "dcdc",
-      "description": "C2-DCDC-A \u2014 15 kW DC/DC converter build (450 V class): base C2 power stage + Hammond 195C100 choke pair, Boyd 416201U00000G coldplates, TDK MKK DC-link film cap, and frame/cabinet hardware (Mechanical/DC-DC-Module.FCStd)",
+      "name": "450v-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
       "is_default": false,
-      "output_dir": "FabricationData/Builds/dcdc",
-      "bom_lines": 138,
-      "total_usd": 3528.88,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-dcdc",
+      "bom_lines": 121,
+      "total_usd": 3158.88,
       "added_designations": [
-        "1568A52",
         "195C100",
-        "416201U00000G",
-        "5891T56",
-        "90166A718",
-        "90720A550",
-        "91292A117",
-        "91292A137",
-        "91292A144",
-        "91477A141",
-        "91477A161",
-        "91828A251",
-        "93475A250",
         "94669A193",
-        "B25645A1328K003",
         "DC LINK MODULE HOLDER - 450V CLASS",
         "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
-        "HW-C2-FR-BSP-A",
-        "HW-C2-FR-CLPHLD-A",
-        "HW-C3-FR-CSP-A",
-        "HW-C3-FR-FRNLID-A",
         "UCS2W680MHD"
       ],
       "removed_designations": [
@@ -227,6 +362,1275 @@
         "DC LINK MODULE HOLDER SPACER - PRINTED",
         "UCS2D331MHD"
       ]
+    },
+    {
+      "name": "450v-automotive-450cm",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-automotive-450cm",
+      "bom_lines": 120,
+      "total_usd": 1202.54,
+      "added_designations": [
+        "94669A193",
+        "CM450DY-24T",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "LA37S500S05KM",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "94669A196",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-automotive-450cm-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-automotive-450cm-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2108.53,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "CM450DY-24T",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "LA37S500S05KM",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "94669A196",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-automotive-450ff",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-automotive-450ff",
+      "bom_lines": 120,
+      "total_usd": 1202.54,
+      "added_designations": [
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF450R12KE7",
+        "LA37S500S05KM",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "94669A196",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-automotive-450ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-automotive-450ff-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2108.53,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF450R12KE7",
+        "LA37S500S05KM",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "94669A196",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-automotive-800ff",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 800 A \u00b7 FF800R12KE7 + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-automotive-800ff",
+      "bom_lines": 120,
+      "total_usd": 1282.38,
+      "added_designations": [
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF800R12KE7",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "94669A196",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-automotive-800ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-30mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-automotive-800ff-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2188.38,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF800R12KE7",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "94669A196",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 600 A \u00b7 CM600DY-24T + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf",
+      "bom_lines": 120,
+      "total_usd": 2035.08,
+      "added_designations": [
+        "450LXW150MEFR18X35"
+      ],
+      "removed_designations": [
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-dcdc",
+      "bom_lines": 121,
+      "total_usd": 2941.07,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35"
+      ],
+      "removed_designations": [
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-automotive-450cm",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-automotive-450cm",
+      "bom_lines": 120,
+      "total_usd": 984.74,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "CM450DY-24T",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-automotive-450cm-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-automotive-450cm-dcdc",
+      "bom_lines": 121,
+      "total_usd": 1890.73,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "CM450DY-24T",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-automotive-450ff",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-automotive-450ff",
+      "bom_lines": 120,
+      "total_usd": 984.74,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "FF450R12KE7",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-automotive-450ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-automotive-450ff-dcdc",
+      "bom_lines": 121,
+      "total_usd": 1890.73,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "FF450R12KE7",
+        "LA37S500S05KM"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-automotive-800ff",
+      "description": "Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 800 A \u00b7 FF800R12KE7 + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-automotive-800ff",
+      "bom_lines": 120,
+      "total_usd": 1064.58,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "FF800R12KE7"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-automotive-800ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "automotive",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-automotive-800ff-dcdc",
+      "bom_lines": 121,
+      "total_usd": 1970.58,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "FF800R12KE7"
+      ],
+      "removed_designations": [
+        "CM600DY-24T",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "200v-industrial",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V \u00b7 35 mm capacitors / 600 A \u00b7 CM600DY-24T + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial",
+      "bom_lines": 123,
+      "total_usd": 2094.97,
+      "added_designations": [
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE"
+      ]
+    },
+    {
+      "name": "200v-industrial-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-dcdc",
+      "bom_lines": 124,
+      "total_usd": 3000.97,
+      "added_designations": [
+        "195C100",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE"
+      ]
+    },
+    {
+      "name": "200v-industrial-450cm",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V \u00b7 35 mm capacitors / 450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-450cm",
+      "bom_lines": 123,
+      "total_usd": 1044.63,
+      "added_designations": [
+        "CM450DY-24T",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-industrial-450cm-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-450cm-dcdc",
+      "bom_lines": 124,
+      "total_usd": 1950.63,
+      "added_designations": [
+        "195C100",
+        "CM450DY-24T",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-industrial-450ff",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V \u00b7 35 mm capacitors / 450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-450ff",
+      "bom_lines": 123,
+      "total_usd": 1044.63,
+      "added_designations": [
+        "FF450R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-industrial-450ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-450ff-dcdc",
+      "bom_lines": 124,
+      "total_usd": 1950.63,
+      "added_designations": [
+        "195C100",
+        "FF450R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM"
+      ]
+    },
+    {
+      "name": "200v-industrial-800ff",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V \u00b7 35 mm capacitors / 800 A \u00b7 FF800R12KE7 + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-800ff",
+      "bom_lines": 123,
+      "total_usd": 1124.47,
+      "added_designations": [
+        "FF800R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE"
+      ]
+    },
+    {
+      "name": "200v-industrial-800ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "200v-35mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/200v-industrial-800ff-dcdc",
+      "bom_lines": 124,
+      "total_usd": 2030.47,
+      "added_designations": [
+        "195C100",
+        "FF800R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE"
+      ]
+    },
+    {
+      "name": "450v-industrial",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 600 A \u00b7 CM600DY-24T + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial",
+      "bom_lines": 123,
+      "total_usd": 2183.17,
+      "added_designations": [
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-dcdc",
+      "bom_lines": 124,
+      "total_usd": 3089.17,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-450cm",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-450cm",
+      "bom_lines": 123,
+      "total_usd": 1132.83,
+      "added_designations": [
+        "94669A193",
+        "CM450DY-24T",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-450cm-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-450cm-dcdc",
+      "bom_lines": 124,
+      "total_usd": 2038.83,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "CM450DY-24T",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-450ff",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-450ff",
+      "bom_lines": 123,
+      "total_usd": 1132.83,
+      "added_designations": [
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF450R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-450ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-450ff-dcdc",
+      "bom_lines": 124,
+      "total_usd": 2038.83,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF450R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-800ff",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon / 800 A \u00b7 FF800R12KE7 + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-800ff",
+      "bom_lines": 123,
+      "total_usd": 1212.67,
+      "added_designations": [
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF800R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-industrial-800ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-30mm",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-industrial-800ff-dcdc",
+      "bom_lines": 124,
+      "total_usd": 2118.67,
+      "added_designations": [
+        "195C100",
+        "94669A193",
+        "DC LINK MODULE HOLDER - 450V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED (450V CLASS)",
+        "FF800R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE",
+        "UCS2W680MHD"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "94669A196",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "DC LINK MODULE HOLDER - 200V CLASS",
+        "DC LINK MODULE HOLDER SPACER - PRINTED",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 600 A \u00b7 CM600DY-24T + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial",
+      "bom_lines": 123,
+      "total_usd": 1965.37,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "600a"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-dcdc",
+      "bom_lines": 124,
+      "total_usd": 2871.37,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-450cm",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-450cm",
+      "bom_lines": 123,
+      "total_usd": 915.03,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "CM450DY-24T",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-450cm-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450cm"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-450cm-dcdc",
+      "bom_lines": 124,
+      "total_usd": 1821.03,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "CM450DY-24T",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-450ff",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-450ff",
+      "bom_lines": 123,
+      "total_usd": 915.03,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "FF450R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-450ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "450ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-450ff-dcdc",
+      "bom_lines": 124,
+      "total_usd": 1821.03,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "FF450R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "LA37S500S05KM",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "LA37S600S05KM",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-800ff",
+      "description": "Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon / 800 A \u00b7 FF800R12KE7 + LA37S600S05KM",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-800ff",
+      "bom_lines": 123,
+      "total_usd": 994.87,
+      "added_designations": [
+        "450LXW150MEFR18X35",
+        "FF800R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
+    },
+    {
+      "name": "450v-150uf-industrial-800ff-dcdc",
+      "description": "Optional DC/DC module; adds only the choke pair",
+      "is_default": false,
+      "options": {
+        "scope": "inverter",
+        "io": "industrial",
+        "capacitor": "450v-35mm-150uf",
+        "igbt": "800ff"
+      },
+      "output_dir": "FabricationData/Builds/450v-150uf-industrial-800ff-dcdc",
+      "bom_lines": 124,
+      "total_usd": 1900.87,
+      "added_designations": [
+        "195C100",
+        "450LXW150MEFR18X35",
+        "FF800R12KE7",
+        "IOBOARD-INDUSTRIAL",
+        "REC30K-4812DZ",
+        "RLP20-12H05MF2F",
+        "TBP01P1W-508-02BE",
+        "TBP01R2W-508-02BE",
+        "TBP02P1W-381-08BE",
+        "TBP02R2W-381-08BE"
+      ],
+      "removed_designations": [
+        "776231-1",
+        "AWHSH105D00G",
+        "CM600DY-24T",
+        "EC7BW-110S12",
+        "IOBOARD-AUTOMOTIVE",
+        "UCS2D331MHD"
+      ]
     }
-  ]
+  ],
+  "options": {
+    "scope": {
+      "label": "Assembly",
+      "choices": {
+        "inverter": "Full C2 inverter",
+        "control": "Control module only"
+      },
+      "codes": {
+        "inverter": "INV",
+        "control": "CTL"
+      }
+    },
+    "io": {
+      "label": "IO board",
+      "choices": {
+        "automotive": "Automotive (HW-C2-PCB-IOA-A)",
+        "industrial": "Industrial (HW-C2-PCB-IOI-A)"
+      },
+      "codes": {
+        "automotive": "IOA",
+        "industrial": "IOI"
+      }
+    },
+    "capacitor": {
+      "label": "DC-link capacitors",
+      "choices": {
+        "200v-35mm": "200 V \u00b7 35 mm capacitors",
+        "450v-30mm": "450 V \u00b7 30 mm \u00b7 68 \u00b5F Nichicon",
+        "450v-35mm-150uf": "450 V \u00b7 35 mm \u00b7 150 \u00b5F Rubycon"
+      },
+      "codes": {
+        "200v-35mm": "200V.330U.35MM",
+        "450v-30mm": "450V.68U.30MM",
+        "450v-35mm-150uf": "450V.150U.35MM"
+      }
+    },
+    "igbt": {
+      "label": "IGBT + Tamura current sensors",
+      "choices": {
+        "600a": "600 A \u00b7 CM600DY-24T + LA37S600S05KM",
+        "450cm": "450 A \u00b7 CM450DY-24T + LA37S500S05KM",
+        "450ff": "450 A \u00b7 FF450R12KE7 + LA37S500S05KM",
+        "800ff": "800 A \u00b7 FF800R12KE7 + LA37S600S05KM"
+      },
+      "codes": {
+        "600a": "P600",
+        "450cm": "P450CM",
+        "450ff": "P450FF",
+        "800ff": "P800FF"
+      },
+      "unavailable_choices": {
+        "150a": "150 A \u00b7 IGBT/sensor mapping not defined",
+        "300a": "300 A \u00b7 IGBT/sensor mapping not defined",
+        "450a": "450 A \u00b7 IGBT/sensor mapping not defined",
+        "800a": "800 A \u00b7 IGBT/sensor mapping not defined"
+      }
+    }
+  }
 }

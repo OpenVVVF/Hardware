@@ -369,7 +369,8 @@ def write_variant_outputs(chassis: str, priced, base_output: Path, qty: int = 1)
         print(f"  {tier_name:<10} ${total:,.2f} (+${total - base_total:,.2f})  -> {out_dir.relative_to(base_output)}")
 
 
-def write_variant_comparison(chassis: str, results: list, output_dir: Path, qty: int = 1) -> None:
+def write_variant_comparison(chassis: str, results: list, output_dir: Path, qty: int = 1,
+                             option_schema=None) -> None:
     """Write Variant_Comparison.md and variants.json at the FabricationData root.
 
     `results` holds one entry per generated build variant: name, description,
@@ -432,6 +433,7 @@ def write_variant_comparison(chassis: str, results: list, output_dir: Path, qty:
             "name": r["name"],
             "description": r["description"],
             "is_default": r["is_default"],
+            "options": r["options"],
             "output_dir": r["output_dir"],
             "bom_lines": len(r["lines"]),
             "total_usd": round(total_of(r), 2),
@@ -449,6 +451,8 @@ def write_variant_comparison(chassis: str, results: list, output_dir: Path, qty:
         "qty": qty,
         "variants": manifest_variants,
     }
+    if option_schema:
+        manifest["options"] = option_schema
     with open(output_dir / "variants.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2)
         f.write("\n")
@@ -500,13 +504,15 @@ def write_chassis_outputs(
         print(f"  Wrote McMaster_Order_Paste.txt")
 
     consolidated_path = boms_dir / "Consolidated_BOM.csv"
+    prices_by_line = {id(e["line"]): e["price"].unit_price for e in priced}
     with open(consolidated_path, "w", encoding="utf-8", newline="") as f:
         writer = csv.writer(f)
-        writer.writerow(["Quantity", "Order Qty", "Pack Size", "Leftover", "Internal P/N", "Description", "Customer Part No.", "Manufacturer Part No.", "Vendor", "Vendor P/N"])
+        writer.writerow(["Quantity", "Order Qty", "Pack Size", "Leftover", "Internal P/N", "Description", "Customer Part No.", "Manufacturer Part No.", "Vendor", "Vendor P/N", "Unit Price", "Line Total"])
         for line in lines:
             vendor = line.primary_vendor() or "unknown"
             need = line.quantity * args.qty
             packed = line.pack_size and line.pack_size > 1
+            price = prices_by_line.get(id(line))
             writer.writerow([
                 need,
                 line.packs_needed(need),
@@ -518,6 +524,8 @@ def write_chassis_outputs(
                 line.designation,
                 vendor,
                 line.vendor_part_number(vendor),
+                f"{price:.4f}" if price is not None else "",
+                f"{line_total(line, price, args.qty):.2f}" if price is not None else "",
             ])
     print(f"  Wrote BOMs/Consolidated_BOM.csv")
 
@@ -669,8 +677,7 @@ def run(argv, ctx: Context) -> int:
                 track_comparison=variant_set is not None and is_default,
             )
 
-            # Spares tiers stay at the root output (default build) only.
-            if args.variants and is_default:
+            if args.variants:
                 write_variant_outputs(chassis, priced, out_dir, qty=args.qty)
 
             results.append({
@@ -681,10 +688,12 @@ def run(argv, ctx: Context) -> int:
                 "lines": lines,
                 "priced": priced,
                 "changes": changes,
+                "options": variant.options if variant else {},
             })
 
         if variant_set is not None and len(results) > 1 and any(r["is_default"] for r in results):
-            write_variant_comparison(chassis, results, chassis_output, qty=args.qty)
+            write_variant_comparison(chassis, results, chassis_output, qty=args.qty,
+                                     option_schema=variant_set.options)
 
     pn_registry.save()
     cache.save()

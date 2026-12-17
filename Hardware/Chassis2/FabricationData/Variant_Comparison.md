@@ -6,41 +6,56 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v-automotive (default) | Full 200 V C2 inverter with automotive IO board (HW-C2-PCB-IOA-A) | 120 | $2,164.68 |
-| 200v-industrial | Full 200 V C2 inverter with industrial IO board (HW-C2-PCB-IOI-A) | 123 | $2,094.97 |
+| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,164.68 |
 | control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $420.50 |
 | control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 73 | $350.79 |
-| 450v | 450 V class — capacitor swap to 60x UCS2W680MHD 68uF/450V (18x31.5 mm, ~5 mm shorter) | 120 | $2,252.88 |
-| dcdc | C2-DCDC-A — 15 kW DC/DC converter build (450 V class): base C2 power stage + Hammond 195C100 choke pair, Boyd 416201U00000G coldplates, TDK MKK DC-link film cap, and frame/cabinet hardware (Mechanical/DC-DC-Module.FCStd) | 138 | $3,528.88 |
-
-## Only in 200v-industrial
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
-| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
-| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
-| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
-| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
-
-## Only in 200v-automotive (removed in 200v-industrial)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
-
-## Quantity differences (200v-automotive -> 200v-industrial)
-
-| Designation | 200v-automotive qty | 200v-industrial qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
+| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,070.68 |
+| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,114.34 |
+| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,020.34 |
+| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,114.34 |
+| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,020.34 |
+| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,194.17 |
+| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,100.18 |
+| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,252.88 |
+| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,158.88 |
+| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,202.54 |
+| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,108.53 |
+| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,202.54 |
+| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,108.53 |
+| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,282.38 |
+| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,188.38 |
+| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,035.08 |
+| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,941.07 |
+| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $984.74 |
+| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $1,890.73 |
+| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $984.74 |
+| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $1,890.73 |
+| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,064.58 |
+| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $1,970.58 |
+| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,094.97 |
+| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,000.97 |
+| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,044.63 |
+| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,950.63 |
+| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,044.63 |
+| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,950.63 |
+| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,124.47 |
+| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,030.47 |
+| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,183.17 |
+| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,089.17 |
+| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,132.83 |
+| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,038.83 |
+| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,132.83 |
+| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,038.83 |
+| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,212.67 |
+| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,118.67 |
+| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $1,965.37 |
+| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,871.37 |
+| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $915.03 |
+| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,821.03 |
+| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $915.03 |
+| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,821.03 |
+| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $994.87 |
+| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $1,900.87 |
 
 ## Only in 200v-automotive (removed in control-automotive)
 
@@ -183,6 +198,95 @@ Totals at qty 1:
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
+## Only in 200v-automotive-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+
+## Only in 200v-automotive-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 200v-automotive-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Only in 200v-automotive-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 200v-automotive-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Only in 200v-automotive-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 200v-automotive-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Only in 200v-automotive-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 200v-automotive-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Only in 200v-automotive-800ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+
+## Only in 200v-automotive (removed in 200v-automotive-800ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+
+## Only in 200v-automotive-800ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+
+## Only in 200v-automotive (removed in 200v-automotive-800ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+
 ## Only in 450v
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
@@ -207,34 +311,17 @@ Totals at qty 1:
 |---|---:|---:|
 | 98044A224 | 25 | 50 |
 
-## Only in dcdc
+## Only in 450v-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 4 | 1568A52 | Threaded-hole round pull handle (C2-DCDC-A) | 1568A52 | — | — |
 | 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 2 | 416201U00000G | Boyd/Aavid 416201U00000G liquid cold plate, 305 mm 6-pass Hi-Contact (C2-DCDC-A) | 532-416201U00000G | $185.0000 | $370.00 |
-| 2 | 5891T56 | Accident prevention illustrated label (C2-DCDC-A) | 5891T56 | — | — |
-| 12 | 90166A718 | 18-8 stainless flanged hex head screw (lid retention) (C2-DCDC-A) | 90166A718 | — | — |
-| 20 | 90720A550 | Heavy duty twist-resistant hex-shaped rivet nut (C2-DCDC-A) | 90720A550 | — | — |
-| 8 | 91292A117 | M4-0.7 x 12 mm 18-8 stainless SHCS (handle mounting) (C2-DCDC-A) | 91292A117 | — | — |
-| 4 | 91292A137 | M6-1.0 x 20 mm 18-8 stainless SHCS (frame) (C2-DCDC-A) | 91292A137 | — | — |
-| 4 | 91292A144 | M6-1.0 x 50 mm 18-8 stainless SHCS (coldplate mounting) (C2-DCDC-A) | 91292A144 | — | — |
-| 8 | 91477A141 | M4 18-8 stainless spring lock washer (C2-DCDC-A) | 91477A141 | — | — |
-| 8 | 91477A161 | M6 18-8 stainless spring lock washer (C2-DCDC-A) | 91477A161 | — | — |
-| 8 | 91828A251 | M6-1.0 18-8 stainless hex nut (C2-DCDC-A) | 91828A251 | — | — |
-| 8 | 93475A250 | M6 18-8 stainless general purpose washer (C2-DCDC-A) | 93475A250 | — | — |
 | 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
-| 1 | B25645A1328K003 | TDK MKK DC-R film capacitor, 3210 uF 1 kV DC, chassis mount (C2-DCDC-A) | 871-B25645A1328K003 | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 2 | HW-C2-FR-BSP-A | HW-C2-FR-BSP-A | HW-C2-FR-BSP-A | — | — |
-| 1 | HW-C2-FR-CLPHLD-A | HW-C2-FR-CLPHLD-A | HW-C2-FR-CLPHLD-A | — | — |
-| 4 | HW-C3-FR-CSP-A | HW-C3-FR-CSP-A | HW-C3-FR-CSP-A | — | — |
-| 2 | HW-C3-FR-FRNLID-A | HW-C3-FR-FRNLID-A | HW-C3-FR-FRNLID-A | — | — |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in dcdc)
+## Only in 200v-automotive (removed in 450v-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
@@ -243,8 +330,1151 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> dcdc)
+## Quantity differences (200v-automotive -> 450v-dcdc)
 
-| Designation | 200v-automotive qty | dcdc qty |
+| Designation | 200v-automotive qty | 450v-dcdc qty |
 |---|---:|---:|
 | 98044A224 | 25 | 50 |
+
+## Only in 450v-automotive-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-automotive-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-automotive-450cm)
+
+| Designation | 200v-automotive qty | 450v-automotive-450cm qty |
+|---|---:|---:|
+| 98044A224 | 25 | 50 |
+
+## Only in 450v-automotive-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-automotive-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-automotive-450cm-dcdc)
+
+| Designation | 200v-automotive qty | 450v-automotive-450cm-dcdc qty |
+|---|---:|---:|
+| 98044A224 | 25 | 50 |
+
+## Only in 450v-automotive-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-automotive-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-automotive-450ff)
+
+| Designation | 200v-automotive qty | 450v-automotive-450ff qty |
+|---|---:|---:|
+| 98044A224 | 25 | 50 |
+
+## Only in 450v-automotive-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-automotive-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-automotive-450ff-dcdc)
+
+| Designation | 200v-automotive qty | 450v-automotive-450ff-dcdc qty |
+|---|---:|---:|
+| 98044A224 | 25 | 50 |
+
+## Only in 450v-automotive-800ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-automotive-800ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-automotive-800ff)
+
+| Designation | 200v-automotive qty | 450v-automotive-800ff qty |
+|---|---:|---:|
+| 98044A224 | 25 | 50 |
+
+## Only in 450v-automotive-800ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-automotive-800ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-automotive-800ff-dcdc)
+
+| Designation | 200v-automotive qty | 450v-automotive-800ff-dcdc qty |
+|---|---:|---:|
+| 98044A224 | 25 | 50 |
+
+## Only in 450v-150uf
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-automotive-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-automotive-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-automotive-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-automotive-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-automotive-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-automotive-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-automotive-800ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 450v-150uf-automotive-800ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 200v-industrial
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+
+## Quantity differences (200v-automotive -> 200v-industrial)
+
+| Designation | 200v-automotive qty | 200v-industrial qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+
+## Quantity differences (200v-automotive -> 200v-industrial-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450cm)
+
+| Designation | 200v-automotive qty | 200v-industrial-450cm qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450cm-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-450cm-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450ff)
+
+| Designation | 200v-automotive qty | 200v-industrial-450ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450ff-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-450ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-800ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-800ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+
+## Quantity differences (200v-automotive -> 200v-industrial-800ff)
+
+| Designation | 200v-automotive qty | 200v-industrial-800ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-800ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial-800ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+
+## Quantity differences (200v-automotive -> 200v-industrial-800ff-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-800ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial)
+
+| Designation | 200v-automotive qty | 450v-industrial qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-dcdc)
+
+| Designation | 200v-automotive qty | 450v-industrial-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-450cm)
+
+| Designation | 200v-automotive qty | 450v-industrial-450cm qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-450cm-dcdc)
+
+| Designation | 200v-automotive qty | 450v-industrial-450cm-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-450ff)
+
+| Designation | 200v-automotive qty | 450v-industrial-450ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-450ff-dcdc)
+
+| Designation | 200v-automotive qty | 450v-industrial-450ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-800ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-800ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-800ff)
+
+| Designation | 200v-automotive qty | 450v-industrial-800ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-800ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | — | — |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-800ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-800ff-dcdc)
+
+| Designation | 200v-automotive qty | 450v-industrial-800ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-dcdc)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450cm)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450cm qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450cm-dcdc)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450cm-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450ff)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 4 | LA37S500S05KM | LA37S500S05KM | — | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450ff-dcdc)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-800ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-800ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-800ff)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-800ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-800ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | — | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-800ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-800ff-dcdc)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-800ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |

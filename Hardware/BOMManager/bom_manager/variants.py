@@ -10,6 +10,10 @@ touching the KiCad design (the schematic stays the 200 V design truth).
 Schema (Hardware/<Chassis>/variants.yaml):
 
     default: 200v            # variant whose outputs land at FabricationData/ root
+    options:                 # selector labels and choices for the docs site
+      io:
+        label: IO board
+        choices: {automotive: Automotive, industrial: Industrial}
     variants:
       200v:
         description: "..."
@@ -18,7 +22,7 @@ Schema (Hardware/<Chassis>/variants.yaml):
         description: "..."
         rules:
           - exclude: {designation: UCS2D331MHD}           # case-insensitive exact
-          - exclude: {source: HW-C2-DCLMH-200-PRINTED-B}  # board / fab folder name
+          - exclude: {source: HW-C2-DCLMH-35MM-PRINTED-B}  # board / fab folder name
           - add: {designation: UCS2W680MHD, footprint: CAPPRD750W80D1800H3700,
                   category: board, source: DCBusCapacitorBoard, quantity: 60,
                   description: "Nichicon 68uF 450V electrolytic"}
@@ -35,6 +39,7 @@ line; the rule's `description` is recorded in the change log only.
 import dataclasses
 from dataclasses import dataclass, field
 from pathlib import Path
+from itertools import product
 from typing import Dict, List, Optional, Tuple
 
 import yaml
@@ -60,6 +65,7 @@ class Variant:
     name: str
     description: str = ""
     rules: List[dict] = field(default_factory=list)
+    options: Dict[str, str] = field(default_factory=dict)
 
 
 @dataclass
@@ -67,6 +73,8 @@ class VariantSet:
     default: Optional[str]
     variants: Dict[str, Variant]
     path: Path
+    options: Dict[str, dict] = field(default_factory=dict)
+    optional_sources: set = field(default_factory=set)
 
     def get(self, name: str) -> Variant:
         try:
@@ -85,13 +93,71 @@ class VariantSet:
 
     def variant_fab_sources(self) -> set:
         """Folder names referenced by `add: {fab: ...}` rules (variant-only parts)."""
-        out = set()
+        out = set(self.optional_sources)
         for variant in self.variants.values():
             for rule in variant.rules:
                 spec = rule.get("add")
                 if isinstance(spec, dict) and spec.get("fab"):
                     out.add(str(spec["fab"]).strip().lower())
         return out
+
+
+def _validate_rules(path: Path, name: str, rules: List[dict]) -> None:
+    for rule in rules:
+        kinds = set(rule) if isinstance(rule, dict) else set()
+        if kinds not in ({"exclude"}, {"add"}, {"setqty"}, {"only"}) or not isinstance(next(iter(rule.values()), None), dict):
+            raise ValueError(
+                f"{path}: variant {name!r}: malformed rule {rule!r} "
+                "(want '- exclude: {{...}}', '- add: {{...}}', '- setqty: {{...}}', or '- only: {{...}}')")
+
+
+def _expand_matrix(path: Path, matrix: dict, variants: Dict[str, Variant],
+                   option_schema: Dict[str, dict]) -> None:
+    groups = matrix.get("options") or []
+    if not isinstance(groups, list) or not groups:
+        raise ValueError(f"{path}: matrix.options must be a non-empty list")
+    base_options = matrix.get("base_options") or {}
+    default_options = matrix.get("default_options") or {}
+    name_fields = matrix.get("name_fields") or []
+    option_names = matrix.get("option_names") or {}
+    name_overrides = matrix.get("name_overrides") or {}
+    base_rules = matrix.get("rules") or []
+    option_rules = matrix.get("option_rules") or {}
+    values = []
+    for group in groups:
+        choices = (option_schema.get(group) or {}).get("choices") or {}
+        enabled = list(choices)
+        if not enabled:
+            raise ValueError(f"{path}: matrix option {group!r} has no enabled choices")
+        values.append(enabled)
+    for selected in product(*values):
+        options = dict(base_options)
+        options.update(dict(zip(groups, selected)))
+        name_parts = [option_names.get(group, {}).get(options[group], options[group])
+                      for group in name_fields]
+        name_parts.extend(
+            options[group] for group in groups
+            if group not in name_fields and options[group] != default_options.get(group))
+        name = "-".join(name_parts)
+        name = name_overrides.get("|".join(selected), name)
+        if name in variants:
+            raise ValueError(f"{path}: matrix generated duplicate variant {name!r}")
+        rules = list(base_rules)
+        description = []
+        for group, value in options.items():
+            choices = (option_schema.get(group) or {}).get("choices") or {}
+            if value in choices:
+                description.append(str(choices[value]))
+        for group, value in zip(groups, selected):
+            rules.extend(option_rules.get(group, {}).get(value, []))
+        _validate_rules(path, name, rules)
+        variants[name] = Variant(name, " / ".join(description), rules, options)
+        for addon, spec in (matrix.get("add_ons") or {}).items():
+            addon_name = f"{name}-{str(addon).lower()}"
+            addon_rules = rules + (spec.get("rules") or [])
+            _validate_rules(path, addon_name, addon_rules)
+            variants[addon_name] = Variant(
+                addon_name, str(spec.get("description") or description), addon_rules, options)
 
 
 def load_chassis_variants(chassis_dir: Path) -> Optional[VariantSet]:
@@ -109,18 +175,24 @@ def load_chassis_variants(chassis_dir: Path) -> Optional[VariantSet]:
         rules = spec.get("rules") or []
         if not isinstance(rules, list):
             raise ValueError(f"{path}: variant {name!r}: 'rules' must be a list")
-        for rule in rules:
-            kinds = set(rule) if isinstance(rule, dict) else set()
-            if kinds not in ({"exclude"}, {"add"}, {"setqty"}, {"only"}) or not isinstance(next(iter(rule.values()), None), dict):
-                raise ValueError(
-                    f"{path}: variant {name!r}: malformed rule {rule!r} "
-                    "(want '- exclude: {{...}}', '- add: {{...}}', '- setqty: {{...}}', or '- only: {{...}}')")
-        variants[str(name)] = Variant(str(name), str(spec.get("description", "")), rules)
+        _validate_rules(path, str(name), rules)
+        options = spec.get("options") or {}
+        if not isinstance(options, dict):
+            raise ValueError(f"{path}: variant {name!r}: 'options' must be a mapping")
+        variants[str(name)] = Variant(
+            str(name), str(spec.get("description", "")), rules,
+            {str(key): str(value) for key, value in options.items()})
+    option_schema = raw.get("options") or {}
+    if not isinstance(option_schema, dict):
+        raise ValueError(f"{path}: 'options' must be a mapping")
+    if raw.get("matrix"):
+        _expand_matrix(path, raw["matrix"], variants, option_schema)
     default = raw.get("default")
     default = str(default) if default is not None else None
     if default is not None and default not in variants:
         raise ValueError(f"{path}: default variant {default!r} is not declared")
-    return VariantSet(default, variants, path)
+    optional_sources = {str(source).strip().lower() for source in raw.get("optional_sources") or []}
+    return VariantSet(default, variants, path, option_schema, optional_sources)
 
 
 def _rule_qty(spec: dict, default: int) -> int:
