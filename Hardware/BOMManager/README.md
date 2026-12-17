@@ -63,7 +63,7 @@ Per chassis, under `Hardware/<Chassis>/FabricationData/`:
 └── variants.json                # machine-readable variant manifest (tracked)
 ```
 
-Chassis with a `variants.yaml` (e.g. Chassis2's 200v/450v builds) generate all
+Chassis with a `variants.yaml` (e.g. Chassis2's voltage, IO, and control-module builds) generate all
 declared build variants at once; `generate --variant 450v` builds a subset. See
 [docs/GUIDE.md](docs/GUIDE.md#build-variants) for the schema.
 

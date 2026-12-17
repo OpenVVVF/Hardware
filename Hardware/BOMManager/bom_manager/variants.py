@@ -24,6 +24,7 @@ Schema (Hardware/<Chassis>/variants.yaml):
                   description: "Nichicon 68uF 450V electrolytic"}
           - add: {fab: HW-C2-DCLMH-250-450-PRINTED-A, quantity: 1}
           - setqty: {designation: 98044A224, quantity: 30}  # qty-only change
+          - only: {sources: [ControlBoard, GateDriver, IOBoard-Automotive]}
 
 A fab folder named by an `add: {fab: ...}` rule is variant-only: it is left
 out of the base BOM and injected only into the variants that add it. Part
@@ -110,10 +111,10 @@ def load_chassis_variants(chassis_dir: Path) -> Optional[VariantSet]:
             raise ValueError(f"{path}: variant {name!r}: 'rules' must be a list")
         for rule in rules:
             kinds = set(rule) if isinstance(rule, dict) else set()
-            if kinds not in ({"exclude"}, {"add"}, {"setqty"}) or not isinstance(next(iter(rule.values()), None), dict):
+            if kinds not in ({"exclude"}, {"add"}, {"setqty"}, {"only"}) or not isinstance(next(iter(rule.values()), None), dict):
                 raise ValueError(
                     f"{path}: variant {name!r}: malformed rule {rule!r} "
-                    "(want '- exclude: {{...}}', '- add: {{...}}', or '- setqty: {{...}}')")
+                    "(want '- exclude: {{...}}', '- add: {{...}}', '- setqty: {{...}}', or '- only: {{...}}')")
         variants[str(name)] = Variant(str(name), str(spec.get("description", "")), rules)
     default = raw.get("default")
     default = str(default) if default is not None else None
@@ -154,14 +155,27 @@ def apply_variant(
     Exclude rules match on designation (case-insensitive exact) or on source
     (board name / fab folder name). Add rules inject a synthetic LineItem —
     either a plain part or, via `fab: FOLDER-NAME`, a Mechanical/Fab folder.
-    A rule that matches nothing raises, guarding against silent typo no-ops.
+    Only rules keep items whose sources are in the supplied list. A rule that
+    matches nothing raises, guarding against silent typo no-ops.
     """
     out = list(items)
     changes: List[Change] = []
     for rule in variant.rules:
         kind, spec = next(iter(rule.items()))
         spec = spec or {}
-        if kind == "exclude":
+        if kind == "only":
+            sources = spec.get("sources")
+            if not isinstance(sources, list) or not sources:
+                raise ValueError(f"variant {variant.name!r}: only rule needs a non-empty 'sources' list")
+            allowed = {str(source).strip().lower() for source in sources}
+            matched = [i for i in out if i.source.lower() in allowed]
+            if not matched:
+                raise ValueError(f"variant {variant.name!r}: only rule {spec!r} matched nothing")
+            for item in out:
+                if item not in matched:
+                    changes.append(Change("exclude", item.designation, -item.quantity, item.source))
+            out = matched
+        elif kind == "exclude":
             designation = str(spec.get("designation", "")).strip()
             source = str(spec.get("source", "")).strip()
             if not designation and not source:

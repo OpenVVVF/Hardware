@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-16T23:25:32.982545Z
+Generated: 2026-12-17T00:00:50.919245Z
 
 Base quantity: 1 unit(s)
 
@@ -49,7 +49,7 @@ Base quantity: 1 unit(s)
 
 | Qty | Order | Internal P/N | Description | Part Number | Unit Price | Line Total | Source |
 |-----|-------|--------------|-------------|-------------|------------|------------|--------|
-| 72 |  | HW-C2-CAP-100N-A | 100nF 100V | 80-C1210C104K1RAC | $0.1610 | $11.59 | manual |
+| 70 |  | HW-C2-CAP-100N-A | 100nF 100V | 80-C1210C104K1RAC | $0.1610 | $11.27 | manual |
 | 21 |  | HW-C2-CAP-10N-A | 10nF 500V | 187-CL32B103KGFNNNE | $0.1430 | $3.00 | manual |
 | 37 |  | HW-C2-CAP-10U-A | 10uF 25V | 187-CL32A106KAULNNE | $0.1340 | $4.96 | manual |
 | 8 |  | HW-C2-CAP-1U-A | 1uf 50V | 187-CL32B105KBHNNNE | $0.2400 | $1.92 | manual |
@@ -66,10 +66,6 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-IC-STM32H723ZGT6-A | STM32H723ZGT6 | 511-STM32H723ZGT6 | $13.2500 | $13.25 | manual |
 | 1 |  | HW-C2-CONN-SSW-110-01-F-D-A | SSW-110-01-F-D | 200-SSW11001FD | $2.4100 | $2.41 | manual |
 | 1 |  | HW-C2-CONN-SSW-110-01-F-D-2X10-FEMA-A | SSW-110-01-F-D 2x10 female header | 200-SSW11001FD | $2.4100 | $2.41 | manual |
-| 1 |  | HW-C2-CONN-TBP01P1W-508-SERIES-2-A | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | N/A | N/A | unknown |
-| 1 |  | HW-C2-CONN-TBP01R2W-508-SERIES-2-A | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | N/A | N/A | unknown |
-| 4 |  | HW-C2-CONN-TBP02P1W-381-SERIES-2-A | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | N/A | N/A | unknown |
-| 4 |  | HW-C2-CONN-TBP02R2W-381-SERIES-2-A | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | N/A | N/A | unknown |
 | 1 |  | HW-C2-CONN-TSW-110-21-L-D-LL-A | TSW-110-21-L-D-LL | 200-TSW11021LDLL | $2.2700 | $2.27 | manual |
 | 8 |  | HW-C2-HW-0022011042-A | 0022011042 |  | N/A | N/A | manual |
 | 32 |  | HW-C2-HW-08-50-0113-A | 08-50-0113 |  | N/A | N/A | manual |
@@ -81,24 +77,24 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-HW-776231-1-A | 776231-1 | 571-776231-1 | $16.6900 | $16.69 | manual |
 | 1 |  | HW-C2-HW-951-GP1500-080-02-A | 951-GP1500-080-02 | 951-GP1500-080-02 | N/A | N/A | unknown |
 | 8 |  | HW-C2-HW-971150581-A | 971150581 | 710-971150581 | $0.6000 | $4.80 | manual |
-| 16 |  | HW-C2-HW-971250581-A | 971250581 | 710-971250581 | $1.1000 | $17.60 | manual |
+| 8 |  | HW-C2-HW-971250581-A | 971250581 | 710-971250581 | $1.1000 | $8.80 | manual |
 | 8 |  | HW-C2-HW-971350581-A | 971350581 | 710-971350581 | $1.4800 | $11.84 | manual |
 | 8 |  | HW-C2-HW-9774030592R-A | 9774030592R | 710-9774030592R | $1.5700 | $12.56 | manual |
 | 2 |  | HW-C2-HW-ACT45B-101-2P-TL003-A | ACT45B-101-2P-TL003 | 810-ACT45B1012PTL003 | $1.5300 | $3.06 | manual |
-| 4 |  | HW-C2-HW-AWHSH105D00G-A | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $4.44 | manual |
+| 2 |  | HW-C2-HW-AWHSH105D00G-A | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 | manual |
 | 3 |  | HW-C2-HW-B2B-XH-AM_LF__SN_-A | B2B-XH-AM_LF__SN_ | 306-B2B-XH-AMLFSNP | $0.1000 | $0.30 | manual |
 | 12 |  | HW-C2-HW-B58031U9254M062-A | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 | manual |
 | 12 |  | HW-C2-HW-BAT54WS-7-F-A | BAT54WS-7-F | 621-BAT54WS-F | $0.1240 | $1.49 | manual |
-| 6 |  | HW-C2-HW-BTS462TATMA1-A | BTS462TATMA1 | 726-BTS462TATMA1 | $2.6600 | $15.96 | manual |
+| 5 |  | HW-C2-HW-BTS462TATMA1-A | BTS462TATMA1 | 726-BTS462TATMA1 | $2.6600 | $13.30 | manual |
 | 3 |  | HW-C2-HW-CM600DY-24T-A | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 | manual |
-| 2 |  | HW-C2-HW-DRDNB21D-7-A | DRDNB21D-7 | 621-DRDNB21D-7 | $0.5600 | $1.12 | manual |
-| 2 |  | HW-C2-HW-EC7BW-110S12-A | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $97.72 | manual |
+| 1 |  | HW-C2-HW-DRDNB21D-7-A | DRDNB21D-7 | 621-DRDNB21D-7 | $0.5600 | $0.56 | manual |
+| 1 |  | HW-C2-HW-EC7BW-110S12-A | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 | manual |
 | 12 |  | HW-C2-HW-FDFNYD1-110-5-A | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 | manual |
 | 4 |  | HW-C2-HW-LA37S600S05KM-A | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 | manual |
 | 1 |  | HW-C2-HW-LT3080IQ-PBF-A | LT3080IQ#PBF | 584-LT3080IQ#PBF | $8.5400 | $8.54 | manual |
 | 2 |  | HW-C2-HW-LTST-C230CKT-A | LTST-C230CKT | 859-LTST-C230CKT | $0.4100 | $0.82 | manual |
 | 6 |  | HW-C2-HW-LTST-C230GKT-A | LTST-C230GKT | 859-LTST-C230GKT | $0.3600 | $2.16 | manual |
-| 2 |  | HW-C2-HW-MF-RHT200_32-2-A | MF-RHT200_32-2 | 652-MF-RHT200/32-2 | $0.6100 | $1.22 | manual |
+| 1 |  | HW-C2-HW-MF-RHT200_32-2-A | MF-RHT200_32-2 | 652-MF-RHT200/32-2 | $0.6100 | $0.61 | manual |
 | 6 |  | HW-C2-HW-MGJ2D121509MPC-R7-A | MGJ2D121509MPC-R7 | 580-MGJ2D121509MPCR7 | $6.7700 | $40.62 | manual |
 | 6 |  | HW-C2-HW-MKP1848S61010JY5B-A | MKP1848S61010JY5B | 75-MKP1848S61010JY5B | $7.5400 | $45.24 | manual |
 | 5 |  | HW-C2-HW-MM3Z3V0ST1G-A | MM3Z3V0ST1G | 863-MM3Z3V0ST1G | $0.1700 | $0.85 | manual |
@@ -106,9 +102,9 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-HW-RD7-12S033R-A | RD7-12S033R | 737-RD7-12S033R | $6.7700 | $6.77 | manual |
 | 3 |  | HW-C2-HW-RKE-1205S_H-A | RKE-1205S_H | 919-RKE-1205S/H | $5.1700 | $15.51 | manual |
 | 2 |  | HW-C2-HW-RTS103C1R2M6L201-A | RTS103C1R2M6L201 | 527-RTS103C1R2M6L201 | $2.2700 | $4.54 | manual |
-| 4 |  | HW-C2-HW-S3N-A | S3N | 512-S3N | $0.6700 | $2.68 | manual |
+| 2 |  | HW-C2-HW-S3N-A | S3N | 512-S3N | $0.6700 | $1.34 | manual |
 | 2 |  | HW-C2-HW-SSW-103-01-L-D-A | SSW-103-01-L-D | 200-SSW10301LD | $1.3400 | $2.68 | manual |
-| 2 |  | HW-C2-HW-SSW-104-01-L-D-A | SSW-104-01-L-D | 200-SSW10401LD | $1.6900 | $3.38 | manual |
+| 1 |  | HW-C2-HW-SSW-104-01-L-D-A | SSW-104-01-L-D | 200-SSW10401LD | $1.6900 | $1.69 | manual |
 | 2 |  | HW-C2-HW-SSW-108-01-L-D-A | SSW-108-01-L-D | 200-SSW10801LD | $2.3500 | $4.70 | manual |
 | 1 |  | HW-C2-HW-STS41A-AWLB-R3-A | STS41A-AWLB-R3 | 403-STS41A-AWLB-R3 | $1.1300 | $1.13 | manual |
 | 6 |  | HW-C2-HW-STTH112A-A | STTH112A | 511-STTH112A | $0.5900 | $3.54 | manual |
@@ -117,12 +113,12 @@ Base quantity: 1 unit(s)
 | 21 |  | HW-C2-HW-TESTPOINT-TH-RED-A | Testpoint TH, RED | 534-5000 | $0.2930 | $6.15 | manual |
 | 1 |  | HW-C2-HW-TPS389006ADJRTER-A | TPS389006ADJRTER | 595-TPS389006ADJRTER | $5.1000 | $5.10 | manual |
 | 2 |  | HW-C2-HW-TS40-66-50-R-260-SMT-TR-A | TS40-66-50-R-260-SMT-TR | 179-TS406650R260S | $0.4800 | $0.96 | manual |
-| 4 |  | HW-C2-HW-TSW-103-18-G-D-A | TSW-103-18-G-D | 200-TSW10318GD | $1.0100 | $4.04 | manual |
-| 4 |  | HW-C2-HW-TSW-108-18-F-D-A | TSW-108-18-F-D | 200-TSW10818FD | $1.4500 | $5.80 | manual |
-| 2 |  | HW-C2-HW-TSW-110-18-T-D-A | TSW-110-18-T-D | 200-TSW11018TD | $1.5800 | $3.16 | manual |
-| 10 |  | HW-C2-HW-UCM1H101MCL1GS-A | UCM1H101MCL1GS | 647-UCM1H101MCL1GS | $0.3250 | $3.25 | manual |
+| 2 |  | HW-C2-HW-TSW-103-18-G-D-A | TSW-103-18-G-D | 200-TSW10318GD | $1.0100 | $2.02 | manual |
+| 2 |  | HW-C2-HW-TSW-108-18-F-D-A | TSW-108-18-F-D | 200-TSW10818FD | $1.4500 | $2.90 | manual |
+| 1 |  | HW-C2-HW-TSW-110-18-T-D-A | TSW-110-18-T-D | 200-TSW11018TD | $1.5800 | $1.58 | manual |
+| 5 |  | HW-C2-HW-UCM1H101MCL1GS-A | UCM1H101MCL1GS | 647-UCM1H101MCL1GS | $0.3250 | $1.62 | manual |
 | 60 |  | HW-C2-HW-UCS2D331MHD-A | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 | manual |
-| 2 |  | HW-C2-HW-UJ2-B-HR-G-V-A | UJ2-B-HR-G-V | 179-UJ2-B-HR-G-V | $1.7000 | $3.40 | manual |
+| 1 |  | HW-C2-HW-UJ2-B-HR-G-V-A | UJ2-B-HR-G-V | 179-UJ2-B-HR-G-V | $1.7000 | $1.70 | manual |
 | 18 |  | HW-C2-HW-VY1222M47Y5UQ6TV0-A | VY1222M47Y5UQ6TV0 | 72-VY1222M47Y5UQ6TV0 | $0.2710 | $4.88 | manual |
 | 33 |  | HW-C2-RES-10K-A | 10k 1210 | 603-AC1210JR-0710KL | $0.0500 | $1.65 | manual |
 | 4 |  | HW-C2-RES-120-A | 120 1210 | 603-AC1210FR-07120RL | $0.1000 | $0.40 | manual |
@@ -138,7 +134,7 @@ Base quantity: 1 unit(s)
 | 2 |  | HW-C2-RES-2K-A | Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 | 667-ERJ-P14J202U | N/A | N/A | unknown |
 | 2 |  | HW-C2-WH-JUMPER_2_OPEN-A | Jumper_2_Open |  | N/A | N/A | manual |
 
-**Mouser subtotal:** $1825.14
+**Mouser subtotal:** $1748.25
 
 
 ## PCB Fabrication
@@ -150,7 +146,6 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-PCB-DCFLT-A | DCBusFilter | DCBusFilter | N/A | N/A | unknown |
 | 1 |  | HW-C2-PCB-GD-A | GateDriver | GateDriver | N/A | N/A | unknown |
 | 1 |  | HW-C2-PCB-IOA-A | IOBoard-Automotive | IOBoard-Automotive | N/A | N/A | unknown |
-| 1 |  | HW-C2-PCB-IOI-A | IOBoard-Industrial | IOBoard-Industrial | N/A | N/A | unknown |
 
 **PCB Fabrication subtotal:** $0.00
 
@@ -174,17 +169,17 @@ Base quantity: 1 unit(s)
 
 ---
 
-## Grand Total (1 unit): **$2241.56**
+## Grand Total (1 unit): **$2164.67**
 
 
 ## Quantity Scaling
 
 | Quantity | Estimated Total |
 |----------|----------------|
-| 3 | $6724.69 |
-| 5 | $11207.81 |
-| 10 | $22415.62 |
-| 25 | $56039.05 |
+| 3 | $6494.02 |
+| 5 | $10823.38 |
+| 10 | $21646.75 |
+| 25 | $54116.88 |
 
 
 ## Pack Rounding & Stock
@@ -223,10 +218,6 @@ Base quantity: 1 unit(s)
 - 94669A199 (mcmaster)
 - 96738A257 (mcmaster)
 - 98044A224 (mcmaster)
-- TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector (mouser)
-- TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector (mouser)
-- TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector (mouser)
-- TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector (mouser)
 - 0022011042 (mouser)
 - 08-50-0113 (mouser)
 - 544959-E (mouser)
@@ -238,7 +229,6 @@ Base quantity: 1 unit(s)
 - DCBusFilter (pcb)
 - GateDriver (pcb)
 - IOBoard-Automotive (pcb)
-- IOBoard-Industrial (pcb)
 - DC Link Module Holder Spacer - Printed (sendcutsend)
 - HW-C2-DCLSPCR-PRINTED-B (sendcutsend)
 - HW-C2-SHELL-PRINTED-A (sendcutsend)
@@ -365,7 +355,7 @@ Base quantity: 1 unit(s)
 | DCBusCapacitorBoard | 28 | built | **missing** |
 | DCBusFilter | 28 | built | **missing** |
 | GateDriver | 32 | built | **missing** |
-| IOBoard-Automotive | 32 | missing | **missing** |
+| IOBoard-Automotive | 32 | built | **missing** |
 | IOBoard-Industrial | 32 | built | **missing** |
 
 | Fab Part | Rev | Qty | STEP | info.txt | Price | Spec |

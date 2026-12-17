@@ -6,9 +6,182 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v (default) | 200 V class — stock 60x UCS2D331MHD 330uF/200V DC-link bank | 125 | $2,241.56 |
-| 450v | 450 V class — capacitor swap to 60x UCS2W680MHD 68uF/450V (18x31.5 mm, ~5 mm shorter) | 125 | $2,329.76 |
-| dcdc | C2-DCDC-A — 15 kW DC/DC converter build (450 V class): base C2 power stage + Hammond 195C100 choke pair, Boyd 416201U00000G coldplates, TDK MKK DC-link film cap, and frame/cabinet hardware (Mechanical/DC-DC-Module.FCStd) | 143 | $3,605.76 |
+| 200v-automotive (default) | Full 200 V C2 inverter with automotive IO board (HW-C2-PCB-IOA-A) | 120 | $2,164.68 |
+| 200v-industrial | Full 200 V C2 inverter with industrial IO board (HW-C2-PCB-IOI-A) | 123 | $2,094.97 |
+| control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $420.50 |
+| control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 73 | $350.79 |
+| 450v | 450 V class — capacitor swap to 60x UCS2W680MHD 68uF/450V (18x31.5 mm, ~5 mm shorter) | 120 | $2,252.88 |
+| dcdc | C2-DCDC-A — 15 kW DC/DC converter build (450 V class): base C2 power stage + Hammond 195C100 choke pair, Boyd 416201U00000G coldplates, TDK MKK DC-link film cap, and frame/cabinet hardware (Mechanical/DC-DC-Module.FCStd) | 138 | $3,528.88 |
+
+## Only in 200v-industrial
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in 200v-industrial)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+
+## Quantity differences (200v-automotive -> 200v-industrial)
+
+| Designation | 200v-automotive qty | 200v-industrial qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-automotive (removed in control-automotive)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 8 | 0022011042 | 0022011042 | — | — | — |
+| 32 | 08-50-0113 | 08-50-0113 | — | — | — |
+| 1 | 1821A55 | 1821A55 | 1821A55 | — | — |
+| 3 | 455-2266-ND | 455-2266-ND | 306-XHP-2 | $0.1000 | $0.30 |
+| 25 | 464762-E | 464762-E | 305-464762 | $0.3970 | $9.93 |
+| 5 | 544959-E | 544959-E | — | — | — |
+| 8 | 6926K352 | 6926K352 | 6926K352 | — | — |
+| 5 | 6926K56 | 6926K56 | 6926K56 | — | — |
+| 1 | 7381K23 | 7381K23 | 7381K23 | — | — |
+| 8 | 90128A232 | 90128A232 | 90128A232 | — | — |
+| 5 | 90225A102 | 90225A102 | 90225A102 | — | — |
+| 4 | 91292A108 | 91292A108 | 91292A108 | — | — |
+| 18 | 91292A134 | 91292A134 | 91292A134 | — | — |
+| 1 | 91458A112 | 91458A112 | 91458A112 | — | — |
+| 6 | 91502A180 | 91502A180 | 91502A180 | — | — |
+| 6 | 91502A183 | 91502A183 | 91502A183 | — | — |
+| 4 | 92125A228 | 92125A228 | 92125A228 | — | — |
+| 4 | 94180A351 | 94180A351 | 94180A351 | — | — |
+| 6 | 94669A190 | 94669A190 | 94669A190 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 12 | 94669A199 | 94669A199 | 94669A199 | — | — |
+| 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | — | — |
+| 12 | 96738A257 | 96738A257 | 96738A257 | — | — |
+| 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
+| 25 | 98044A224 | 98044A224 | 98044A224 | — | — |
+| 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
+| 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | — | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | CurrentSenseHarness | CurrentSenseHarness | — | — | — |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | DCBusCapacitorBoard | DCBusCapacitorBoard | DCBusCapacitorBoard | — | — |
+| 1 | DCBusFilter | DCBusFilter | DCBusFilter | — | — |
+| 12 | FDFNYD1-110(5) | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 |
+| 1 | GDVSHarness | GDVSHarness | — | — | — |
+| 1 | HW-C2-BSP-A | HW-C2-BSP-A | HW-C2-BSP-A | $207.5400 | $207.54 |
+| 1 | HW-C2-CHSP-B | HW-C2-CHSP-B | HW-C2-CHSP-B | $42.6400 | $42.64 |
+| 2 | HW-C2-DCLBB-A | HW-C2-DCLBB-A | HW-C2-DCLBB-A | $52.6400 | $105.28 |
+| 3 | HW-C2-DCLSPCR-PRINTED-B | HW-C2-DCLSPCR-PRINTED-B | HW-C2-DCLSPCR-PRINTED-B | — | — |
+| 3 | HW-C2-PBB-A | HW-C2-PBB-A | HW-C2-PBB-A | $20.3200 | $60.96 |
+| 1 | HW-C2-SHELL-PRINTED-A | HW-C2-SHELL-PRINTED-A | HW-C2-SHELL-PRINTED-A | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 6 | MKP1848S61010JY5B | MKP1848S61010JY5B | 75-MKP1848S61010JY5B | $7.5400 | $45.24 |
+| 1 | NXFT15XH103FEAB021 | NXFT15XH103FEAB021 | 81-NXFT15XH103FEAB21 | $0.3400 | $0.34 |
+| 2 | RTS103C1R2M6L201 | RTS103C1R2M6L201 | 527-RTS103C1R2M6L201 | $2.2700 | $4.54 |
+| 6 | SXH-001T-P0.6 | SXH-001T-P0.6 | 306-SXH-001T-P0.6 | $0.1000 | $0.60 |
+| 2 | TempSenseHarness | TempSenseHarness | — | — | — |
+| 1 | Thermal Pad Cutting Stencil | Thermal Pad Cutting Stencil | Thermal Pad Cutting Stencil | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+| 18 | VY1222M47Y5UQ6TV0 | VY1222M47Y5UQ6TV0 | 72-VY1222M47Y5UQ6TV0 | $0.2710 | $4.88 |
+
+## Quantity differences (200v-automotive -> control-automotive)
+
+| Designation | 200v-automotive qty | control-automotive qty |
+|---|---:|---:|
+| 524265-E | 5 | 4 |
+
+## Only in control-industrial
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
+| 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | — | — |
+| 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | — | — |
+| 1 | TBP01P1W-508-02BE | TBP01P1W-508 Series - 2~24 Poles, Pluggable, Plug, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01P1W-50802BE | — | — |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 5.08 Pitch, Terminal Block Connector | 490-TBP01R2W-50802BE | — | — |
+| 6 | TBP02P1W-381-08BE | TBP02P1W-381 Series - 2~24 Poles, Pluggable, Plug, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02P1W-38108BE | — | — |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381 Series - 2~24 Poles, Pluggable, Receptacle, Vertical, 3.81 Pitch, Terminal Block Connector | 490-TBP02R2W-38108BE | — | — |
+
+## Only in 200v-automotive (removed in control-industrial)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 8 | 0022011042 | 0022011042 | — | — | — |
+| 32 | 08-50-0113 | 08-50-0113 | — | — | — |
+| 1 | 1821A55 | 1821A55 | 1821A55 | — | — |
+| 3 | 455-2266-ND | 455-2266-ND | 306-XHP-2 | $0.1000 | $0.30 |
+| 25 | 464762-E | 464762-E | 305-464762 | $0.3970 | $9.93 |
+| 5 | 544959-E | 544959-E | — | — | — |
+| 8 | 6926K352 | 6926K352 | 6926K352 | — | — |
+| 5 | 6926K56 | 6926K56 | 6926K56 | — | — |
+| 1 | 7381K23 | 7381K23 | 7381K23 | — | — |
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 8 | 90128A232 | 90128A232 | 90128A232 | — | — |
+| 5 | 90225A102 | 90225A102 | 90225A102 | — | — |
+| 4 | 91292A108 | 91292A108 | 91292A108 | — | — |
+| 18 | 91292A134 | 91292A134 | 91292A134 | — | — |
+| 1 | 91458A112 | 91458A112 | 91458A112 | — | — |
+| 6 | 91502A180 | 91502A180 | 91502A180 | — | — |
+| 6 | 91502A183 | 91502A183 | 91502A183 | — | — |
+| 4 | 92125A228 | 92125A228 | 92125A228 | — | — |
+| 4 | 94180A351 | 94180A351 | 94180A351 | — | — |
+| 6 | 94669A190 | 94669A190 | 94669A190 | — | — |
+| 6 | 94669A196 | 94669A196 | 94669A196 | — | — |
+| 12 | 94669A199 | 94669A199 | 94669A199 | — | — |
+| 1 | 951-GP1500-080-02 | 951-GP1500-080-02 | 951-GP1500-080-02 | — | — |
+| 12 | 96738A257 | 96738A257 | 96738A257 | — | — |
+| 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
+| 25 | 98044A224 | 98044A224 | 98044A224 | — | — |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
+| 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | — | — | — |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 4 | CurrentSenseHarness | CurrentSenseHarness | — | — | — |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
+| 1 | DCBusCapacitorBoard | DCBusCapacitorBoard | DCBusCapacitorBoard | — | — |
+| 1 | DCBusFilter | DCBusFilter | DCBusFilter | — | — |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 12 | FDFNYD1-110(5) | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 |
+| 1 | GDVSHarness | GDVSHarness | — | — | — |
+| 1 | HW-C2-BSP-A | HW-C2-BSP-A | HW-C2-BSP-A | $207.5400 | $207.54 |
+| 1 | HW-C2-CHSP-B | HW-C2-CHSP-B | HW-C2-CHSP-B | $42.6400 | $42.64 |
+| 2 | HW-C2-DCLBB-A | HW-C2-DCLBB-A | HW-C2-DCLBB-A | $52.6400 | $105.28 |
+| 3 | HW-C2-DCLSPCR-PRINTED-B | HW-C2-DCLSPCR-PRINTED-B | HW-C2-DCLSPCR-PRINTED-B | — | — |
+| 3 | HW-C2-PBB-A | HW-C2-PBB-A | HW-C2-PBB-A | $20.3200 | $60.96 |
+| 1 | HW-C2-SHELL-PRINTED-A | HW-C2-SHELL-PRINTED-A | HW-C2-SHELL-PRINTED-A | — | — |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 6 | MKP1848S61010JY5B | MKP1848S61010JY5B | 75-MKP1848S61010JY5B | $7.5400 | $45.24 |
+| 1 | NXFT15XH103FEAB021 | NXFT15XH103FEAB021 | 81-NXFT15XH103FEAB21 | $0.3400 | $0.34 |
+| 2 | RTS103C1R2M6L201 | RTS103C1R2M6L201 | 527-RTS103C1R2M6L201 | $2.2700 | $4.54 |
+| 6 | SXH-001T-P0.6 | SXH-001T-P0.6 | 306-SXH-001T-P0.6 | $0.1000 | $0.60 |
+| 2 | TempSenseHarness | TempSenseHarness | — | — | — |
+| 1 | Thermal Pad Cutting Stencil | Thermal Pad Cutting Stencil | Thermal Pad Cutting Stencil | — | — |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+| 18 | VY1222M47Y5UQ6TV0 | VY1222M47Y5UQ6TV0 | 72-VY1222M47Y5UQ6TV0 | $0.2710 | $4.88 |
+
+## Quantity differences (200v-automotive -> control-industrial)
+
+| Designation | 200v-automotive qty | control-industrial qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 524265-E | 5 | 4 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
 
 ## Only in 450v
 
@@ -19,7 +192,7 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v (removed in 450v)
+## Only in 200v-automotive (removed in 450v)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
@@ -28,9 +201,9 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v -> 450v)
+## Quantity differences (200v-automotive -> 450v)
 
-| Designation | 200v qty | 450v qty |
+| Designation | 200v-automotive qty | 450v qty |
 |---|---:|---:|
 | 98044A224 | 25 | 50 |
 
@@ -61,7 +234,7 @@ Totals at qty 1:
 | 2 | HW-C3-FR-FRNLID-A | HW-C3-FR-FRNLID-A | HW-C3-FR-FRNLID-A | — | — |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v (removed in dcdc)
+## Only in 200v-automotive (removed in dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
@@ -70,8 +243,8 @@ Totals at qty 1:
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v -> dcdc)
+## Quantity differences (200v-automotive -> dcdc)
 
-| Designation | 200v qty | dcdc qty |
+| Designation | 200v-automotive qty | dcdc qty |
 |---|---:|---:|
 | 98044A224 | 25 | 50 |

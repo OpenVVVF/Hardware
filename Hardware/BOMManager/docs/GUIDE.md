@@ -170,20 +170,23 @@ variants:
 - `setqty: {designation: X, quantity: N}` (or `{source: FOLDER, ...}`) changes
   only the quantity of an existing line — e.g. extra washers in one build. It
   shows up as a quantity difference in the comparison report.
+- `only: {sources: [BoardA, BoardB]}` keeps just items from the listed boards
+  or fabricated-part folders. Use it for standalone assemblies such as the
+  control module without duplicating their component data.
 
 `generate` with no `--variant` flag builds **all declared variants at once**.
 The `default` variant writes to the usual `FabricationData/` root (paths and
 bytes unchanged vs. a chassis with no variants.yaml); other variants write the
-same file set to `FabricationData/Builds/<variant>/` (PCB zips skipped — the
-boards are identical). Use `--variant 450v` (or a comma list) to build a
+same file set to `FabricationData/Builds/<variant>/`. PCB zips stay at the
+root and include both IO boards for the selected package. Use `--variant 450v` (or a comma list) to build a
 subset. The release PDF/QC/labels are built once, for the default variant (or
 the single `--variant` if given).
 
-Chassis 2 currently declares three build variants: `200v` (default), `450v`
-(capacitor-bank swap), and `dcdc` (C2-DCDC-A — the 15 kW DC/DC converter
-build: 450 V class bank plus the choke/coldplate/frame extras from
-`Mechanical/DC-DC-Module.FCStd`; orderable outputs under
-`FabricationData/Builds/dcdc/`).
+Chassis 2 declares full-inverter and control-module packages:
+`200v-automotive` (default), `200v-industrial`, `control-automotive`, and
+`control-industrial`. Control packages contain only ControlBoard, GateDriver,
+and the selected IO board. The `450v` capacitor-bank swap and `dcdc`
+(C2-DCDC-A — 15 kW DC/DC converter) packages use the automotive IO board.
 
 After a multi-variant run, the root also gets:
 

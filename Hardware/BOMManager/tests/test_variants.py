@@ -80,6 +80,18 @@ def test_exclude_matching_nothing_raises(ctx):
         apply_variant(items_by_chassis["Chassis1"], variant)
 
 
+def test_only_sources_rule(ctx):
+    chassis = make_chassis(ctx.hardware_root)
+    _, items_by_chassis, _, _ = collect_items(ctx)
+    items = items_by_chassis["Chassis1"]
+    variant = Variant("control", rules=[{"only": {"sources": ["MainBoard"]}}])
+    out, changes = apply_variant(items, variant, chassis_dir=chassis)
+    assert out and {i.source for i in out} == {"MainBoard"}
+    assert all(c.action == "exclude" for c in changes)
+    with pytest.raises(ValueError, match="matched nothing"):
+        apply_variant(items, Variant("broken", rules=[{"only": {"sources": ["NOPE"]}}]))
+
+
 def test_setqty_rule(ctx):
     chassis = make_chassis(ctx.hardware_root)
     _, items_by_chassis, _, _ = collect_items(ctx)
