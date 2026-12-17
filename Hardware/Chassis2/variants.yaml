@@ -132,4 +132,14 @@ variants:
     options: {scope: control, io: industrial}
     rules:
       - only: {sources: [ControlBoard, GateDriver, IOBoard-Industrial]}
+  control-automotive-bipcs:
+    description: "Control module plus Bipolar Current Sensor Add-on: ControlBoard + GateDriver + automotive IO board + BIPCS"
+    options: {scope: control, io: automotive}
+    rules:
+      - only: {sources: [ControlBoard, GateDriver, IOBoard-Automotive, BipolarCurrentSensorAddOn]}
+  control-industrial-bipcs:
+    description: "Control module plus Bipolar Current Sensor Add-on: ControlBoard + GateDriver + industrial IO board + BIPCS"
+    options: {scope: control, io: industrial}
+    rules:
+      - only: {sources: [ControlBoard, GateDriver, IOBoard-Industrial, BipolarCurrentSensorAddOn]}
 
