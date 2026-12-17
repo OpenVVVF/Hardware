@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T08:38:36.583229Z
+Generated: 2026-12-17T08:57:49.350765Z
 
 Base quantity: 1 unit(s)
 
@@ -86,7 +86,7 @@ Base quantity: 1 unit(s)
 | 12 |  | HW-C2-HW-B58031U9254M062-A | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 | manual |
 | 12 |  | HW-C2-HW-BAT54WS-7-F-A | BAT54WS-7-F | 621-BAT54WS-F | $0.1240 | $1.49 | manual |
 | 5 |  | HW-C2-HW-BTS462TATMA1-A | BTS462TATMA1 | 726-BTS462TATMA1 | $2.6600 | $13.30 | manual |
-| 3 |  | HW-C2-HW-CM600DY-24T-A | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 | manual |
+| 3 |  | HW-C2-HW-CM600DY-24T-A | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | N/A | N/A | mouser_eol |
 | 1 |  | HW-C2-HW-DRDNB21D-7-A | DRDNB21D-7 | 621-DRDNB21D-7 | $0.5600 | $0.56 | manual |
 | 1 |  | HW-C2-HW-EC7BW-110S12-A | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 | manual |
 | 12 |  | HW-C2-HW-FDFNYD1-110-5-A | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 | manual |
@@ -134,7 +134,7 @@ Base quantity: 1 unit(s)
 | 2 |  | HW-C2-RES-2K-A | Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 | 667-ERJ-P14J202U | $0.2300 | $0.46 | mouser_cart_import |
 | 2 |  | HW-C2-WH-JUMPER_2_OPEN-A | Jumper_2_Open |  | N/A | N/A | manual |
 
-**Mouser subtotal:** $1785.19
+**Mouser subtotal:** $814.70
 
 
 ## PCB Fabrication
@@ -169,17 +169,17 @@ Base quantity: 1 unit(s)
 
 ---
 
-## Grand Total (1 unit): **$2778.02**
+## Grand Total (1 unit): **$1807.53**
 
 
 ## Quantity Scaling
 
 | Quantity | Estimated Total |
 |----------|----------------|
-| 3 | $8219.09 |
-| 5 | $13668.08 |
-| 10 | $27293.15 |
-| 25 | $68192.81 |
+| 3 | $5307.59 |
+| 5 | $8815.58 |
+| 10 | $17588.15 |
+| 25 | $43930.31 |
 
 
 ## Pack Rounding & Stock
@@ -203,6 +203,7 @@ Base quantity: 1 unit(s)
 - 0022011042 (mouser)
 - 08-50-0113 (mouser)
 - 544959-E (mouser)
+- CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) (mouser)
 - Jumper_2_Open (mouser)
 - ControlBoard (pcb)
 - DCBusCapacitorBoard (pcb)

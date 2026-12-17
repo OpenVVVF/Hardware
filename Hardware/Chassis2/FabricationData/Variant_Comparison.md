@@ -6,56 +6,56 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,778.03 |
+| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 120 | $1,807.53 |
 | control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $420.96 |
 | control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 73 | $408.22 |
-| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,684.03 |
+| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,619.76 |
 | 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,809.64 |
-| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,715.64 |
-| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,809.64 |
-| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,715.64 |
-| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,807.53 |
-| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,713.53 |
-| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,873.91 |
-| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,779.91 |
+| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,621.89 |
+| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $2,273.78 |
+| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,086.01 |
+| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $2,396.45 |
+| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,208.70 |
+| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 120 | $1,903.40 |
+| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,715.64 |
 | 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,905.53 |
-| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,811.53 |
-| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,905.53 |
-| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,811.53 |
-| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,903.40 |
-| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,809.41 |
-| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 120 | $2,893.22 |
-| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,799.22 |
+| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,717.76 |
+| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $2,369.66 |
+| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,181.89 |
+| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $2,492.34 |
+| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,304.58 |
+| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 120 | $1,922.72 |
+| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,734.97 |
 | 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 120 | $1,924.85 |
-| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,830.84 |
-| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $1,924.85 |
-| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,830.84 |
-| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $1,922.72 |
-| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,828.72 |
-| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,765.29 |
-| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,671.29 |
+| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $2,737.09 |
+| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 120 | $2,388.97 |
+| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,201.22 |
+| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 120 | $2,511.66 |
+| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 121 | $3,323.89 |
+| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 123 | $1,794.79 |
+| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,607.03 |
 | 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,796.91 |
-| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.91 |
-| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,796.91 |
-| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.91 |
-| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,794.79 |
-| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,700.79 |
-| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,861.17 |
-| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,767.17 |
+| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,609.15 |
+| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $2,261.04 |
+| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,073.28 |
+| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $2,383.72 |
+| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,195.96 |
+| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 123 | $1,890.67 |
+| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,702.91 |
 | 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,892.79 |
-| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,798.79 |
-| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,892.79 |
-| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,798.79 |
-| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,890.67 |
-| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,796.67 |
-| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 123 | $2,880.49 |
-| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,786.49 |
+| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,705.03 |
+| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $2,356.92 |
+| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,169.16 |
+| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $2,479.60 |
+| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,291.84 |
+| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 123 | $1,909.99 |
+| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,722.23 |
 | 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 123 | $1,912.11 |
-| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,818.11 |
-| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $1,912.11 |
-| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,818.11 |
-| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $1,909.99 |
-| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,815.99 |
+| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $2,724.35 |
+| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 123 | $2,376.24 |
+| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,188.48 |
+| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 123 | $2,498.92 |
+| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 124 | $3,311.16 |
 
 ## Only in 200v-automotive (removed in control-automotive)
 
@@ -88,7 +88,7 @@ Totals at qty 1:
 | 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
 | 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
 | 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | — | — | — |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | CurrentSenseHarness | CurrentSenseHarness | — | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -163,7 +163,7 @@ Totals at qty 1:
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
 | 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | — | — | — |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | CurrentSenseHarness | CurrentSenseHarness | — | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
@@ -202,7 +202,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 
 ## Only in 200v-automotive-450cm
 
@@ -215,14 +215,14 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-450cm-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
@@ -230,62 +230,62 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-450ff
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-450ff-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-800ff
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-800ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 
 ## Only in 200v-automotive-800ff-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-800ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 
 ## Only in 450v
 
@@ -315,7 +315,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
@@ -352,7 +352,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -368,7 +368,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
@@ -381,7 +381,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -400,7 +400,7 @@ Totals at qty 1:
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
@@ -409,7 +409,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -425,11 +425,11 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
@@ -438,7 +438,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -457,7 +457,7 @@ Totals at qty 1:
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-800ff)
@@ -465,7 +465,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
@@ -480,11 +480,11 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-800ff-dcdc)
@@ -492,7 +492,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
@@ -519,7 +519,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-dcdc)
@@ -540,7 +540,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -548,7 +548,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
@@ -557,7 +557,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -566,14 +566,14 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -581,16 +581,16 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -599,28 +599,28 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
 ## Only in 450v-150uf-automotive-800ff-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
 ## Only in 200v-industrial
@@ -656,7 +656,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -702,7 +702,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -719,7 +719,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
@@ -736,7 +736,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -753,7 +753,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -769,7 +769,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -786,8 +786,8 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -803,7 +803,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -820,7 +820,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -835,7 +835,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 
@@ -851,8 +851,8 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -867,7 +867,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 
@@ -921,7 +921,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
@@ -981,7 +981,7 @@ Totals at qty 1:
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
@@ -1002,7 +1002,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
@@ -1024,7 +1024,7 @@ Totals at qty 1:
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
@@ -1048,7 +1048,7 @@ Totals at qty 1:
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -1066,7 +1066,7 @@ Totals at qty 1:
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
@@ -1087,11 +1087,11 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -1109,7 +1109,7 @@ Totals at qty 1:
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
@@ -1133,7 +1133,7 @@ Totals at qty 1:
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -1150,7 +1150,7 @@ Totals at qty 1:
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
@@ -1170,11 +1170,11 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | — | — |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -1191,7 +1191,7 @@ Totals at qty 1:
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | — | — |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
@@ -1242,7 +1242,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -1291,7 +1291,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -1309,7 +1309,7 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | — | — |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
@@ -1327,7 +1327,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -1346,7 +1346,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -1362,7 +1362,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -1380,9 +1380,9 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | — | — |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
@@ -1398,7 +1398,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
@@ -1417,7 +1417,7 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -1432,7 +1432,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
@@ -1449,9 +1449,9 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $453.0000 | $906.00 |
+| 2 | 195C100 | Hammond 195C100 DC filter choke, 1 mH 100 A, chassis mount (C2-DCDC-A) | 546-195C100 | $406.1200 | $812.24 |
 | 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | — | — |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | — | — |
 | 1 | REC30K-4812DZ | RECOM REC30K-4812DZ 30W isolated DC/DC 18-75V in +/-12V out 1x1 THT | 919-REC30K-4812DZ | $27.8000 | $27.80 |
 | 4 | RLP20-12H05MF2F | GCT RLP20-12H05MF2F power relay SPST-NO 12V coil 5A THT | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
@@ -1466,7 +1466,7 @@ Totals at qty 1:
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | CM600DY-24T | CM600DY-24T (CM600DY-13T recommended for Chassis Size 2 200-450 V; 24T also compatible) | CM600DY-24T | — | — |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | — | — |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
