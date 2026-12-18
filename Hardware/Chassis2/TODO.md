@@ -33,3 +33,6 @@
   - Fuses, contactors, and output capacitor components.
   - Fan shroud, confirmed airflow direction, and final fan count/layout.
   - Front connectors, LEDs, and possible display in the reserved blank center.
+  - Mounting review: positively clamp each choke through its four slots; avoid heatsink fin sidewalls and shelf-rail bolt-head collisions, eliminate shallow blind tapping, and verify floor stiffness and vibration retention.
+  - Airflow review: add a downward-turning left-bay duct, seal heatsink side/gap bypass paths, retain an upper choke-air path, and select fans using pressure/flow measurements.
+  - Fabrication review: generate and check SendCutSend flat patterns, resolve rear solid busbar-mounting zones before releasing that panel, and verify lid radii and corner reliefs.
