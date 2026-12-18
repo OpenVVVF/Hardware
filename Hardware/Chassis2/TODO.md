@@ -27,3 +27,9 @@
   - Prices still missing for the Hammond 195C100 chokes, Boyd 416201U00000G
     coldplates, TDK B25645A1328K003 film cap, and the new McMaster frame
     fasteners — set with `bom> price <pn> <usd>` or import a cart.
+
+- [ ] Complete the rack chassis power and cooling layout.
+  - Rear busbars and three bays of three busbar holders, including grounding and UL clearance review.
+  - Fuses, contactors, and output capacitor components.
+  - Fan shroud, confirmed airflow direction, and final fan count/layout.
+  - Front connectors, LEDs, and possible display in the reserved blank center.
