@@ -1,61 +1,67 @@
 # OpenVVVF Hardware
 
-> This repository contains the **OpenVVVF Hardware** designs. User-facing documentation, safety analyses, assembly guides, and test evidence now live in [OpenVVVF/Documentation](https://github.com/openvvvf/documentation) (rendered at https://docs.openvvvf.org/). The matching firmware, Real Time Examiner (RTE) host tool, and supporting configuration utilities (including node codegen and telemetry tooling) now live in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE).
-
-![Size 2 Inverter CAD Rendering](Size2.png)
-
-*Our current in-progress build photos for size 2 are below, thanks again to our sponsors for helping make this possible*
-![Size 2 Inverter Physical Assembly In-Progress](C2-Front-HW-Inprogress.jpg)
-![Size 2 Inverter Physical Assembly In-Progress](C2-Side-HW-Inprogress.jpg)
+> Hardware designs live here. Documentation, safety analyses, assembly guides, and test evidence are published at [docs.openvvvf.org](https://docs.openvvvf.org/). Firmware, RTE Studio, node codegen, and telemetry tools live in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE).
 
 An open-source, high-power voltage-source inverter (VSI) for 3-phase AC drives. The design centres on a dual-MCU control board with an independent safety coprocessor, fully isolated gate drives and sensing, dual isolated CAN buses, and a control stack configurable through node-based codegen tools.
 
-> **A note on the name:** *VVVF* stands for Variable Voltage Variable Frequency — it describes the output, not the control strategy. This platform is **not** limited to scalar V/Hz control; it supports vector control (FOC), arbitrary modulation schemes, and any control scheme you can express through the node-based codegen tools.
+> **A note on the name:** *VVVF* stands for Variable Voltage Variable Frequency — it describes the output, not the control strategy. This platform supports vector control (FOC), arbitrary modulation schemes, and control schemes expressed through the node-based codegen tools.
 
-The present hardware implementation (Chassis Size 2) is a 200–450 V class build rated **465 A continuous / 600 A peak for 60 s** (IEC 61800-2 style overload convention; peak phase current figures — 330 A / 424 A RMS). The usable DC bus voltage is set by the installed DC link capacitors: 200 V class with the stock 200 V aluminium-electrolytic bank, or up to 450 V class with a capacitor-only swap to 450 V parts. The platform is designed to scale to higher voltage and current classes with appropriate gate-driver, DC link, and sensing-divider adaptations.
+Chassis Size 2 (C2) has analytical ratings of **465 A continuous (330 A RMS)** and **600 A peak for 60 s (424 A RMS)**, using the IEC 61800-2 overload convention. A 2018 Zero DSR road test produced brief transients above that analytical peak rating; rated continuous and 60-second duty validation remain open. The C2 family spans **150 V, 200 V, and 400 V DC-link classes** according to the installed capacitors. This repository's current build uses the 200 V aluminium-electrolytic bank; the 400 V class uses 450 V capacitors and an appropriate IO/control-power variant.
 
-This project is currently being developed in Dr. Keith Corzine's Smart Power Lab at the University of California, Santa Cruz.
+This project is being developed in Dr. Keith Corzine's Smart Power Lab at the University of California, Santa Cruz.
 
-The hardware designs are modular and share a common control architecture and communication interfaces with the firmware in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE). All hardware and software are released under open-source licenses.
+![Size 2 Inverter CAD Rendering](Size2.png)
+
+![Front view of the Size 2 inverter during assembly](C2-Front-HW-Inprogress.jpg)
+![Side view of the Size 2 inverter during assembly](C2-Side-HW-Inprogress.jpg)
+*C2 prototype during assembly.*
+
+## Real-Motorcycle Road Test
+
+The control board has been road-tested on a **2018 Zero DSR**. A logged run covered **14.4 miles in 34.9 minutes** using the `foc_demo` graph, exercising motoring and regenerative braking. Brief phase-current transients reached **630 A RMS (≈890 A peak)**, above the 600 A analytical peak rating. Telemetry includes throttle, road speed, q-axis current command and measurement, DC-link power, battery energy, pack voltage, and state of charge.
+
+![Zero DSR road-run telemetry showing speed, throttle, DC-link power, and q-axis current](Zero-DSR-Ride-Overview.png)
+*Ride overview: display speed and throttle, motoring/regen DC-link power, and q-axis current tracking.*
+
+The energy log records **1,321 Wh net from the pack**, equivalent to **92 Wh/mi** for this ride.
+
+![Zero DSR road-run battery current, energy, pack voltage, and state of charge](Zero-DSR-Energy-Battery.png)
+*Battery current, motoring/regen energy, pack voltage, and state of charge during the road run.*
 
 ## Platform Scalability
 
-The control board is designed as a reusable platform that is largely independent of the power stage. With isolation barriers rated for high-voltage power stages (CAN transceiver VIORM 2121 V<sub>PK</sub>; voltage-sense range 1.8 kV full-scale), the same inverter can be paired with a wide range of inverter classes; higher voltage classes are achievable with straightforward gate-driver and sensing-divider adaptations. The PWM and protection interfaces are also compatible with user-supplied gate-drive stages, allowing the inverter to be integrated into custom power-converter designs. Planned chassis variants include:
+The control board is largely independent of the power stage. It can interface with user-supplied gate-drive stages, while gate-driver and sensing-divider changes adapt it to other voltage classes. Chassis variants include:
 
-| Variant | Voltage Class | Phase Current | Status |
+| Variant | Voltage Class | Rating | Status |
 |---|---|---|---|
-| Chassis Size 2 | 200 V class (stock 200 V capacitors); 450 V class (450 V capacitor swap) | 465 A continuous / 600 A peak, 60 s | Implemented, under test |
-| Chassis Size 2 DC/DC module (C2-DCDC-A) | 450 V class | 15 kW DC/DC converter | Released (orderable BOMs) |
+| Chassis Size 2 | 150 / 200 / 400 V class, selected by DC-link capacitors | 465 A continuous / 600 A peak, 60 s | Implemented; bench, road, thermal, and safety testing ongoing |
+| Chassis Size 2 DC/DC module (C2-DCDC-A) | 400 V class (450 V capacitors) | 15 kW DC/DC converter | Released (orderable BOMs) |
 | Chassis Size 3 | Up to 1200 V (capacitor-dependent) | 1400 A | In development |
 
-The **Chassis Size 2 DC/DC module** (release tag `C2-DCDC-A`) reuses the Chassis Size 2 PCBs and power stage as a 15 kW DC/DC converter for microgrid applications, built in the 450 V capacitor class. On top of the base machine it adds a pair of Hammond 195C100 DC filter chokes (1 mH, 100 A), two Boyd 416201U00000G 305 mm 6-pass cold plates, a TDK B25645A1328K003 3.21 mF/1 kV DC-link film capacitor, and a sheet-metal frame/cabinet set (base plates, cornerposts, cover lids, coldplate holder). The assembly model is `Hardware/Chassis2/Mechanical/DC-DC-Module.FCStd` (exported as `DC-DC-Module.step.gz`); the orderable BOMs, pricing report, and fab files are generated by the BOM tool as the `dcdc` build variant under `Hardware/Chassis2/FabricationData/Builds/dcdc/`.
+The **C2-DCDC-A** release reuses the C2 PCBs and power stage as a 15 kW microgrid DC/DC converter, adding DC filter chokes, cold plates, a film DC-link capacitor, and a sheet-metal cabinet. Its assembly model is `Hardware/Chassis2/Mechanical/DC-DC-Module.FCStd`; orderable BOMs, pricing, and fabrication files are generated under `Hardware/Chassis2/FabricationData/Builds/dcdc/`.
 
-Semiconductor ratings are selected with margin for the target DC bus: Chassis Size 2 uses 600 V rated IGBTs for the 200–450 V range, while future higher-voltage classes use 1200 V or 1700 V rated parts as appropriate.
+Semiconductor ratings are selected with margin for the target DC bus: C2 uses 600 V IGBTs for the 150–400 V range, while higher-voltage classes use 1200 V or 1700 V parts as appropriate.
 
 ## Hardware Architecture
 
 ### Power Stage
-- **3-phase 2-level IGBT bridge** built from three Mitsubishi CM600DY half-bridge modules (six switches, 600 A class, 62 mm package). The recommended device for Chassis Size 2 is the **CM600DY-13T** (600 V), which matches the 200–450 V DC bus range. The **CM600DY-24T** (1200 V) is also electrically and mechanically compatible and may be used if a higher-voltage device is preferred.
-- **Phase current**: 465 A continuous / 600 A peak for 60 s (peak phase current; 330 A / 424 A RMS) — continuous is a conservative analytical bound set by the DC-link electrolytic ripple rating at 6 kHz PWM (full-load dyno validation pending); peak duty is windowed: rolling 10-min RMS ≤ 330 A RMS
-- **DC bus voltage**: 200–450 V class, set by the installed DC link capacitors — 200 V class with the stock bank, up to 450 V class with a capacitor-only swap (see DC Link below)
-- **Gate drivers**: Six onsemi NCV57100 isolated IGBT gate drivers (one per switch, AEC-Q100 automotive-qualified)
+- **3-phase 2-level IGBT bridge**: three Mitsubishi CM600DY half-bridge modules in a 62 mm package. The recommended C2 device is the **CM600DY-13T** (600 V) for the 150–400 V classes; the **CM600DY-24T** (1200 V) is electrically and mechanically compatible.
+- **Phase current**: analytical ratings of 465 A continuous (330 A RMS) and 600 A peak for 60 s (424 A RMS), with rolling 10-minute RMS current ≤330 A during peak-duty operation. Testing includes bidirectional 200 A q-axis holds, 300 A q-axis continuous regen, and brief 630 A RMS phase-current transients on the DSR.
+- **DC bus voltage**: 150 / 200 / 400 V class, selected by the installed DC-link capacitors.
+- **Gate drivers**: six onsemi NCV57100 isolated IGBT gate drivers (one per switch, AEC-Q100 automotive-qualified)
   - Reinforced isolation: >5 kV<sub>rms</sub> (UL1577), 1424 V<sub>PK</sub> / 1000 V<sub>rms</sub> working voltage (VDE 0884-11)
-  - DESAT short-circuit detection (1200 V fast-recovery diode + blanking) with soft turn-off
-  - Separate OUTH/OUTL gate outputs; active Miller clamp connected directly to the gate
-  - Complementary IN+/IN&minus; inputs cross-wired between the high- and low-side switches of each leg — hardware shoot-through lockout
-  - All six ~FLT outputs wired-OR into a single FAULT net (&rarr; TIM1_BKIN); all six ~RDY wired-OR into a READY net; common DRIVER_RESET line
-- **Gate drive power**: Six Murata MGJ2D121509MPC-R7 isolated DC/DC converters
-  - 12 V input &rarr; isolated +15 V / &minus;9 V bipolar output per gate driver
-  - Each supply fully isolated from logic and from each other
-  - **1oo2 power kill**: the common 12 V feed passes through two series-connected BTS462T smart high-side switches — one controlled by the main MCU (GATE_DRIVE_PWR1_ENABLE), one by the coprocessor (GATE_DRIVE_PWR2_ENABLE). Either switch opening removes power from all six supplies simultaneously, forcing all IGBT gates off as the driver rails collapse into UVLO (gates discharge via the OUTL/Miller-clamp path). Resistor-divider feedback from both switch nodes (GATE_DRIVE_PWR1_FB / GATE_DRIVE_PWR2_FB) lets each MCU verify the other's path.
-- **Power-stage agnostic control board**: The same inverter and firmware can be paired with alternative power stages with only gate-driver and sensing-divider scaling; higher voltage classes are achievable with straightforward adaptations, or the board can be interfaced to a user-supplied gate-drive stage.
+  - DESAT short-circuit detection with soft turn-off; separate OUTH/OUTL outputs and active Miller clamp
+  - Cross-wired complementary inputs on each half-bridge provide hardware shoot-through lockout
+  - Wired-OR FLT and RDY signals; common DRIVER_RESET line
+- **Gate drive power**: six Murata MGJ2D121509MPC-R7 isolated DC/DC converters, each producing +15 V / −9 V from 12 V
+  - **1oo2 power kill**: series BTS462T switches controlled independently by the main MCU and coprocessor. Either can remove gate-drive power and force SSO through driver UVLO. Feedback from both switch nodes lets each MCU verify the other's path.
 
 ### DC Link
-- **Capacitor bank (current build)**: 60&times; Nichicon UCS2D331MHD 330 &micro;F / 200 V aluminium electrolytics in parallel &rarr; 19.8 mF total, 200 V class. The 450 V capacitor-only upgrade is a single part-number swap to 60&times; Nichicon UCS2W680MHD 68 &micro;F / 450 V parts (4.08 mF total); the only mechanical change is 5 mm shorter standoffs (e.g., 55 mm &rarr; 50 mm) to match the shorter capacitors. This is what gives Chassis Size 2 its 200–450 V class range.
+- **Capacitor bank (current build)**: 60&times; Nichicon UCS2D331MHD 330 &micro;F / 200 V aluminium electrolytics in parallel &rarr; 19.8 mF total, 200 V class. The 400 V-class power-stage conversion uses 60&times; Nichicon UCS2W680MHD 68 &micro;F / 450 V parts (4.08 mF total) and 5 mm shorter standoffs (63 mm &rarr; 58 mm). Select the IO/control-power variant appropriate to the installation (see Control Electronics).
 - **Filter board**: 6&times; 10 &micro;F / 1000 V metallized polypropylene film capacitors (absorb high-frequency ripple and clamp switching voltage spikes, reducing RMS ripple current in the electrolytics) + 12&times; 0.25 &micro;F / 900 V TDK CeraLink low-inductance ceramics at the module terminals + 18&times; 2.2 nF class-Y safety capacitors to chassis for common-mode / bearing-current (EDM) suppression
 - **Busbar-style construction**: all power connections are M6 bolted mounting holes; the mounting hardware sits at bus potential — observe high-voltage precautions during assembly
 - **No onboard bleeder**: the bank has no discharge resistor and remains at bus voltage for hours after power-down (discharge only via M&Omega;-scale parasitic paths). Verify bus voltage with a meter and discharge through a power resistor before any service.
-- **Capacitor cooling**: the capacitor bank is thermally coupled to a 6.35 mm (1/4 in) aluminium heat-spreader plate (rev B; thickened from 3.18 mm rev A), itself mounted to the heatsink via six 63 mm aluminium standoffs (13 mm OD, three go-return pairs in parallel - the rods also carry the DC-link current between the film board and the capacitor bank). The thermal path is sized for a 40 W ripple-current heat load: ~35 &deg;C total temperature rise with thermal paste (&asymp;75 &deg;C plate temperature at a 40 &deg;C heatsink base). Full analysis: [DC Link Thermal Analysis](https://openvvvf.github.io/Documentation/Power-Stages/C2/Design-Documents/DC-Link-Thermal/index.html) in OpenVVVF/Documentation. Use aluminium standoffs only — steel is not acceptable in this thermal path.
+- **Capacitor cooling**: the capacitor bank is thermally coupled to a 6.35 mm (1/4 in) aluminium heat-spreader plate (rev B; thickened from 3.18 mm rev A), itself mounted to the heatsink via six 63 mm aluminium standoffs (13 mm OD, three go-return pairs in parallel - the rods also carry the DC-link current between the film board and the capacitor bank). The thermal path is sized for a 40 W ripple-current heat load: ~35 &deg;C total temperature rise with thermal paste (&asymp;75 &deg;C plate temperature at a 40 &deg;C heatsink base). Full analysis: [DC Link Thermal Analysis](https://docs.openvvvf.org/Hardware/Power-Stages/C2/Design-Documents/DC-Link-Thermal/) in OpenVVVF/Documentation. Use aluminium standoffs only — steel is not acceptable in this thermal path.
 - **Precharge**: onboard high-side relay on the IO board with a user-supplied external resistor — size the resistor so precharge current stays below 2 A (input fuse limit)
 
 ### Current Sensing
@@ -69,7 +75,7 @@ Semiconductor ratings are selected with margin for the target DC bus: Chassis Si
 - **MAX22530AWE+ 12-bit isolated ADC** with 4 channels
   - Measures DC bus voltage and all three phase voltages (U, V, W)
   - 1001:1 high-voltage divider per channel (4&times; 250 k&Omega; nominal series + 1 k&Omega; shunt, zener-clamped) &rarr; measurable range to ~1.8 kV full-scale, ~0.44 V/LSB referred to the bus (continuous bus limited to ~800 V by the fitted divider resistors; higher-voltage builds need HV-rated divider parts)
-  - ~&plusmn;1 V measurement accuracy at the 140 V build with calibration (divider tolerance dominates at higher bus voltages)
+  - ~&plusmn;1 V measurement accuracy at a 140 V operating point with calibration (divider tolerance dominates at higher bus voltages)
   - SPI interface to STM32; isolation provided by the ADC's internal reinforced barrier
 
 ### Communication
@@ -93,7 +99,7 @@ Semiconductor ratings are selected with margin for the target DC bus: Chassis Si
   - GATE_DRIVE_PWR1_ENABLE — gate drive power kill Path 2a
   - CY15B102Q-SXET 256 KB SPI FRAM (GPIO-controlled write-protect) for fault logs, configuration, hour meter, odometer
 - **STM32G474RCTx** safety coprocessor (170 MHz Cortex-M4+FPU)
-  - 8 MHz crystal; powered from the shared 3.3 V rail (dedicated RD7-12S033R DC/DC converter)
+  - 8 MHz crystal; powered from the shared 3.3 V rail generated by the RD7-12S033R DC/DC converter
   - FDCAN2 + FDCAN3 (independent transceivers on both CAN buses for snooping/cross-check)
   - Independent ADC access to all current sensors, temperatures, encoder, gate drive feedback
   - Monitors all 6 PWM output pairs (high/low) for deadtime violations, stuck-on, stuck-off
@@ -104,10 +110,10 @@ Semiconductor ratings are selected with margin for the target DC bus: Chassis Si
   - Monitors the 3.3 V, 5 V, 12 V, and sensor 5 V rails plus both gate-drive power feedbacks; thresholds are I2C-configured by the main MCU at boot
   - On any rail fault — including brownout of the 3.3 V rail shared by both MCUs — it asserts DRIVER_RESET **directly**, forcing all NCV57100 outputs off while bypassing both MCUs. The actuation path is hardware-only: an independent mitigation for the shared-rail common-cause failure mode
 - **Isolated digital inputs**: 8&times; ISO1212 24&ndash;60 V isolated input channels (2 populated in the current build, routed to the coprocessor) for e-stop, limit switches, and user inputs
-- **Onboard power**: Cincon EC7BW-110S12 railway-grade DC/DC (mounted on the IO board, powered from the traction battery)
-  - 43&ndash;160 V input (4:1), 12 V / 1.67 A output
-  - EN 50155 compliant with external circuitry (per Cincon application note), 1500 V I/O isolation
-  - Control-board rails derived from 12 V: 3.3 V (RD7-12S033R), isolated 5 V (RKE-1205S), firmware-switched 12 V aux and CAN-bus power (BTS462T high-side switches)
+- **Control power**: two IO-board variants support different installations
+  - **Automotive**: Cincon EC7BW-110S12 railway-grade DC/DC powered directly from a 43&ndash;160 V traction battery, with 12 V / 1.67 A output; EN 50155 compliant with external circuitry (per Cincon), 1500 V I/O isolation
+  - **Industrial**: external 24 or 48 VDC control-power input; higher-voltage traction packs use this variant instead of feeding the automotive converter above 160 V
+  - The 12 V rail supplies 3.3 V (RD7-12S033R), isolated 5 V (RKE-1205S), and firmware-switched auxiliary/CAN power
 - **Fail-safe default**: Six-switch-open (SSO) &mdash; all IGBTs off
 
 ### Throttle Input
@@ -117,122 +123,110 @@ Semiconductor ratings are selected with margin for the target DC bus: Chassis Si
 
 ### Safe State Entry — Six Redundant SSO Pathways
 
-1. **TIM1_BKIN hardware break input to main MCU** (<100 ns) — OR'd gate driver FLT → hardware clears MOE, all PWM disabled
-2. **Coprocessor reset to main MCU via NRST** (~100 ms) — challenge/response failure → coprocessor resets main MCU → SSO during boot
-3. **Loss of shared 3.3 V rail (passive)** — NCV57100 VDD lost → internal active pull-down → SSO; no software intervention
-4. **Gate driver RESET line** (<1 us actuation once asserted, either MCU or the TPS389006-Q1 rail supervisor) — asserts DRIVER_RESET → all NCV57100 outputs off → SSO
-5. **1oo2 gate-drive power disable** — main MCU (`GATE_DRIVE_PWR1_ENABLE`) or coprocessor (`GATE_DRIVE_PWR2_ENABLE`) opens its BTS462T; either alone removes 12 V → gate-drive UVLO → SSO. Feedbacks: `GATE_DRIVE_PWR1_FB`, `GATE_DRIVE_PWR2_FB`
-6. **Coprocessor independent fault trigger** (<10 us) — coprocessor detects critical fault → `GATE_DRIVE_PWR2_ENABLE` low + RESET → SSO without main MCU
+1. **TIM1_BKIN hardware break** (<100 ns): gate-driver FLT clears the main MCU's PWM outputs.
+2. **Coprocessor watchdog reset** (~100 ms): challenge/response failure resets the main MCU through NRST.
+3. **Shared 3.3 V rail loss** (passive): loss of NCV57100 VDD activates the drivers' internal pull-downs.
+4. **Gate-driver reset** (<1 µs actuation): either MCU or the TPS389006-Q1 rail supervisor asserts DRIVER_RESET.
+5. **1oo2 gate-drive power disable**: either MCU opens its BTS462T switch, removing gate-drive power and causing UVLO.
+6. **Independent coprocessor trigger** (<10 µs): the coprocessor removes gate-drive power and asserts RESET.
 
-> **Note:** HARA v4.1 numbers these as Path 1, Path 5, Path 3, Path 4, Paths 2a/2b, and Path 6, respectively. The TPS389006-Q1 rail supervisor is an additional actuator on the RESET pathway (Path 4), not a separate SSO path.
+HARA Core v5.10 numbers these as Path 1, Path 5, Path 3, Path 4, Paths 2a/2b, and Path 6, respectively.
 
-### Safety Protections (Hardware + Dual-MCU)
+### Protection Coverage
 
-*Hardware for all mechanisms below is in place; firmware implementation of several monitors is in progress (see Project Status).*
-
-- Hardware PWM disable via TIM1_BKIN (&lt;100 ns)
-- NCV57100 DESAT short-circuit protection (&lt;2 us)
-- 1oo2 gate drive power kill with independent feedback (GATE_DRIVE_PWR1_FB, GATE_DRIVE_PWR2_FB)
-- TPS389006-Q1 rail supervisor (Functional Safety-Compliant, up to SIL 3 / ASIL D per TI) — resets the gate drivers directly on brownout, independent of both MCUs
-- Dual independent watchdog timers (main MCU windowed WDT + coprocessor challenge/response)
-- HVIL (High-Voltage Interlock Loop) presence signalling &mdash; planned (TODO on IO board schematic)
-- All six NCV57100 FLT outputs OR'd — monitored by **both** MCUs
-- Overcurrent detection: ADC analog watchdogs in both MCUs (hardware threshold monitoring, no external comparators) + dual-MCU integrated monitoring — detection within 100 ms for regular overcurrent; SSO assertion within 1 PWM period (~100 µs) once detected — sufficient for safe torque off without hardware damage (DESAT handles hard shorts &lt;2 us) + Analog watchdog on main processor and coprocessor for overcurrent.
-- **Target: ASIL D** via ASIL B(D) + ASIL B(D) decomposition (DFA per ISO 26262-9 pending — LIMIT-08)
-
-> **Note on Overcurrent Protection:** Hardware overcurrent detection uses the ADC analog watchdogs built into both STM32s — comparator-equivalent threshold monitoring on each current channel with no external components. The control board also includes schematic provision for LM397 comparators for phase and DC link overcurrent detection, but these are not populated in the current build and are not required for the safety case. Hard short-circuits are handled by NCV57100 DESAT (&lt;2 us). Regular overcurrent (non-DESAT) is detected within **100 ms** by dual-MCU integrated monitoring and AWD — both the STM32H723 and STM32G474 independently sample all current channels at high rate. Once detected, either MCU asserts SSO within **1 PWM period (~100 µs)** via its independent gate drive power kill — the full sense-to-safe-off path. The 100 ms detection latency is faster than the IGBT thermal time constant; junction temperature remains within module ratings for overloads sustained up to the 100 ms detection bound. The LM397 provision is retained in schematic, and may be removed in future versions pending testing and validation of current design.
+- **Overcurrent**: ADC analog watchdogs in both STM32s independently monitor every current channel. Regular overcurrent detection is bounded at 100 ms; either MCU can then assert SSO within one PWM period (~100 µs). NCV57100 DESAT handles hard shorts in <2 µs. Unpopulated LM397 comparator provisions remain in the schematic.
+- **Supervision**: dual watchdogs, wired-OR gate-driver faults to both MCUs, and direct rail-supervisor gate-driver reset provide overlapping coverage.
+- **HVIL**: presence signalling is planned on the IO board.
+- **Target ASIL D**: ASIL B(D) + ASIL B(D) decomposition; the ISO 26262-9 dependent-failure analysis remains open.
 
 ## Motor Control
 
-Field-Oriented Control (FOC) running at PWM switching frequency with the following modulation strategies:
-- **SPWM** &mdash; Sinusoidal Pulse Width Modulation
-- **SVPWM** &mdash; Space Vector Modulation
-- **ARSVPWM** &mdash; Alternating Reverse Sequence Vector PWM
-- **SHEPWM** &mdash; Selective Harmonic Elimination
-- **RCFM** &mdash; Random Carrier Frequency Modulation
-- **RSPWM** &mdash; Random Sinusoidal PWM
-- **N-Pulse / N-Pulse Wide / N-Pulse Custom** &mdash; Low pulse-count for high-speed operation
-- **RSVM** &mdash; Random Space Vector Modulation
+Field-Oriented Control (FOC) runs at the PWM switching frequency. **SPWM, SVPWM, and synchronous modulation are implemented and tested**, with synchronous modulation exercised on an induction machine. Additional schemes in development include ARSVPWM, SHEPWM, RCFM, RSPWM, N-Pulse variants, and RSVM.
 
-SPWM and SVPWM are implemented in the current firmware in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE); the remaining schemes are architected and in development (see Project Status). The modulation framework is designed for live scheme switching via CAN bus, automatic selection based on speed/torque operating region with configurable hysteresis to prevent boundary jitter, and bumpless crossfade with di/dt gating during regen/acceleration transitions (framework features in development — see Project Status). All configurable via the Real Time Examiner (RTE) interface tool in OpenVVVF/RTE, which also hosts node codegen, telemetry, and other configuration utilities.
+The modulation framework is being developed for live CAN-controlled scheme switching, automatic speed/torque-region selection with hysteresis, and bumpless crossfade with di/dt gating. Model Predictive Control (MPC) is also planned.
 
-**Model Predictive Control (MPC)** is a planned addition to the control strategy set.
+## Functional Safety and Security
 
-## Functional Safety
+ASIL ratings are targets derived from the HARA, not compliance claims; no formal ISO 26262 compliance audit has been performed. The dual-MCU architecture targets ASIL D for SG-01 and SG-13 through ASIL B(D) + ASIL B(D) decomposition.
 
-All safety documentation, user manuals, assembly guides, and software docs are maintained in [OpenVVVF/Documentation](https://docs.openvvvf.org/) (rendered at https://openvvvf.github.io/Documentation/).
-
-**Important:** ASIL ratings are targets derived from the HARA process, not compliance claims. The dual-MCU architecture (STM32H723 + STM32G474 coprocessor) enables ASIL D for SG-01 and SG-13 via ASIL B(D) + ASIL B(D) decomposition. No formal ISO 26262 compliance audit has been performed. A Dependent Failure Analysis (DFA) per ISO 26262-9 is required before formal ASIL D claims can be substantiated — this is documented as the remaining P0 gap (LIMIT-08). This is a design-for-safety effort. Security follows a **user sovereignty** model: the project explicitly rejects anti-user OTP/DRM measures (no vendor lock-in, no encrypted bootloaders with unreplaceable keys). Protections target remote CAN bus attacks, not the legitimate hardware owner. Physical access = user is root.
+Security follows a **user-sovereignty** model: no vendor lock-in, anti-user OTP/DRM, or encrypted bootloaders with unreplaceable keys. Protections target remote CAN bus attacks, not the legitimate hardware owner. Physical access = user is root.
 
 ## Project Status
 
-### Hardware
+The [Testing and Validation dashboard](https://docs.openvvvf.org/Safety-and-Compliance/Testing/) indexes **25 draft hardware test reports**. The [HARA Test Coverage Checklist](https://docs.openvvvf.org/Safety-and-Compliance/Testing/Test-Coverage-Checklist/) maps evidence to safety goals and records remaining gaps.
+
+### C2 Hardware and Validation
+
 | Milestone | Status |
 |---|---|
-| Main inverter schematic and PCB design | Complete |
-| STM32 prototype assembly | Complete, under active test |
-| FOC current-loop bench validation (±50 A Iq on Zero 75-10, 50 V bus, no heatsink/airflow, baseplate barely warm) | Complete |
-| Voltage/current bring-up and longer-load bench testing | In progress — 100 V / 60 A continuous for 10 min and ±200 A Iq reversal for ~1 min survived on Zero 75-10; heatsink estimated ~70–85 °C with no airflow or heatsink; 400 A trial paused due to on-site power supply limitations, motor phase cables melting, and lorentz force moving phase leads > 4cm |
-| 200 V-class variant bench test (120 V, 20 min, no heatsink) | Complete — heatspreader plate reached 41.6 °C measured by thermal camera |
-| Full-load dyno testing (motor coupled) | Planned |
-| Environmental and thermal validation | Planned |
+| Design and assembly | C2 is assembled and under active validation; a [16-chapter assembly guide](https://docs.openvvvf.org/Hardware/Power-Stages/C2/Assembly-Guide/) is available |
+| Calibration and bring-up | PMSM and induction-motor resistance/inductance calibration validated; induction-motor 1-hour no-load, 180 V bring-up, and 20-minute reversal tests completed |
+| Real-motorcycle testing | 2018 Zero DSR road run completed with motoring/regen telemetry; brief phase-current transients reached 630 A RMS |
+| Continuous power and thermal testing | 200 A q-axis regen for 54.7 minutes and motoring for 42 minutes; 300 A q-axis regen for 22.9 minutes at 11.7 kW |
+| High-current regen | 450 A q-axis / 13 kW for 78 seconds, ending in the intended ~80 °C inverter overtemperature trip |
+| Rated continuous and 60-second duty | Analytical ratings; full rated-duty validation remains open |
+| High-voltage variant | Continuous-duty thermal evidence covers the 200 V class; the 450 V-capacitor-variant campaign is planned |
+| Environmental and type testing | Deferred pending environmental, vibration, EMC, ESD, and ingress facilities |
 
-> **Note:** All high-current runs so far have been without a proper heatsink, forced airflow, or temp probes; temperatures are estimates. Proper thermal validation with temp sensors is planned in the next few days.
+### Firmware and Host Tools
 
-### Software/Firmware
 | Milestone | Status |
 |---|---|
-| Real Time Examiner (RTE) host tool | In development in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE), which also includes node codegen and telemetry tools |
-| STM32 low-level drivers (ADC, PWM, CAN, GPIO) | Implemented and tested |
-| Communication protocol | Implemented |
-| Sensor acquisition and filtering | Implemented |
-| Field-Oriented Control (FOC) | Current loop implemented and validated at ±50 A Iq on Zero 75-10 (50 V bus, no heatsink/airflow); speed/torque loop in development |
-| Torque command processing and safety limits | Architecture defined, implementation in progress |
-| Fault handling and safe state management | Architecture defined, implementation in progress |
-| Power-on self-test (POST) | Architecture defined |
+| RTE Studio | In use for FOC demo-firmware flashing, guided motor calibration, telemetry, and tuning |
+| Drivers and communication | ADC, PWM, CAN, and GPIO drivers and the communication protocol are implemented and exercised in bench testing |
+| FOC and modulation | Exercised in motoring, regen, locked-rotor, reversal, induction-machine, and motorcycle testing |
+| Fault handling | Several main-MCU protection chains are validated; other FSRs and independent coprocessor paths remain open |
+| Power-on self-test | Partial; boot CRC-32 and generated-code fault cases remain implementation gaps |
 
-### Safety Analysis
+### Safety and Fault-Injection Validation
+
+Six draft C2 safety reports document executed fault-injection campaigns, firmware fixes, and retesting:
+
+- **SSO paths**: four of six have low-bus evidence, including ADC-watchdog break, gate-power kill Path 2a, and reset Path 4. Coprocessor and rail-loss paths remain open.
+- **Over-torque**: the main-MCU chain trips at 55.0 A against a 50 A limit, three times repeatably, with SSO in ≈0.6 ms. Coprocessor cross-check remains open.
+- **Rotor-feedback loss**: hard sin/cos disconnect at −2,190 RPM produces SSO in the µs–10 ms range. Some degraded-mode timing remains open.
+- **DC-link OV/UV**: warning, derate, and critical transitions validated at 49 V; critical faults reach SSO well within 50 ms. High-voltage operation remains open.
+- **DESAT / gate-driver FLT**: real 100 V faults verified latched PWM break and SSO after missing MCU interrupt plumbing was fixed. Scope-timed latency and coprocessor FLT monitoring remain open.
+- **Overtemperature**: high-current gate cuts demonstrated by ~80 °C trips. Specified derate, capacitor-channel SSO, module-cap thresholds, and 1oo2 voting still require validation.
+
+The separate [Fault Injection Test Plan](https://docs.openvvvf.org/Safety-and-Compliance/Testing/Fault-Injection-Test-Plan/) v1.2 defines **80 component/system/integration tests** plus 12 deferred environmental stubs. Its formal matrix remains at **Defined**, with none marked Executed or Verified; the six campaigns above are tracked as individual reports.
+
+### Safety Documentation
+
 | Deliverable | Status |
 |---|---|
-| HARA &mdash; Unified (Rev. 4.1, dual-MCU) | Complete |
-| TARA &mdash; Threat Analysis (Rev. 1.2, anti-OTP/user-sovereignty) | Complete |
-| SWAD &mdash; Software Architecture (Rev. 1.5, dual-MCU body update planned) | Complete |
-| Technical Safety Concept | Not started |
-| Component-level FMEA | Not started |
-| Fault injection test plan | Complete (99 tests defined) |
+| HARA Core and Motorcycle Application Profile | Complete, Rev. 5.10 and Rev. 1.8 respectively |
+| TARA | Rev. 1.4 is WIP and pending a full rewrite |
+| Software and architecture manuals | Being rewritten and split by audience |
+| Technical Safety Concept and component-level FMEA | Not started |
+| DFA and hardware architectural metrics | DFA (LIMIT-08) remains the P0 gap for substantiating ASIL D; FMEDA/SPFM/LFM are not yet available |
 
 ## Getting Started
 
 ### For Users
 
-The BOM, Gerbers, and manufacturing files are in the `Hardware/Chassis2/` directory. Assembly is recommended for experienced builders only. This design involves high voltages (200–450 V class depending on the installed DC link capacitors; higher voltage classes require a different chassis/power-stage design) and currents (up to 600 A) that can be lethal. The DC link bank has no onboard bleeder and stays at bus voltage for hours after power-down. An active discharge command (using the motor windings as a bleeder resistor) is planned but not yet implemented — until then, always verify with a meter and discharge through a power resistor before service. Proper safety equipment and procedures are mandatory.
+The BOM, Gerbers, and manufacturing files are in `Hardware/Chassis2/`. Follow the [C2 Assembly Guide](https://docs.openvvvf.org/Hardware/Power-Stages/C2/Assembly-Guide/), including its review checks and initial low-voltage testing procedure.
+
+This design involves potentially lethal voltages and currents. The DC link has no onboard bleeder and can remain energized for hours after power-down. Verify with a meter and discharge through a power resistor before service. Assembly and testing require appropriate training, equipment, and procedures.
 
 **Prerequisites:**
-- Compatible battery pack (43&ndash;160 V for the current build's onboard supply; higher bus voltages require appropriate DC link capacitors and supply adaptation)
-- 3-phase PMSM motor with sin/cos encoder or Hall effect position feedback
-- Compatible BMS with CAN communication
-- 12 V auxiliary supply (or self-powered via onboard DC/DC)
-- Direct CAN interface for configuration (RTE host tool in development in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE) — includes node codegen and telemetry tools)
+- Traction battery or DC source matching the selected C2 voltage class
+- 3-phase motor with supported position feedback; native inputs support sin/cos encoder or Hall sensors
+- CAN BMS when required by the integration's safety profile
+- Control power appropriate to the IO variant: 43&ndash;160 V input for automotive, or 24/48 VDC for industrial
+- CAN interface for configuration with RTE Studio
 
 ### For Contributors
 
-Contributions are welcome. This project uses **KiCad** for schematic and PCB design, **FreeCAD** for mechanical design, and **STM32CubeIDE / GCC ARM** for firmware (now developed in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE)).
-
-When contributing:
-- Maintain consistency with existing design conventions
-- Include schematics, PCB layouts, BOMs, and documentation
-- Reference relevant Safety Goals when modifying safety-critical code or hardware
-- Update the HARA if your change affects hazard controls
+The project uses **KiCad** for electronics, **FreeCAD** for mechanical design, and **STM32CubeIDE / GCC ARM** for firmware in [OpenVVVF/RTE](https://github.com/OpenVVVF/RTE). Maintain existing design conventions, include relevant design and documentation updates, and update the HARA when changing hazard controls.
 
 ## License
 
-Hardware designs are released under the **CERN Open Hardware Licence**.
-
-Safety documentation is provided for reference and design guidance purposes.
+Hardware designs are released under the **CERN Open Hardware Licence Version 2, Weakly Reciprocal (CERN-OHL-W)**. See `LICENSE`.
 
 ## Sponsors
 
-A special thank you to our sponsors, **[Mouser Electronics](https://mouser.com)**, **[Mitsubishi Electric](https://www.mitsubishielectric.com/semiconductors/powerdevices/)**, and **[SendCutSend](https://sendcutsend.com/)**! Their support has been invaluable for making this project possible.
+Thanks to **[Mouser Electronics](https://mouser.com)**, **[Mitsubishi Electric](https://www.mitsubishielectric.com/semiconductors/powerdevices/)**, and **[SendCutSend](https://sendcutsend.com/)** for supporting the project.
 
 ---
 
