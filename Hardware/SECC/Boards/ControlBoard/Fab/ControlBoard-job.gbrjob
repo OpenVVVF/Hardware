@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.3"
     },
-    "CreationDate": "2026-07-17T14:51:10-07:00"
+    "CreationDate": "2026-12-22T12:32:00-08:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -14,10 +14,10 @@
       "Revision": "rev?"
     },
     "Size": {
-      "X": 260.2,
-      "Y": 45.2
+      "X": 197.7,
+      "Y": 150.2
     },
-    "LayerNumber": 8,
+    "LayerNumber": 6,
     "BoardThickness": 1.6,
     "Finish": "None"
   },
@@ -27,16 +27,16 @@
       "PadToPad": 0.1,
       "PadToTrack": 0.1,
       "TrackToTrack": 0.1,
-      "MinLineWidth": 0.15,
-      "TrackToRegion": 0.4,
-      "RegionToRegion": 0.4
+      "MinLineWidth": 0.2,
+      "TrackToRegion": 0.35,
+      "RegionToRegion": 0.35
     },
     {
       "Layers": "Inner",
       "PadToPad": 0.0,
       "PadToTrack": 0.0,
       "TrackToTrack": 0.1,
-      "MinLineWidth": 0.15,
+      "MinLineWidth": 0.2,
       "TrackToRegion": 0.35,
       "RegionToRegion": 0.35
     }
@@ -68,18 +68,8 @@
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ControlBoard-In5_Cu (Signal).g5",
-      "FileFunction": "Copper,L6,Inr",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "ControlBoard-In6_Cu (Gnd).g6",
-      "FileFunction": "Copper,L7,Inr",
-      "FilePolarity": "Positive"
-    },
-    {
       "Path": "ControlBoard-B_Cu (Signal).gbl",
-      "FileFunction": "Copper,L8,Bot",
+      "FileFunction": "Copper,L6,Bot",
       "FilePolarity": "Positive"
     },
     {
@@ -211,7 +201,7 @@
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.3,
+      "Thickness": 0.535,
       "Material": "FR4",
       "Name": "In1.Cu (Gnd)/In2.Cu (Signal)",
       "Notes": "Type: dielectric layer 2 (from In1.Cu (Gnd) to In2.Cu (Signal))"
@@ -235,7 +225,7 @@
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.3,
+      "Thickness": 0.535,
       "Material": "FR4",
       "Name": "In3.Cu (Pwr)/In4.Cu (Pwr",
       "Notes": "Type: dielectric layer 4 (from In3.Cu (Pwr) to In4.Cu (Pwr)"
@@ -249,32 +239,8 @@
       "Type": "Dielectric",
       "Thickness": 0.1,
       "Material": "FR4",
-      "Name": "In4.Cu (Pwr/In5.Cu (Signal)",
-      "Notes": "Type: dielectric layer 5 (from In4.Cu (Pwr to In5.Cu (Signal))"
-    },
-    {
-      "Type": "Copper",
-      "Thickness": 0.035,
-      "Name": "In5.Cu (Signal)"
-    },
-    {
-      "Type": "Dielectric",
-      "Thickness": 0.3,
-      "Material": "FR4",
-      "Name": "In5.Cu (Signal)/In6.Cu (Gnd)",
-      "Notes": "Type: dielectric layer 6 (from In5.Cu (Signal) to In6.Cu (Gnd))"
-    },
-    {
-      "Type": "Copper",
-      "Thickness": 0.035,
-      "Name": "In6.Cu (Gnd)"
-    },
-    {
-      "Type": "Dielectric",
-      "Thickness": 0.1,
-      "Material": "FR4",
-      "Name": "In6.Cu (Gnd)/B.Cu (Signal)",
-      "Notes": "Type: dielectric layer 7 (from In6.Cu (Gnd) to B.Cu (Signal))"
+      "Name": "In4.Cu (Pwr/B.Cu (Signal)",
+      "Notes": "Type: dielectric layer 5 (from In4.Cu (Pwr to B.Cu (Signal))"
     },
     {
       "Type": "Copper",

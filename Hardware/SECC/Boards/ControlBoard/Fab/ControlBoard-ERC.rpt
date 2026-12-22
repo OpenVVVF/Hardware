@@ -1,0 +1,379 @@
+ERC report (2026-12-22T12:31:13, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[label_dangling]: Label not connected
+    ; error
+    @(44.45 mm, 41.91 mm): Label '+5V_ISENSE_A'
+[pin_not_connected]: Pin not connected
+    ; error
+    @(106.68 mm, 85.09 mm): Hierarchical Sheet Pin 'FDCAN1_TX'
+[pin_not_connected]: Pin not connected
+    ; error
+    @(106.68 mm, 87.63 mm): Hierarchical Sheet Pin 'FDCAN1_RX'
+[pin_not_connected]: Hierarchical label '+3.3V_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(135.89 mm, 15.24 mm): Hierarchical Label '+3.3V_A'
+[pin_not_connected]: Hierarchical label 'GND_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(138.43 mm, 15.24 mm): Hierarchical Label 'GND_A'
+[pin_not_connected]: Hierarchical label 'GND_ANALOG_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(140.97 mm, 15.24 mm): Hierarchical Label 'GND_ANALOG_A'
+[pin_not_connected]: Hierarchical label '+3.3V_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(156.21 mm, 162.56 mm): Hierarchical Label '+3.3V_A'
+[pin_not_connected]: Hierarchical label 'GND_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(162.56 mm, 142.24 mm): Hierarchical Label 'GND_A'
+[pin_not_connected]: Hierarchical label 'GND_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(175.26 mm, 160.02 mm): Hierarchical Label 'GND_A'
+[pin_not_connected]: Hierarchical label 'GND_A' in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(187.96 mm, 142.24 mm): Hierarchical Label 'GND_A'
+[multiple_net_names]: Both AC_EARTH and GND_A are attached to the same items; AC_EARTH will be used in the netlist
+    ; warning
+    @(40.64 mm, 200.66 mm): Label 'AC_EARTH'
+    @(73.66 mm, 93.98 mm): Label 'GND_A'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'DPU01M-12'
+    ; warning
+    @(96.52 mm, 34.29 mm): Symbol PS3 [DPU01M-12]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(196.85 mm, 135.89 mm): Hierarchical Label 'FDCAN1_TX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(199.39 mm, 135.89 mm): Hierarchical Label 'FDCAN1_RX'
+
+***** Sheet /ADC/VoltageSenseInputStage/
+
+***** Sheet /ADC/VoltageSenseInputStage1/
+
+***** Sheet /ADC/
+
+***** Sheet /ADC/VoltageSenseInputStage2/
+
+***** Sheet /ADC/VoltageSenseInputStage3/
+
+***** Sheet /CAN Transciever1/
+
+***** Sheet /Control Pilot Driver/
+[multiple_net_names]: Both GND_B and GND_A are attached to the same items; GND_B will be used in the netlist
+    ; warning
+    @(140.97 mm, 36.83 mm): Label 'GND_B'
+    @(72.39 mm, 30.48 mm): Hierarchical Label 'GND_A'
+
+***** Sheet /Power/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(111.76 mm, 71.12 mm): Symbol U8 Pin 1 [AC/L, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(111.76 mm, 76.20 mm): Symbol U8 Pin 2 [AC/N, Power input, Line]
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(132.08 mm, 76.20 mm): Symbol U8 Pin 4 [-Vout, Power output, Line]
+    @(132.08 mm, 93.98 mm): Symbol U9 Pin 4 [-Vout, Power output, Line]
+
+***** Sheet /Main Processor/
+[pin_not_connected]: Pin not connected
+    ; error
+    @(59.69 mm, 132.08 mm): Symbol U1 Pin 120 [PD15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(62.23 mm, 66.04 mm): Symbol U1 Pin 123 [PE14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(62.23 mm, 132.08 mm): Symbol U1 Pin 118 [PD14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 66.04 mm): Symbol U1 Pin 127 [PE13, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 132.08 mm): Symbol U1 Pin 113 [PD13, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(67.31 mm, 66.04 mm): Symbol U1 Pin 121 [PE12, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(67.31 mm, 132.08 mm): Symbol U1 Pin 115 [PD12, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(69.85 mm, 132.08 mm): Symbol U1 Pin 117 [PD11, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(72.39 mm, 132.08 mm): Symbol U1 Pin 137 [PD10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 132.08 mm): Symbol U1 Pin 69 [STLINK_RX/PD9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(77.47 mm, 132.08 mm): Symbol U1 Pin 82 [STLINK_TX/PD8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(80.01 mm, 66.04 mm): Symbol U1 Pin 116 [PE7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(82.55 mm, 66.04 mm): Symbol U1 Pin 62 [PE6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(82.55 mm, 132.08 mm): Symbol U1 Pin 43 [PD6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(87.63 mm, 66.04 mm): Symbol U1 Pin 48 [PE4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(95.25 mm, 66.04 mm): Symbol U1 Pin 61 [PE1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(97.79 mm, 66.04 mm): Symbol U1 Pin 136 [PE0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(102.87 mm, 66.04 mm): Symbol U1 Pin 132 [PF15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(102.87 mm, 132.08 mm): Symbol U1 Pin 27 [RTC_CRYSTAL/PC15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(105.41 mm, 66.04 mm): Symbol U1 Pin 122 [PF14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(105.41 mm, 132.08 mm): Symbol U1 Pin 25 [RTC_CRYSTAL/PC14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 66.04 mm): Symbol U1 Pin 114 [PF10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(118.11 mm, 66.04 mm): Symbol U1 Pin 56 [PF9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(118.11 mm, 132.08 mm): Symbol U1 Pin 73 [PC9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(120.65 mm, 66.04 mm): Symbol U1 Pin 54 [PF8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(120.65 mm, 132.08 mm): Symbol U1 Pin 74 [PC8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(128.27 mm, 66.04 mm): Symbol U1 Pin 108 [PF5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(128.27 mm, 132.08 mm): Symbol U1 Pin 78 [ETH_RXD1/PC5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(130.81 mm, 66.04 mm): Symbol U1 Pin 110 [PF4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(130.81 mm, 132.08 mm): Symbol U1 Pin 106 [ETH_RXD0/PC4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(133.35 mm, 66.04 mm): Symbol U1 Pin 130 [PF3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(138.43 mm, 132.08 mm): Symbol U1 Pin 36 [ETH_MDC/PC1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(140.97 mm, 132.08 mm): Symbol U1 Pin 38 [PC0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(146.05 mm, 66.04 mm): Symbol U1 Pin 64 [PG15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(146.05 mm, 132.08 mm): Symbol U1 Pin 98 [PB15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(148.59 mm, 66.04 mm): Symbol U1 Pin 133 [PG14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(148.59 mm, 132.08 mm): Symbol U1 Pin 100 [LD3/PB14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 66.04 mm): Symbol U1 Pin 68 [PG13/ETH_TXD0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(153.67 mm, 66.04 mm): Symbol U1 Pin 65 [PG12, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(156.21 mm, 66.04 mm): Symbol U1 Pin 70 [PG11/ETH_TX_EN, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(156.21 mm, 132.08 mm): Symbol U1 Pin 90 [PB11, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(158.75 mm, 66.04 mm): Symbol U1 Pin 66 [PG10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(158.75 mm, 132.08 mm): Symbol U1 Pin 97 [PB10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(161.29 mm, 132.08 mm): Symbol U1 Pin 77 [PB9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(163.83 mm, 66.04 mm): Symbol U1 Pin 138 [PG8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(163.83 mm, 132.08 mm): Symbol U1 Pin 75 [PB8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(166.37 mm, 66.04 mm): Symbol U1 Pin 139 [PG7/USB_GPIO_IN, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(166.37 mm, 132.08 mm): Symbol U1 Pin 21 [LD2/PB7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(168.91 mm, 66.04 mm): Symbol U1 Pin 142 [PG6/USB_GPIO_OUT, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(168.91 mm, 132.08 mm): Symbol U1 Pin 89 [PB6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(171.45 mm, 66.04 mm): Symbol U1 Pin 140 [PG5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(171.45 mm, 132.08 mm): Symbol U1 Pin 101 [PB5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(173.99 mm, 132.08 mm): Symbol U1 Pin 99 [PB4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(176.53 mm, 66.04 mm): Symbol U1 Pin 44 [PG3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(176.53 mm, 132.08 mm): Symbol U1 Pin 103 [SWO/PB3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(179.07 mm, 66.04 mm): Symbol U1 Pin 42 [PG2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(181.61 mm, 66.04 mm): Symbol U1 Pin 58 [PG1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(184.15 mm, 66.04 mm): Symbol U1 Pin 59 [PG0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(189.23 mm, 66.04 mm): Symbol U1 Pin 31 [PH1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(189.23 mm, 132.08 mm): Symbol U1 Pin 17 [PA15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(191.77 mm, 66.04 mm): Symbol U1 Pin 29 [PH0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(191.77 mm, 132.08 mm): Symbol U1 Pin 15 [TCK/PA14, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(194.31 mm, 132.08 mm): Symbol U1 Pin 13 [TMS/PA13, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(201.93 mm, 132.08 mm): Symbol U1 Pin 105 [USB_ID/PA10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(207.01 mm, 132.08 mm): Symbol U1 Pin 95 [USB_SOF/PA8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(209.55 mm, 132.08 mm): Symbol U1 Pin 87 [ETH_CRS_DV/PA7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(217.17 mm, 132.08 mm): Symbol U1 Pin 32 [PA4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(219.71 mm, 132.08 mm): Symbol U1 Pin 109 [PA3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 132.08 mm): Symbol U1 Pin 107 [ETH_MDIO/PA2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(224.79 mm, 66.04 mm): Symbol U1 Pin 14 [~{RST}, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(224.79 mm, 66.04 mm): Symbol U1 Pin 14 [~{RST}, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(224.79 mm, 132.08 mm): Symbol U1 Pin 30 [ETH_REF_CLK/PA1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(227.33 mm, 66.04 mm): Symbol U1 Pin 7 [~{BOOT0}, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(227.33 mm, 66.04 mm): Symbol U1 Pin 7 [~{BOOT0}, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(240.03 mm, 81.28 mm): Symbol U1 Pin 6 [E5V, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(240.03 mm, 81.28 mm): Symbol U1 Pin 6 [E5V, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(240.03 mm, 83.82 mm): Symbol U1 Pin 12 [IOREF, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(240.03 mm, 83.82 mm): Symbol U1 Pin 12 [IOREF, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(240.03 mm, 88.90 mm): Symbol U1 Pin 18 [+5V, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(240.03 mm, 88.90 mm): Symbol U1 Pin 18 [+5V, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(240.03 mm, 91.44 mm): Symbol U1 Pin 24 [VIN, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(240.03 mm, 91.44 mm): Symbol U1 Pin 24 [VIN, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(240.03 mm, 96.52 mm): Symbol U1 Pin 80 [U5V, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(240.03 mm, 96.52 mm): Symbol U1 Pin 80 [U5V, Power input, Line]
+[multiple_net_names]: Both GND_A and GND_ANALOG_A are attached to the same items; GND_A will be used in the netlist
+    ; warning
+    @(40.64 mm, 101.60 mm): Hierarchical Label 'GND_A'
+    @(40.64 mm, 104.14 mm): Hierarchical Label 'GND_ANALOG_A'
+
+***** Sheet /CAN Transciever/
+[multiple_net_names]: Both CAN_H_B and CAN_JUMPER_A are attached to the same items; CAN_H_B will be used in the netlist
+    ; warning
+    @(133.35 mm, 45.72 mm): Hierarchical Label 'CAN_H_B'
+    @(114.30 mm, 27.94 mm): Hierarchical Label 'CAN_JUMPER_A'
+
+***** Sheet /Voltage Divider Network1/
+
+***** Sheet /CableIO/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(46.99 mm, 68.58 mm): Symbol U5 Pin 3 [Vbb, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(52.07 mm, 33.02 mm): Symbol U2 Pin 3 [Vbb, Power input, Line]
+
+***** Sheet /CCS Greenphy Modem/
+
+***** Sheet /ESP32 CoProcessor/
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(97.79 mm, 96.52 mm): Symbol #FLG02 Pin 1 [Power output, Line]
+    @(132.08 mm, 93.98 mm): Symbol U9 Pin 4 [-Vout, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(156.21 mm, 104.14 mm): Symbol U10 Pin 15 [IO3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(156.21 mm, 106.68 mm): Symbol U10 Pin 3 [IO4, Bidirectional, Line]
+
+***** Sheet /Current Sensors/
+[multiple_net_names]: Both CURRENT_SENSE_+5V_A and +5V_ISENSE_A are attached to the same items; CURRENT_SENSE_+5V_A will be used in the netlist
+    ; warning
+    @(130.81 mm, 93.98 mm): Label 'CURRENT_SENSE_+5V_A'
+    @(119.38 mm, 72.39 mm): Hierarchical Label '+5V_ISENSE_A'
+
+ ** ERC messages: 110  Errors 102  Warnings 8
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
